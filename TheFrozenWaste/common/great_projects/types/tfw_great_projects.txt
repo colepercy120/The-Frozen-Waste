@@ -896,21 +896,17 @@ tfw_angband_cleansing = {
 		exists = scope:owner
 		NOT = { global_var:tfw_angband_cleansed = 1 }
 		tfw_angband_ready = yes
-		trigger_if = { limit = { has_variable = tfw_tear_pledged } exists = var:tfw_tear }
 	}
 	cost = { gold = 100 piety = 250 }
 	construction_time = 730
 	contributor_cooldown = 0
 	on_plan_build = { set_global_variable = { name = tfw_angband_cleansing_project value = this } }
 	on_cancel = {
-		tfw_release_pledged_tear = yes
 		if = { limit = { this = global_var:tfw_angband_cleansing_project } remove_global_variable = tfw_angband_cleansing_project }
 	}
 	on_complete = {
 		if = {
-			limit = { OR = { has_variable = tfw_tear_contributed exists = var:tfw_tear } NOT = { global_var:tfw_angband_cleansed = 1 } }
-			### Older saves may still have a reserved Tear.
-			if = { limit = { exists = var:tfw_tear } destroy_artifact = var:tfw_tear }
+			limit = { has_variable = tfw_tear_contributed NOT = { global_var:tfw_angband_cleansed = 1 } }
 			scope:owner = {
 				custom_tooltip = cleanse_angband_decision_effect
 				set_global_variable = { name = tfw_angband_cleansed value = 1 }
@@ -987,7 +983,7 @@ tfw_angband_cleansing = {
 			on_contribution_funded = {
 				set_variable = { name = tfw_angband_cleansing_funded value = scope:great_project }
 				random_character_artifact = {
-					limit = { has_variable = tfw_tear_of_yavanna NOT = { has_variable = tfw_pledged_to } }
+					limit = { has_variable = tfw_tear_of_yavanna }
 					scope:great_project = { set_variable = tfw_tear_contributed }
 					destroy_artifact = this
 				}
@@ -1021,21 +1017,17 @@ tfw_frostwood_cleansing = {
 		exists = scope:owner
 		NOT = { global_var:tfw_frostwood_cleansed = 1 }
 		tfw_frostwood_ready = yes
-		trigger_if = { limit = { has_variable = tfw_tear_pledged } exists = var:tfw_tear }
 	}
 	cost = { gold = 150 piety = 150 }
 	construction_time = 1460
 	contributor_cooldown = 0
 	on_plan_build = { set_global_variable = { name = tfw_frostwood_cleansing_project value = this } }
 	on_cancel = {
-		tfw_release_pledged_tear = yes
 		if = { limit = { this = global_var:tfw_frostwood_cleansing_project } remove_global_variable = tfw_frostwood_cleansing_project }
 	}
 	on_complete = {
 		if = {
-			limit = { OR = { has_variable = tfw_tear_contributed exists = var:tfw_tear } NOT = { global_var:tfw_frostwood_cleansed = 1 } }
-			### Older saves may still have a reserved Tear.
-			if = { limit = { exists = var:tfw_tear } destroy_artifact = var:tfw_tear }
+			limit = { has_variable = tfw_tear_contributed NOT = { global_var:tfw_frostwood_cleansed = 1 } }
 			scope:owner = {
 				custom_tooltip = heal_frostwood_decision_effect
 				set_global_variable = { name = tfw_frostwood_cleansed value = 1 }
@@ -1116,7 +1108,7 @@ tfw_frostwood_cleansing = {
 			on_contribution_funded = {
 				set_variable = { name = tfw_frostwood_cleansing_funded value = scope:great_project }
 				random_character_artifact = {
-					limit = { has_variable = tfw_tear_of_yavanna NOT = { has_variable = tfw_pledged_to } }
+					limit = { has_variable = tfw_tear_of_yavanna }
 					scope:great_project = { set_variable = tfw_tear_contributed }
 					destroy_artifact = this
 				}

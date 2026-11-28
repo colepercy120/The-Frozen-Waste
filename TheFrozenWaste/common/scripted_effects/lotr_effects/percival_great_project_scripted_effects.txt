@@ -261,13 +261,3 @@ tfw_announce_northern_cleansing = {
 	}
 }
 
-tfw_release_pledged_tear = {
-	var:tfw_donor ?= { save_scope_as = tfw_original_donor }
-	var:tfw_tear ?= {
-		remove_variable = tfw_pledged_to
-		if = {
-			limit = { scope:tfw_original_donor ?= { is_alive = yes } NOT = { owner = scope:tfw_original_donor } }
-			set_owner = { target = scope:tfw_original_donor generate_history = no }
-		}
-	}
-}

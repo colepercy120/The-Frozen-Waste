@@ -190,7 +190,7 @@ tfw_frostwood_ready = {
 }
 
 tfw_has_free_tear = {
-	any_character_artifact = { has_variable = tfw_tear_of_yavanna NOT = { has_variable = tfw_pledged_to } }
+	any_character_artifact = { has_variable = tfw_tear_of_yavanna }
 }
 
 tfw_frostwood_player = {
