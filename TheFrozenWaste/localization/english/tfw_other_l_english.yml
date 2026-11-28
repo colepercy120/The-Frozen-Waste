@@ -381,8 +381,8 @@ l_english:
  tfw_nixni_winter_queen_flavor: "Winter Queen"
 
  great_project_type_tfw_angband_cleansing: "Cleanse Angband"
- great_project_type_tfw_angband_cleansing_desc: "Provision an expedition to Thangorodrim and consecrate the pits of Angband. A Tear of Yavanna must be contributed before the lower gates can be sealed."
- great_project_type_tooltip_tfw_angband_cleansing: "Provision an expedition to Thangorodrim and consecrate the pits of Angband. A Tear of Yavanna must be contributed before the lower gates can be sealed."
+ great_project_type_tfw_angband_cleansing_desc: "$cleanse_angband_decision_desc$"
+ great_project_type_tooltip_tfw_angband_cleansing: "$cleanse_angband_decision_desc$"
  tfw_support_angband_project_decision: "Contribute to the Cleansing of Angband"
  tfw_support_angband_project_decision_desc: "Rulers throughout the north may supply one part of this undertaking. Choose an outstanding contribution. Contributing a Tear consumes it immediately, even if the project is later canceled."
  tfw_support_angband_project_decision_tooltip: "View the contributions still needed."
@@ -399,8 +399,8 @@ l_english:
  great_project_type_tfw_angband_cleansing_contribution_angband_tear_desc: "Consume one Tear of Yavanna from your inventory to fund this contribution."
 
  great_project_type_tfw_frostwood_cleansing: "Heal Frostwood"
- great_project_type_tfw_frostwood_cleansing_desc: "Restore Frostwood’s waterways and tend its groves. A Tear of Yavanna must be contributed before the songs of renewal can awaken the forest."
- great_project_type_tooltip_tfw_frostwood_cleansing: "Restore Frostwood’s waterways and tend its groves. A Tear of Yavanna must be contributed before the songs of renewal can awaken the forest."
+ great_project_type_tfw_frostwood_cleansing_desc: "$heal_frostwood_decision_desc$"
+ great_project_type_tooltip_tfw_frostwood_cleansing: "$heal_frostwood_decision_desc$"
  tfw_support_frostwood_project_decision: "Contribute to the Healing of Frostwood"
  tfw_support_frostwood_project_decision_desc: "Rulers throughout the north may supply one part of this undertaking. Choose an outstanding contribution. Contributing a Tear consumes it immediately, even if the project is later canceled."
  tfw_support_frostwood_project_decision_tooltip: "View the contributions still needed."
