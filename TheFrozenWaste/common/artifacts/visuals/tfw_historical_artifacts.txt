@@ -17,3 +17,7 @@ tfw_tear_of_yavanna = {
 tfw_broken_chain = {
 	icon = "tfw_broken_chain.dds"
 }
+
+tfw_grond = {
+	icon = "tfw_grond.dds"
+}

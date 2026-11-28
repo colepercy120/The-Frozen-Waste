@@ -162,3 +162,10 @@ tfw_runeknife_of_risinti_modifier = {
 	prowess_no_portrait = 5
 	learning = 3
 }
+
+tfw_grond_modifier = {
+	prowess_no_portrait = 30
+	martial = 5
+	dread_baseline_add = 30
+	enemy_hard_casualty_modifier = 0.20
+}

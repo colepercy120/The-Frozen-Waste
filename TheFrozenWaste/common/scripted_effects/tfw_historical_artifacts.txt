@@ -788,3 +788,26 @@ tfw_grant_starting_regalia = {
 		}
 	}
 }
+
+create_artifact_tfw_grond_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_grond_name
+		description = tfw_grond_description
+		type = mace
+		template = tfw_grond
+		visuals = tfw_grond
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_grond_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_grond
+		save_scope_as = epic
+	}
+}

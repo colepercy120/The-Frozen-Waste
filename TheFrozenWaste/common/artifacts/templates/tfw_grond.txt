@@ -1,0 +1,6 @@
+tfw_grond = {
+	unique = yes
+	can_equip = { tfw_can_wield_grond = yes }
+	can_benefit = { tfw_can_wield_grond = yes }
+	can_reforge = { always = no }
+}

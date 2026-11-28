@@ -2917,6 +2917,13 @@ inspiration_adventure_create_artifact_effect = {
 								}
 								create_artifact_tfw_tear_of_yavanna_effect = { OWNER = root }
 							}
+							1 = { # Grond
+								trigger = {
+									scope:location ?= { geographical_region = middleearth_forodwaith }
+									NOT = { any_artifact = { has_variable = tfw_grond } }
+								}
+								create_artifact_tfw_grond_effect = { OWNER = root }
+							}
 							2 = { # Martaryon (Fated Heir)
 								modifier = {
 									OR = {

@@ -1,0 +1,7 @@
+tfw_can_wield_grond = {
+	faith_is_evil = yes
+	OR = {
+		has_trait = maiar
+		is_elf = yes
+	}
+}
