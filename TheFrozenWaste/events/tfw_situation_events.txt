@@ -87,7 +87,7 @@ tfw_situation.0003 = {
 			name = "Tareg"
 			dynasty_house = house_tareg
 
-			location = root.location
+			location = title:c_frostwood_14.title_province
 
 			save_scope_as = tareg
 			after_creation = {
@@ -113,6 +113,7 @@ tfw_situation.0003 = {
 
 	option = {
 		name = tfw_situation.0003.a
+		trigger = { is_ai = no }
 		if = {
 			limit = { highest_held_title_tier < tier_empire }
 			create_title_and_vassal_change = {
@@ -166,13 +167,7 @@ tfw_situation.0003 = {
 			}
 			trigger_event = tfw_situation.0004
 		}
-		every_character_situation = {
-			limit = { situation_type = frozen_waste }
-			tfw_frozen_waste_monthly_tick = yes
-			every_situation_participant = {
-				trigger_event = tfw_situation.0002
-			}
-		}
+		tfw_announce_northern_cleansing = { NEWS_EVENT = tfw_situation.0002 }
 	}
 }
 
@@ -200,22 +195,6 @@ tfw_situation.0004 = {
 
 	}
 
-	option = {
-		name = tfw_situation.0003.a
-		if = {
-			limit = { highest_held_title_tier < tier_empire }
-			create_title_and_vassal_change = {
-				type = swear_fealty
-				save_scope_as = change
-			}
-			change_liege = {
-				liege = title:e_frostwood.holder
-				change = scope:change
-			}
-			resolve_title_and_vassal_change = scope:change
-		}
-		set_player_character = title:e_frostwood.holder
-	}
 
 	option = {
 		name = tfw_situation.0003.b
@@ -361,4 +340,170 @@ tfw_situation.0010 = {
     option = {
         name = tfw_situation.0010.a
     }
+}
+
+tfw_situation.0011 = {
+	type = character_event
+	title = tfw_support_angband_project_decision
+	desc = tfw_support_angband_project_decision_desc
+	theme = faith
+	option = {
+		name = great_project_type_tfw_angband_cleansing_contribution_angband_provisions
+		trigger = { tfw_can_support_angband = yes scope:tfw_support_project ?= { this = global_var:tfw_angband_cleansing_project } AND = { gold >= 300 global_var:tfw_angband_cleansing_project ?= { any_contribution = { contribution_id = angband_provisions contribution_is_funded = no } } } }
+		if = {
+			limit = { tfw_can_support_angband = yes scope:tfw_support_project ?= { this = global_var:tfw_angband_cleansing_project } AND = { gold >= 300 global_var:tfw_angband_cleansing_project ?= { any_contribution = { contribution_id = angband_provisions contribution_is_funded = no } } } }
+			scope:tfw_support_project = {
+				random_contribution = {
+					limit = { contribution_id = angband_provisions contribution_is_funded = no }
+					save_scope_as = tfw_support_slot
+				}
+			}
+			fund_great_project_contribution = { contribution = scope:tfw_support_slot cost = yes check_can_contribute = no }
+		}
+		ai_chance = { base = 100 }
+	}
+	option = {
+		name = great_project_type_tfw_angband_cleansing_contribution_angband_works
+		trigger = { tfw_can_support_angband = yes scope:tfw_support_project ?= { this = global_var:tfw_angband_cleansing_project } AND = { gold >= 600 global_var:tfw_angband_cleansing_project ?= { any_contribution = { contribution_id = angband_works contribution_is_funded = no } } } }
+		if = {
+			limit = { tfw_can_support_angband = yes scope:tfw_support_project ?= { this = global_var:tfw_angband_cleansing_project } AND = { gold >= 600 global_var:tfw_angband_cleansing_project ?= { any_contribution = { contribution_id = angband_works contribution_is_funded = no } } } }
+			scope:tfw_support_project = {
+				random_contribution = {
+					limit = { contribution_id = angband_works contribution_is_funded = no }
+					save_scope_as = tfw_support_slot
+				}
+			}
+			fund_great_project_contribution = { contribution = scope:tfw_support_slot cost = yes check_can_contribute = no }
+		}
+		ai_chance = { base = 100 }
+	}
+	option = {
+		name = great_project_type_tfw_angband_cleansing_contribution_angband_vigil
+		trigger = { tfw_can_support_angband = yes scope:tfw_support_project ?= { this = global_var:tfw_angband_cleansing_project } AND = { piety >= 750 global_var:tfw_angband_cleansing_project ?= { any_contribution = { contribution_id = angband_vigil contribution_is_funded = no } } } }
+		if = {
+			limit = { tfw_can_support_angband = yes scope:tfw_support_project ?= { this = global_var:tfw_angband_cleansing_project } AND = { piety >= 750 global_var:tfw_angband_cleansing_project ?= { any_contribution = { contribution_id = angband_vigil contribution_is_funded = no } } } }
+			scope:tfw_support_project = {
+				random_contribution = {
+					limit = { contribution_id = angband_vigil contribution_is_funded = no }
+					save_scope_as = tfw_support_slot
+				}
+			}
+			fund_great_project_contribution = { contribution = scope:tfw_support_slot cost = yes check_can_contribute = no }
+		}
+		ai_chance = { base = 100 }
+	}
+	option = {
+		name = great_project_type_tfw_angband_cleansing_contribution_angband_rite
+		trigger = { tfw_can_support_angband = yes scope:tfw_support_project ?= { this = global_var:tfw_angband_cleansing_project } AND = { piety >= 1500 global_var:tfw_angband_cleansing_project ?= { any_contribution = { contribution_id = angband_rite contribution_is_funded = no } } } }
+		if = {
+			limit = { tfw_can_support_angband = yes scope:tfw_support_project ?= { this = global_var:tfw_angband_cleansing_project } AND = { piety >= 1500 global_var:tfw_angband_cleansing_project ?= { any_contribution = { contribution_id = angband_rite contribution_is_funded = no } } } }
+			scope:tfw_support_project = {
+				random_contribution = {
+					limit = { contribution_id = angband_rite contribution_is_funded = no }
+					save_scope_as = tfw_support_slot
+				}
+			}
+			fund_great_project_contribution = { contribution = scope:tfw_support_slot cost = yes check_can_contribute = no }
+		}
+		ai_chance = { base = 100 }
+	}
+	option = {
+		name = great_project_type_tfw_angband_cleansing_contribution_angband_tear
+		trigger = { tfw_can_support_angband = yes scope:tfw_support_project ?= { this = global_var:tfw_angband_cleansing_project } AND = { tfw_has_free_tear = yes global_var:tfw_angband_cleansing_project ?= { any_contribution = { contribution_id = angband_tear contribution_is_funded = no } } } }
+		if = {
+			limit = { tfw_can_support_angband = yes scope:tfw_support_project ?= { this = global_var:tfw_angband_cleansing_project } AND = { tfw_has_free_tear = yes global_var:tfw_angband_cleansing_project ?= { any_contribution = { contribution_id = angband_tear contribution_is_funded = no } } } }
+			scope:tfw_support_project = {
+				random_contribution = {
+					limit = { contribution_id = angband_tear contribution_is_funded = no }
+					save_scope_as = tfw_support_slot
+				}
+			}
+			fund_great_project_contribution = { contribution = scope:tfw_support_slot cost = yes check_can_contribute = no }
+		}
+		ai_chance = { base = 100 }
+	}
+	option = { name = tfw_cleansing_decline ai_chance = { base = 0 } }
+}
+
+tfw_situation.0012 = {
+	type = character_event
+	title = tfw_support_frostwood_project_decision
+	desc = tfw_support_frostwood_project_decision_desc
+	theme = faith
+	option = {
+		name = great_project_type_tfw_frostwood_cleansing_contribution_frostwood_provisions
+		trigger = { tfw_can_support_frostwood = yes scope:tfw_support_project ?= { this = global_var:tfw_frostwood_cleansing_project } AND = { gold >= 450 global_var:tfw_frostwood_cleansing_project ?= { any_contribution = { contribution_id = frostwood_provisions contribution_is_funded = no } } } }
+		if = {
+			limit = { tfw_can_support_frostwood = yes scope:tfw_support_project ?= { this = global_var:tfw_frostwood_cleansing_project } AND = { gold >= 450 global_var:tfw_frostwood_cleansing_project ?= { any_contribution = { contribution_id = frostwood_provisions contribution_is_funded = no } } } }
+			scope:tfw_support_project = {
+				random_contribution = {
+					limit = { contribution_id = frostwood_provisions contribution_is_funded = no }
+					save_scope_as = tfw_support_slot
+				}
+			}
+			fund_great_project_contribution = { contribution = scope:tfw_support_slot cost = yes check_can_contribute = no }
+		}
+		ai_chance = { base = 100 }
+	}
+	option = {
+		name = great_project_type_tfw_frostwood_cleansing_contribution_frostwood_works
+		trigger = { tfw_can_support_frostwood = yes scope:tfw_support_project ?= { this = global_var:tfw_frostwood_cleansing_project } AND = { gold >= 900 global_var:tfw_frostwood_cleansing_project ?= { any_contribution = { contribution_id = frostwood_works contribution_is_funded = no } } } }
+		if = {
+			limit = { tfw_can_support_frostwood = yes scope:tfw_support_project ?= { this = global_var:tfw_frostwood_cleansing_project } AND = { gold >= 900 global_var:tfw_frostwood_cleansing_project ?= { any_contribution = { contribution_id = frostwood_works contribution_is_funded = no } } } }
+			scope:tfw_support_project = {
+				random_contribution = {
+					limit = { contribution_id = frostwood_works contribution_is_funded = no }
+					save_scope_as = tfw_support_slot
+				}
+			}
+			fund_great_project_contribution = { contribution = scope:tfw_support_slot cost = yes check_can_contribute = no }
+		}
+		ai_chance = { base = 100 }
+	}
+	option = {
+		name = great_project_type_tfw_frostwood_cleansing_contribution_frostwood_vigil
+		trigger = { tfw_can_support_frostwood = yes scope:tfw_support_project ?= { this = global_var:tfw_frostwood_cleansing_project } AND = { piety >= 500 global_var:tfw_frostwood_cleansing_project ?= { any_contribution = { contribution_id = frostwood_vigil contribution_is_funded = no } } } }
+		if = {
+			limit = { tfw_can_support_frostwood = yes scope:tfw_support_project ?= { this = global_var:tfw_frostwood_cleansing_project } AND = { piety >= 500 global_var:tfw_frostwood_cleansing_project ?= { any_contribution = { contribution_id = frostwood_vigil contribution_is_funded = no } } } }
+			scope:tfw_support_project = {
+				random_contribution = {
+					limit = { contribution_id = frostwood_vigil contribution_is_funded = no }
+					save_scope_as = tfw_support_slot
+				}
+			}
+			fund_great_project_contribution = { contribution = scope:tfw_support_slot cost = yes check_can_contribute = no }
+		}
+		ai_chance = { base = 100 }
+	}
+	option = {
+		name = great_project_type_tfw_frostwood_cleansing_contribution_frostwood_rite
+		trigger = { tfw_can_support_frostwood = yes scope:tfw_support_project ?= { this = global_var:tfw_frostwood_cleansing_project } AND = { piety >= 1000 global_var:tfw_frostwood_cleansing_project ?= { any_contribution = { contribution_id = frostwood_rite contribution_is_funded = no } } } }
+		if = {
+			limit = { tfw_can_support_frostwood = yes scope:tfw_support_project ?= { this = global_var:tfw_frostwood_cleansing_project } AND = { piety >= 1000 global_var:tfw_frostwood_cleansing_project ?= { any_contribution = { contribution_id = frostwood_rite contribution_is_funded = no } } } }
+			scope:tfw_support_project = {
+				random_contribution = {
+					limit = { contribution_id = frostwood_rite contribution_is_funded = no }
+					save_scope_as = tfw_support_slot
+				}
+			}
+			fund_great_project_contribution = { contribution = scope:tfw_support_slot cost = yes check_can_contribute = no }
+		}
+		ai_chance = { base = 100 }
+	}
+	option = {
+		name = great_project_type_tfw_frostwood_cleansing_contribution_frostwood_tear
+		trigger = { tfw_can_support_frostwood = yes scope:tfw_support_project ?= { this = global_var:tfw_frostwood_cleansing_project } AND = { tfw_has_free_tear = yes global_var:tfw_frostwood_cleansing_project ?= { any_contribution = { contribution_id = frostwood_tear contribution_is_funded = no } } } }
+		if = {
+			limit = { tfw_can_support_frostwood = yes scope:tfw_support_project ?= { this = global_var:tfw_frostwood_cleansing_project } AND = { tfw_has_free_tear = yes global_var:tfw_frostwood_cleansing_project ?= { any_contribution = { contribution_id = frostwood_tear contribution_is_funded = no } } } }
+			scope:tfw_support_project = {
+				random_contribution = {
+					limit = { contribution_id = frostwood_tear contribution_is_funded = no }
+					save_scope_as = tfw_support_slot
+				}
+			}
+			fund_great_project_contribution = { contribution = scope:tfw_support_slot cost = yes check_can_contribute = no }
+		}
+		ai_chance = { base = 100 }
+	}
+	option = { name = tfw_cleansing_decline ai_chance = { base = 0 } }
 }
