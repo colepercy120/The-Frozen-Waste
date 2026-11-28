@@ -906,7 +906,7 @@ tfw_angband_cleansing = {
 	}
 	on_complete = {
 		if = {
-			limit = { has_variable = tfw_tear_contributed NOT = { global_var:tfw_angband_cleansed = 1 } }
+			limit = { NOT = { global_var:tfw_angband_cleansed = 1 } }
 			scope:owner = {
 				custom_tooltip = cleanse_angband_decision_effect
 				set_global_variable = { name = tfw_angband_cleansed value = 1 }
@@ -984,7 +984,6 @@ tfw_angband_cleansing = {
 				set_variable = { name = tfw_angband_cleansing_funded value = scope:great_project }
 				random_character_artifact = {
 					limit = { has_variable = tfw_tear_of_yavanna }
-					scope:great_project = { set_variable = tfw_tear_contributed }
 					destroy_artifact = this
 				}
 				great_project_notify_contribution = yes
@@ -1027,7 +1026,7 @@ tfw_frostwood_cleansing = {
 	}
 	on_complete = {
 		if = {
-			limit = { has_variable = tfw_tear_contributed NOT = { global_var:tfw_frostwood_cleansed = 1 } }
+			limit = { NOT = { global_var:tfw_frostwood_cleansed = 1 } }
 			scope:owner = {
 				custom_tooltip = heal_frostwood_decision_effect
 				set_global_variable = { name = tfw_frostwood_cleansed value = 1 }
@@ -1109,7 +1108,6 @@ tfw_frostwood_cleansing = {
 				set_variable = { name = tfw_frostwood_cleansing_funded value = scope:great_project }
 				random_character_artifact = {
 					limit = { has_variable = tfw_tear_of_yavanna }
-					scope:great_project = { set_variable = tfw_tear_contributed }
 					destroy_artifact = this
 				}
 				great_project_notify_contribution = yes
