@@ -1,6 +1,7 @@
 tfw_grond = {
 	unique = yes
-	can_equip = { tfw_can_wield_grond = yes }
+	can_equip = { always = yes }
 	can_benefit = { tfw_can_wield_grond = yes }
+	fallback = { prowess_no_portrait = 10 }
 	can_reforge = { always = no }
 }
