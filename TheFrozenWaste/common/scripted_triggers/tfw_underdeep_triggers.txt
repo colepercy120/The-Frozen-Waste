@@ -36,3 +36,13 @@ underdeep_seen_before = {
 	has_variable_list = underdeep_seen_ever
 	is_target_in_variable_list = { name = underdeep_seen_ever target = flag:ud_$ID$ }
 }
+
+underdeep_tear_reward_is_rare = {
+	OR = {
+		NOT = { any_situation = { situation_type = frozen_waste } }
+		any_artifact = {
+			count >= 2
+			has_variable = tfw_tear_of_yavanna
+		}
+	}
+}

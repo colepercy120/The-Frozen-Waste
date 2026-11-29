@@ -1013,23 +1013,22 @@ apply_underdeep_entrance_modifiers_effect = {
         add_province_modifier = underdeep_entrance_modifier
     }
 }
-# Reserve the first Tear reward for local rulers while the Northern Winter is active.
+# Reserve the first Tear reward for local rulers who qualify for the boosted rate.
 underdeep_roll_artifact_reward_effect = {
 	hidden_effect = {
 		if = {
-			limit = {
-				any_situation = { situation_type = frozen_waste }
-				capital_province ?= { geographical_region = middleearth_forodwaith }
-				NOT = { has_character_flag = tfw_underdeep_tear_found }
-			}
-			trigger_event = { id = tfw_underdeep_discovery.0023 days = 1 }
-		}
-		else_if = {
-			limit = { NOT = { any_situation = { situation_type = frozen_waste } } }
+			limit = { underdeep_tear_reward_is_rare = yes }
 			random_list = {
 				2 = { trigger_event = { id = tfw_underdeep_discovery.0023 days = 1 } }
 				98 = { trigger_event = { on_action = underdeep_artifact_rewards days = 1 } }
 			}
+		}
+		else_if = {
+			limit = {
+				capital_province ?= { geographical_region = middleearth_forodwaith }
+				NOT = { has_character_flag = tfw_underdeep_tear_found }
+			}
+			trigger_event = { id = tfw_underdeep_discovery.0023 days = 1 }
 		}
 		else = {
 			trigger_event = { on_action = underdeep_artifact_rewards days = 1 }
