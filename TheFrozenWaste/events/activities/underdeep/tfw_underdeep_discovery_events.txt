@@ -622,6 +622,13 @@ tfw_underdeep_discovery.0023 = {
 	type = activity_event
 	title = tfw_underdeep_discovery.0023.t
 	desc = tfw_underdeep_discovery.0023.desc
+	# After the situation, only the separate rare roll can award a Tear.
+	weight_multiplier = {
+		modifier = {
+			factor = 0
+			NOT = { any_situation = { situation_type = frozen_waste } }
+		}
+	}
 	theme = dread
 	override_background = { reference = ce1_catacombs }
 	left_portrait = { character = root animation = admiration }
@@ -636,6 +643,7 @@ tfw_underdeep_discovery.0023 = {
 		create_artifact_tfw_tear_of_yavanna_effect = { OWNER = this }
 		scope:newly_created_artifact ?= {
 			save_scope_as = underdeep_discovered_artifact
+			root = { add_character_flag = tfw_underdeep_tear_found }
 		}
 	}
 	option = {

@@ -12333,7 +12333,7 @@ underdeep.6101 = {
 		add_prestige = 150
 		underdeep_chronicle_effect = { LINE = 6001_w }
 		hidden_effect = { scope:ud_boss ?= { if = { limit = { is_alive = yes } silent_disappearance_effect = yes } } }
-		hidden_effect = { trigger_event = { on_action = underdeep_artifact_rewards days = 1 } }
+		underdeep_roll_artifact_reward_effect = yes
 	}
 }
 
@@ -12731,7 +12731,7 @@ underdeep.6102 = {
 		add_prestige = 150
 		underdeep_chronicle_effect = { LINE = 6002_w }
 		hidden_effect = { scope:ud_boss ?= { if = { limit = { is_alive = yes } silent_disappearance_effect = yes } } }
-		hidden_effect = { trigger_event = { on_action = underdeep_artifact_rewards days = 1 } }
+		underdeep_roll_artifact_reward_effect = yes
 	}
 }
 

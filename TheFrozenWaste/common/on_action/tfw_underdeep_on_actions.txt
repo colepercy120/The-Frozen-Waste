@@ -29,7 +29,7 @@ underdeep_artifact_rewards = {
 		100 = tfw_underdeep_discovery.0020 # nazgauga
 		100 = tfw_underdeep_discovery.0021 # link_of_angainor
 		10 = tfw_underdeep_discovery.0022 # grond
-		100 = tfw_underdeep_discovery.0023 # tear_of_yavanna
+		500 = tfw_underdeep_discovery.0023 # tear_of_yavanna
 	}
 	fallback = underdeep_artifact_reward_fallback
 }
