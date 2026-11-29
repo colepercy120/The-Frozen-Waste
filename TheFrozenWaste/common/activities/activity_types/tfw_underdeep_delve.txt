@@ -363,6 +363,7 @@ activity_underdeep_delve = {
 		set_variable = { name = underdeep_prestige_won value = 0 }
 		set_variable = { name = underdeep_floor value = 1 }
 		set_variable = { name = underdeep_rooms_done value = 0 }
+		set_variable = { name = tfw_expidition_progress value = 0 }
 		set_variable = { name = underdeep_boss_odds value = 0 }
 		set_variable = { name = underdeep_party_deaths value = 0 }
 		set_variable = { name = underdeep_chron_n value = 0 }
