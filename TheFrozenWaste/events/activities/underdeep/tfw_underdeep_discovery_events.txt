@@ -617,3 +617,29 @@ tfw_underdeep_discovery.0022 = {
 		underdeep_end_with = { ENDING = 7004 }
 	}
 }
+
+tfw_underdeep_discovery.0023 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0023.t
+	desc = tfw_underdeep_discovery.0023.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = {
+		create_artifact_tfw_tear_of_yavanna_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}

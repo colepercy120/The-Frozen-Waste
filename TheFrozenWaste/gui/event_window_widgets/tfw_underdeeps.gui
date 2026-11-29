@@ -1,30 +1,23 @@
-vbox = {
+hbox = {
 	name = "tfw_underdeeps"
+	datacontext = "[EventWindowWidget.GetScope.GetRootScope.Char]"
+	datacontext = "[Character.GetInvolvedActivity]"
 	layoutpolicy_horizontal = expanding
-	margin = { 10 0 }
+	spacing = 20
 
-	datacontext = "[EventWindowWidget.GetScope.sC('scope_character')]"
+	expand = {}
 
-	divider_light = {
-		layoutpolicy_horizontal = expanding
+	text_single = {
+		name = "expedition_progress"
+		text = "tfw_underdeep_widget_progress"
+		align = nobaseline
 	}
 
-	hbox = {
-		layoutpolicy_horizontal = expanding
-		icon = {
-			name = "quest_icon"
-			size = { 50 50 }
-			framesize = { 80 80 }
-			texture = "gfx/interface/icons/widgets/QFE_quest.dds"
-			tooltip = "event_window_widget_quest_tooltip_widget"
-		}
-
-		text_single = {
-			name = "quest_text"
-			text = event_window_widget_quest
-			layoutpolicy_horizontal = expanding
-			autoresize = no
-		}
+	text_single = {
+		name = "expedition_peril"
+		text = "tfw_underdeep_widget_peril"
+		align = nobaseline
 	}
+
+	expand = {}
 }
-

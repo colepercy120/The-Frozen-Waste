@@ -198,6 +198,10 @@ underdeep.1101 = {
 	}
 	widgets = {
 		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
 			container = "custom_widgets_container"
@@ -396,6 +400,10 @@ underdeep.1102 = {
 		animation = admiration
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -661,6 +669,10 @@ underdeep.1103 = {
 	}
 	widgets = {
 		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
 			container = "custom_widgets_container"
@@ -913,6 +925,10 @@ underdeep.1104 = {
 		animation = fear
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -1203,6 +1219,10 @@ underdeep.1105 = {
 	}
 	widgets = {
 		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
 			container = "custom_widgets_container"
@@ -1339,6 +1359,10 @@ underdeep.1106 = {
 		animation = worry
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -1547,6 +1571,10 @@ underdeep.1107 = {
 	}
 	widgets = {
 		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
 			container = "custom_widgets_container"
@@ -1739,6 +1767,10 @@ underdeep.1108 = {
 		animation = thinking
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -1936,6 +1968,10 @@ underdeep.1109 = {
 		animation = worry
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -2139,6 +2175,10 @@ underdeep.1111 = {
 	}
 	widgets = {
 		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
 			container = "custom_widgets_container"
@@ -2276,6 +2316,10 @@ underdeep.1112 = {
 		animation = worry
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -2482,6 +2526,10 @@ underdeep.1113 = {
 	}
 	widgets = {
 		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
 			container = "custom_widgets_container"
@@ -2658,6 +2706,10 @@ underdeep.1114 = {
 		animation = fear
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -2904,6 +2956,10 @@ underdeep.1115 = {
 	}
 	widgets = {
 		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
 			container = "custom_widgets_container"
@@ -3095,6 +3151,10 @@ underdeep.1116 = {
 		animation = fear
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -3318,6 +3378,10 @@ underdeep.1117 = {
 		animation = thinking
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -3586,6 +3650,10 @@ underdeep.1118 = {
 	}
 	widgets = {
 		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
 			container = "custom_widgets_container"
@@ -3827,6 +3895,10 @@ underdeep.1119 = {
 		animation = worry
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -4149,6 +4221,10 @@ underdeep.1120 = {
 	}
 	widgets = {
 		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
 			container = "custom_widgets_container"
@@ -4414,6 +4490,10 @@ underdeep.1121 = {
 	}
 	widgets = {
 		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
 			container = "custom_widgets_container"
@@ -4672,6 +4752,10 @@ underdeep.1122 = {
 		animation = worry
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -4993,6 +5077,10 @@ underdeep.1123 = {
 	}
 	widgets = {
 		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
 			container = "custom_widgets_container"
@@ -5256,6 +5344,10 @@ underdeep.1124 = {
 		animation = fear
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -5524,6 +5616,10 @@ underdeep.1125 = {
 		animation = thinking
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -5809,6 +5905,10 @@ underdeep.1126 = {
 	}
 	widgets = {
 		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
 			container = "custom_widgets_container"
@@ -6052,6 +6152,10 @@ underdeep.1127 = {
 		animation = worry
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -6321,6 +6425,10 @@ underdeep.1128 = {
 	}
 	widgets = {
 		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
 			container = "custom_widgets_container"
@@ -6559,6 +6667,10 @@ underdeep.1129 = {
 		animation = worry
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -6835,6 +6947,10 @@ underdeep.1130 = {
 	}
 	widgets = {
 		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
 			container = "custom_widgets_container"
@@ -7094,6 +7210,10 @@ underdeep.1131 = {
 		animation = thinking
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -7358,6 +7478,10 @@ underdeep.1132 = {
 		animation = admiration
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -7629,6 +7753,10 @@ underdeep.1133 = {
 		animation = worry
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"
@@ -13438,6 +13566,10 @@ underdeep.1110 = {
 		animation = admiration
 	}
 	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
 		widget = {
 			is_shown = { is_landless_adventurer = yes }
 			gui = "tfw_event_window_widget_underdeep_status"

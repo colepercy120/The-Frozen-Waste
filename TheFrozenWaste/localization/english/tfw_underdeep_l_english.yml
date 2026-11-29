@@ -2182,6 +2182,8 @@
  trait_track_delver: "Dungeon Delver"
  underdeep_opinion_good: "Stood By Me Below"
  underdeep_opinion_bad: "Failed Me Below"
+ tfw_underdeep_widget_progress: "Progress: [Activity.MakeScope.Var('tfw_expidition_progress').GetValue|0]"
+ tfw_underdeep_widget_peril: "Peril: [Activity.MakeScope.Var('tfw_expidition_peril').GetValue|0]"
  underdeep_status_line: "@provisions_icon! Supplies: [Activity.MakeScope.Var('underdeep_supplies').GetValue|0]"
  underdeep_tt_boss_odds: "Your odds against the boss improve"
  underdeep_tt_delver_survives: "Your experience below spares you a wound"
