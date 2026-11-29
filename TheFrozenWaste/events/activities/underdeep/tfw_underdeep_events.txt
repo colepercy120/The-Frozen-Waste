@@ -12315,6 +12315,13 @@ underdeep.6002 = {
 	type = activity_event
 	title = underdeep.6002.t
 	desc = underdeep.6002.desc
+	# Provisional pool weight until more bosses are added.
+	weight_multiplier = {
+		modifier = {
+			factor = 2
+			involved_activity = { var:tfw_expidition_peril > 0 }
+		}
+	}
 	theme = dread
 	override_background = { reference = fp3_cave }
 	left_portrait = { character = root animation = anger }

@@ -38,8 +38,8 @@ underdeep_engine.0010 = {
 			trigger_event = { id = underdeep.7003 days = 1 }
 		}
 		else_if = {
-			limit = { involved_activity = { var:underdeep_rooms_done >= underdeep_rooms_per_floor } }
-			# Enough rooms: the boss, then the end of the run.
+			limit = { involved_activity = { var:tfw_expidition_progress >= underdeep_boss_progress_required } }
+			# Enough progress: draw from the boss pool.
 			trigger_event = { on_action = underdeep_bosses_f1 days = 1 }
 		}
 		else_if = {
