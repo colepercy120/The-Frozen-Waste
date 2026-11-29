@@ -222,6 +222,7 @@ underdeep.1101 = {
 			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
 			underdeep_chronicle_effect = { LINE = 1101_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -236,6 +237,7 @@ underdeep.1101 = {
 			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
 			underdeep_chronicle_effect = { LINE = 1101_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -250,6 +252,7 @@ underdeep.1101 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1101.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1101.c.success
@@ -262,6 +265,8 @@ underdeep.1101 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1101.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1101.c.failure
@@ -292,6 +297,7 @@ underdeep.1101 = {
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1101_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -311,6 +317,7 @@ underdeep.1101 = {
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1101_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -331,6 +338,7 @@ underdeep.1101 = {
 			underdeep_trait_xp_effect = { TRAIT = lifestyle_mystic VALUE = 30 }
 			underdeep_chronicle_effect = { LINE = 1101_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -351,6 +359,8 @@ underdeep.1101 = {
 			add_stress = 15
 			underdeep_chronicle_effect = { LINE = 1101_d }
 		}
+		sub_minor_progress = yes
+		add_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -411,6 +421,7 @@ underdeep.1102 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1102.a.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1102.a.success
@@ -422,6 +433,8 @@ underdeep.1102 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1102.a.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1102.a.failure
@@ -447,6 +460,7 @@ underdeep.1102 = {
 			underdeep_treasure_loot_effect = { AMOUNT = 15 PLUNDER = 30 }
 			underdeep_chronicle_effect = { LINE = 1102_b }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -461,6 +475,7 @@ underdeep.1102 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1102.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1102.c.success
@@ -474,6 +489,8 @@ underdeep.1102 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1102.c.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1102.c.failure
@@ -503,6 +520,8 @@ underdeep.1102 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1102_d }
 		}
+		sub_minor_progress = yes
+		add_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -521,6 +540,7 @@ underdeep.1102 = {
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1102_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -540,6 +560,7 @@ underdeep.1102 = {
 			underdeep_treasure_loot_effect = { AMOUNT = 75 PLUNDER = 105 }
 			underdeep_chronicle_effect = { LINE = 1102_d }
 		}
+		add_major_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -559,6 +580,7 @@ underdeep.1102 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1102.g.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1102.g.success
@@ -570,6 +592,8 @@ underdeep.1102 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1102.g.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1102.g.failure
@@ -600,6 +624,7 @@ underdeep.1102 = {
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1102_h }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -660,6 +685,7 @@ underdeep.1103 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1103.a.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1103.a.success
@@ -670,6 +696,8 @@ underdeep.1103 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1103.a.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1103.a.failure
@@ -693,6 +721,7 @@ underdeep.1103 = {
 			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 1103_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -707,6 +736,7 @@ underdeep.1103 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1103.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1103.c.success
@@ -717,6 +747,8 @@ underdeep.1103 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1103.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1103.c.failure
@@ -746,6 +778,7 @@ underdeep.1103 = {
 			add_prestige = 100
 			underdeep_chronicle_effect = { LINE = 1103_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -765,6 +798,7 @@ underdeep.1103 = {
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1103_d }
 		}
+		add_major_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -785,6 +819,7 @@ underdeep.1103 = {
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1103_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -802,7 +837,16 @@ underdeep.1103 = {
 			left_icon = root
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			add_prestige = 100
-			random = { chance = 50 underdeep_wound_effect = yes }
+			random_list = {
+				50 = {
+					underdeep_wound_effect = yes
+					sub_major_progress = yes
+					add_major_peril = yes
+				}
+				50 = {
+					add_minor_progress = yes
+				}
+			}
 			underdeep_chronicle_effect = { LINE = 1103_d }
 		}
 		underdeep_next_effect = { COUNT = 1 }
@@ -822,7 +866,16 @@ underdeep.1103 = {
 			left_icon = root
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_company_opinion_effect = { MOD = good }
-			random = { chance = 50 underdeep_wound_effect = yes }
+			random_list = {
+				50 = {
+					underdeep_wound_effect = yes
+					sub_major_progress = yes
+					add_major_peril = yes
+				}
+				50 = {
+					add_minor_progress = yes
+				}
+			}
 			underdeep_chronicle_effect = { LINE = 1103_d }
 		}
 		underdeep_next_effect = { COUNT = 1 }
@@ -885,6 +938,7 @@ underdeep.1104 = {
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_chronicle_effect = { LINE = 1104_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -899,6 +953,7 @@ underdeep.1104 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1104.b.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1104.b.success
@@ -912,6 +967,8 @@ underdeep.1104 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1104.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1104.b.failure
@@ -936,6 +993,7 @@ underdeep.1104 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1104.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1104.c.success
@@ -947,6 +1005,8 @@ underdeep.1104 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1104.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1104.c.failure
@@ -977,6 +1037,7 @@ underdeep.1104 = {
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1104_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -996,6 +1057,7 @@ underdeep.1104 = {
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1104_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1018,6 +1080,7 @@ underdeep.1104 = {
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_archivist TRACK = propagandist VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1104_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1036,6 +1099,7 @@ underdeep.1104 = {
 			add_dread = 10
 			underdeep_chronicle_effect = { LINE = 1104_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1056,6 +1120,8 @@ underdeep.1104 = {
 			add_stress = 15
 			underdeep_chronicle_effect = { LINE = 1104_d }
 		}
+		sub_minor_progress = yes
+		add_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1077,6 +1143,7 @@ underdeep.1104 = {
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1104_i }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1098,6 +1165,8 @@ underdeep.1104 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1104_j }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1158,6 +1227,7 @@ underdeep.1105 = {
 			add_stress = -40
 			underdeep_chronicle_effect = { LINE = 1105_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1172,6 +1242,7 @@ underdeep.1105 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1105.c.success
+				sub_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1105.c.success
@@ -1183,6 +1254,8 @@ underdeep.1105 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1105.c.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1105.c.failure
@@ -1211,6 +1284,7 @@ underdeep.1105 = {
 			add_stress = -60
 			underdeep_chronicle_effect = { LINE = 1105_d }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1229,6 +1303,7 @@ underdeep.1105 = {
 			add_stress = -40
 			underdeep_chronicle_effect = { LINE = 1105_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1290,6 +1365,7 @@ underdeep.1106 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1106.a.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1106.a.success
@@ -1303,6 +1379,8 @@ underdeep.1106 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1106.a.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1106.a.failure
@@ -1327,6 +1405,7 @@ underdeep.1106 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1106.b.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1106.b.success
@@ -1337,6 +1416,8 @@ underdeep.1106 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1106.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1106.b.failure
@@ -1361,6 +1442,7 @@ underdeep.1106 = {
 			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 1106_c }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1375,6 +1457,7 @@ underdeep.1106 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1106.d.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1106.d.success
@@ -1386,6 +1469,8 @@ underdeep.1106 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1106.d.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1106.d.failure
@@ -1414,7 +1499,16 @@ underdeep.1106 = {
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_loot_effect = { AMOUNT = 15 }
 			add_prestige = 100
-			random = { chance = 50 underdeep_wound_effect = yes }
+			random_list = {
+				50 = {
+					underdeep_wound_effect = yes
+					sub_major_progress = yes
+					add_major_peril = yes
+				}
+				50 = {
+					add_minor_progress = yes
+				}
+			}
 			underdeep_chronicle_effect = { LINE = 1106_d }
 		}
 		underdeep_next_effect = { COUNT = 1 }
@@ -1477,10 +1571,13 @@ underdeep.1107 = {
 			random_list = {
 				95 = {
 					desc = underdeep.1107.a.success
+					add_major_progress = yes
 					underdeep_treasure_loot_effect = { AMOUNT = 30 PLUNDER = 60 }
 				}
 				5 = {
 					desc = underdeep.1107.a.failure
+					sub_major_progress = yes
+					add_major_peril = yes
 					underdeep_wound_effect = yes
 				}
 			}
@@ -1500,6 +1597,7 @@ underdeep.1107 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1107.b.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1107.b.success
@@ -1521,6 +1619,8 @@ underdeep.1107 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1107.b.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1107.b.failure
@@ -1557,6 +1657,7 @@ underdeep.1107 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1107.d.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1107.d.success
@@ -1568,6 +1669,8 @@ underdeep.1107 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1107.d.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1107.d.failure
@@ -1600,6 +1703,7 @@ underdeep.1107 = {
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_archivist TRACK = historian VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1107_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1660,6 +1764,7 @@ underdeep.1108 = {
 			add_stress = -10
 			underdeep_chronicle_effect = { LINE = 1108_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1676,6 +1781,7 @@ underdeep.1108 = {
 			underdeep_supplies_only_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1108_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1690,6 +1796,7 @@ underdeep.1108 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1108.c.success
+				sub_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1108.c.success
@@ -1702,6 +1809,8 @@ underdeep.1108 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1108.c.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1108.c.failure
@@ -1730,6 +1839,7 @@ underdeep.1108 = {
 			add_stress = -40
 			underdeep_chronicle_effect = { LINE = 1108_d }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1749,6 +1859,7 @@ underdeep.1108 = {
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1108_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1768,6 +1879,7 @@ underdeep.1108 = {
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1108_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1788,6 +1900,7 @@ underdeep.1108 = {
 			underdeep_trait_xp_effect = { TRAIT = lifestyle_mariner VALUE = 30 }
 			underdeep_chronicle_effect = { LINE = 1108_d }
 		}
+		add_major_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1847,6 +1960,7 @@ underdeep.1109 = {
 			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 1109_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1861,6 +1975,7 @@ underdeep.1109 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1109.b.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1109.b.success
@@ -1871,6 +1986,8 @@ underdeep.1109 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1109.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1109.b.failure
@@ -1895,6 +2012,7 @@ underdeep.1109 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1109.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1109.c.success
@@ -1909,6 +2027,8 @@ underdeep.1109 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1109.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1109.c.failure
@@ -1938,6 +2058,7 @@ underdeep.1109 = {
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1109_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1960,6 +2081,7 @@ underdeep.1109 = {
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_hunter TRACK = hunter VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1109_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -1980,6 +2102,7 @@ underdeep.1109 = {
 			underdeep_trait_xp_effect = { TRAIT = lifestyle_mariner VALUE = 30 }
 			underdeep_chronicle_effect = { LINE = 1109_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2043,6 +2166,8 @@ underdeep.1111 = {
 			add_stress = 60
 			underdeep_chronicle_effect = { LINE = 1111_a }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2057,6 +2182,7 @@ underdeep.1111 = {
 			underdeep_treasure_loot_effect = { AMOUNT = 15 PLUNDER = 45 }
 			underdeep_chronicle_effect = { LINE = 1111_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2071,6 +2197,7 @@ underdeep.1111 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1111.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1111.c.success
@@ -2083,6 +2210,8 @@ underdeep.1111 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1111.c.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1111.c.failure
@@ -2111,6 +2240,7 @@ underdeep.1111 = {
 			add_prestige = 100
 			underdeep_chronicle_effect = { LINE = 1111_d }
 		}
+		add_major_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2171,6 +2301,7 @@ underdeep.1112 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1112.a.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1112.a.success
@@ -2181,6 +2312,8 @@ underdeep.1112 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1112.a.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1112.a.failure
@@ -2205,6 +2338,7 @@ underdeep.1112 = {
 			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 1112_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2219,6 +2353,7 @@ underdeep.1112 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1112.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1112.c.success
@@ -2229,6 +2364,8 @@ underdeep.1112 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1112.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1112.c.failure
@@ -2259,6 +2396,7 @@ underdeep.1112 = {
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1112_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2278,6 +2416,7 @@ underdeep.1112 = {
 			add_prestige = 100
 			underdeep_chronicle_effect = { LINE = 1112_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2295,7 +2434,16 @@ underdeep.1112 = {
 			left_icon = root
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_company_opinion_effect = { MOD = good }
-			random = { chance = 50 underdeep_wound_effect = yes }
+			random_list = {
+				50 = {
+					underdeep_wound_effect = yes
+					sub_major_progress = yes
+					add_major_peril = yes
+				}
+				50 = {
+					add_minor_progress = yes
+				}
+			}
 			underdeep_chronicle_effect = { LINE = 1112_d }
 		}
 		underdeep_next_effect = { COUNT = 1 }
@@ -2358,6 +2506,7 @@ underdeep.1113 = {
 			underdeep_treasure_loot_effect = { AMOUNT = 15 PLUNDER = 45 }
 			underdeep_chronicle_effect = { LINE = 1113_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2372,6 +2521,7 @@ underdeep.1113 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1113.b.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1113.b.success
@@ -2383,6 +2533,8 @@ underdeep.1113 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1113.b.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1113.b.failure
@@ -2406,6 +2558,7 @@ underdeep.1113 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1113.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1113.c.success
@@ -2417,6 +2570,8 @@ underdeep.1113 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1113.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1113.c.failure
@@ -2447,6 +2602,7 @@ underdeep.1113 = {
 			underdeep_treasure_loot_effect = { AMOUNT = 30 PLUNDER = 60 }
 			underdeep_chronicle_effect = { LINE = 1113_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2466,6 +2622,7 @@ underdeep.1113 = {
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1113_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2526,6 +2683,7 @@ underdeep.1114 = {
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_chronicle_effect = { LINE = 1114_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2540,6 +2698,7 @@ underdeep.1114 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1114.b.success
+				sub_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1114.b.success
@@ -2550,6 +2709,8 @@ underdeep.1114 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1114.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1114.b.failure
@@ -2574,6 +2735,7 @@ underdeep.1114 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1114.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1114.c.success
@@ -2584,6 +2746,8 @@ underdeep.1114 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1114.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1114.c.failure
@@ -2614,6 +2778,7 @@ underdeep.1114 = {
 			add_piety = 100
 			underdeep_chronicle_effect = { LINE = 1114_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2636,6 +2801,7 @@ underdeep.1114 = {
 			underdeep_trait_xp_effect = { TRAIT = lifestyle_mystic VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1114_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2656,6 +2822,7 @@ underdeep.1114 = {
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1114_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2676,6 +2843,8 @@ underdeep.1114 = {
 			underdeep_company_opinion_effect = { MOD = good }
 			underdeep_chronicle_effect = { LINE = 1114_d }
 		}
+		sub_minor_progress = yes
+		add_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2697,6 +2866,8 @@ underdeep.1114 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1114_h }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2757,6 +2928,7 @@ underdeep.1115 = {
 			add_stress = -10
 			underdeep_chronicle_effect = { LINE = 1115_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2773,6 +2945,7 @@ underdeep.1115 = {
 			underdeep_supplies_only_effect = { AMOUNT = 70 }
 			underdeep_chronicle_effect = { LINE = 1115_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2787,6 +2960,7 @@ underdeep.1115 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1115.c.success
+				sub_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1115.c.success
@@ -2798,6 +2972,8 @@ underdeep.1115 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1115.c.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1115.c.failure
@@ -2821,6 +2997,7 @@ underdeep.1115 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1115.d.success
+				sub_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1115.d.success
@@ -2832,6 +3009,8 @@ underdeep.1115 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1115.d.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1115.d.failure
@@ -2860,6 +3039,7 @@ underdeep.1115 = {
 			add_stress = -40
 			underdeep_chronicle_effect = { LINE = 1115_d }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2879,6 +3059,7 @@ underdeep.1115 = {
 			underdeep_heal_wound_effect = yes
 			underdeep_chronicle_effect = { LINE = 1115_d }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2939,6 +3120,7 @@ underdeep.1116 = {
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_chronicle_effect = { LINE = 1116_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -2953,6 +3135,7 @@ underdeep.1116 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1116.b.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1116.b.success
@@ -2965,6 +3148,8 @@ underdeep.1116 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1116.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1116.b.failure
@@ -2989,6 +3174,7 @@ underdeep.1116 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1116.c.success
+				sub_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1116.c.success
@@ -3000,6 +3186,8 @@ underdeep.1116 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1116.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1116.c.failure
@@ -3029,6 +3217,7 @@ underdeep.1116 = {
 			if = { limit = { has_trait = lifestyle_artifact_crafting } underdeep_trait_xp_track_effect = { TRAIT = lifestyle_artifact_crafting TRACK = weapon_smith VALUE = 30 } }
 			underdeep_chronicle_effect = { LINE = 1116_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3048,6 +3237,7 @@ underdeep.1116 = {
 			add_dread = 10
 			underdeep_chronicle_effect = { LINE = 1116_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3069,6 +3259,7 @@ underdeep.1116 = {
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1116_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3090,6 +3281,8 @@ underdeep.1116 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1116_d }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3150,6 +3343,7 @@ underdeep.1117 = {
 			add_stress = -10
 			underdeep_chronicle_effect = { LINE = 1117_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3164,6 +3358,7 @@ underdeep.1117 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1117.b.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1117.b.success
@@ -3176,6 +3371,8 @@ underdeep.1117 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1117.b.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1117.b.failure
@@ -3204,6 +3401,7 @@ underdeep.1117 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1117.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1117.c.success
@@ -3215,6 +3413,8 @@ underdeep.1117 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1117.c.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1117.c.failure
@@ -3243,6 +3443,7 @@ underdeep.1117 = {
 			add_piety = 50
 			underdeep_chronicle_effect = { LINE = 1117_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3262,6 +3463,7 @@ underdeep.1117 = {
 			add_prestige = 50
 			underdeep_chronicle_effect = { LINE = 1117_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3281,6 +3483,7 @@ underdeep.1117 = {
 			underdeep_heal_wound_effect = yes
 			underdeep_chronicle_effect = { LINE = 1117_d }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3301,6 +3504,8 @@ underdeep.1117 = {
 			add_prestige = 50
 			underdeep_chronicle_effect = { LINE = 1117_g }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3321,6 +3526,7 @@ underdeep.1117 = {
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1117_d }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3342,6 +3548,8 @@ underdeep.1117 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1117_i }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3403,6 +3611,8 @@ underdeep.1118 = {
 			add_stress = 15
 			underdeep_chronicle_effect = { LINE = 1118_d }
 		}
+		sub_minor_progress = yes
+		add_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3431,6 +3641,7 @@ underdeep.1118 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1118.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1118.c.success
@@ -3443,6 +3654,8 @@ underdeep.1118 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1118.c.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1118.c.failure
@@ -3466,6 +3679,7 @@ underdeep.1118 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1118.d.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1118.d.success
@@ -3477,6 +3691,8 @@ underdeep.1118 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1118.d.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1118.d.failure
@@ -3507,6 +3723,8 @@ underdeep.1118 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1118_e }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3528,6 +3746,8 @@ underdeep.1118 = {
 			underdeep_company_opinion_effect = { MOD = good }
 			underdeep_chronicle_effect = { LINE = 1118_g }
 		}
+		sub_minor_progress = yes
+		add_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3548,6 +3768,7 @@ underdeep.1118 = {
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1118_h }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3569,6 +3790,8 @@ underdeep.1118 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1118_i }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3629,6 +3852,7 @@ underdeep.1119 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1119.a.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1119.a.success
@@ -3642,6 +3866,8 @@ underdeep.1119 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1119.a.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1119.a.failure
@@ -3666,6 +3892,7 @@ underdeep.1119 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1119.b.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1119.b.success
@@ -3677,6 +3904,8 @@ underdeep.1119 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1119.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1119.b.failure
@@ -3702,6 +3931,7 @@ underdeep.1119 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1119.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1119.c.success
@@ -3713,6 +3943,8 @@ underdeep.1119 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1119.c.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1119.c.failure
@@ -3737,6 +3969,7 @@ underdeep.1119 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1119.d.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1119.d.success
@@ -3748,6 +3981,8 @@ underdeep.1119 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1119.d.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1119.d.failure
@@ -3780,6 +4015,7 @@ underdeep.1119 = {
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_hunter TRACK = hunter VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1119_e }
 		}
+		add_major_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3799,6 +4035,7 @@ underdeep.1119 = {
 			add_dread = 10
 			underdeep_chronicle_effect = { LINE = 1119_g }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3817,6 +4054,7 @@ underdeep.1119 = {
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_chronicle_effect = { LINE = 1119_h }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3834,7 +4072,16 @@ underdeep.1119 = {
 			left_icon = root
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			add_prestige = 100
-			random = { chance = 50 underdeep_wound_effect = yes }
+			random_list = {
+				50 = {
+					underdeep_wound_effect = yes
+					sub_major_progress = yes
+					add_major_peril = yes
+				}
+				50 = {
+					add_minor_progress = yes
+				}
+			}
 			underdeep_chronicle_effect = { LINE = 1119_i }
 		}
 		underdeep_next_effect = { COUNT = 1 }
@@ -3854,7 +4101,16 @@ underdeep.1119 = {
 			left_icon = root
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_company_opinion_effect = { MOD = good }
-			random = { chance = 50 underdeep_wound_effect = yes }
+			random_list = {
+				50 = {
+					underdeep_wound_effect = yes
+					sub_major_progress = yes
+					add_major_peril = yes
+				}
+				50 = {
+					add_minor_progress = yes
+				}
+			}
 			underdeep_chronicle_effect = { LINE = 1119_j }
 		}
 		underdeep_next_effect = { COUNT = 1 }
@@ -3917,6 +4173,7 @@ underdeep.1120 = {
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_chronicle_effect = { LINE = 1120_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -3931,6 +4188,7 @@ underdeep.1120 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1120.b.success
+				sub_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1120.b.success
@@ -3942,6 +4200,8 @@ underdeep.1120 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1120.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1120.b.failure
@@ -3966,6 +4226,7 @@ underdeep.1120 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1120.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1120.c.success
@@ -3978,6 +4239,8 @@ underdeep.1120 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1120.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1120.c.failure
@@ -4002,6 +4265,7 @@ underdeep.1120 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1120.d.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1120.d.success
@@ -4014,6 +4278,8 @@ underdeep.1120 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1120.d.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1120.d.failure
@@ -4046,6 +4312,7 @@ underdeep.1120 = {
 			underdeep_trait_xp_effect = { TRAIT = lifestyle_mystic VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1120_e }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4065,6 +4332,7 @@ underdeep.1120 = {
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_chronicle_effect = { LINE = 1120_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4086,6 +4354,7 @@ underdeep.1120 = {
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1120_g }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4107,6 +4376,8 @@ underdeep.1120 = {
 			underdeep_frozen_dead_effect = yes
 			underdeep_chronicle_effect = { LINE = 1120_h }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4167,6 +4438,7 @@ underdeep.1121 = {
 			add_stress = -10
 			underdeep_chronicle_effect = { LINE = 1121_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4182,6 +4454,7 @@ underdeep.1121 = {
 			if = { limit = { has_trait = generous } custom_tooltip = underdeep_tt_more_relief_generous add_stress = -20 } else_if = { limit = { has_trait = greedy } custom_tooltip = underdeep_tt_resents_greedy add_stress = 15 } else_if = { limit = { has_trait = callous } custom_tooltip = underdeep_tt_resents_callous add_stress = 15 } else = { add_stress = -10 }
 			underdeep_chronicle_effect = { LINE = 1121_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4196,6 +4469,7 @@ underdeep.1121 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1121.c.success
+				sub_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1121.c.success
@@ -4208,6 +4482,8 @@ underdeep.1121 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1121.c.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1121.c.failure
@@ -4231,6 +4507,7 @@ underdeep.1121 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1121.d.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1121.d.success
@@ -4243,6 +4520,8 @@ underdeep.1121 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1121.d.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1121.d.failure
@@ -4272,6 +4551,7 @@ underdeep.1121 = {
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_artifact_crafting TRACK = weapon_smith VALUE = 30 }
 			underdeep_chronicle_effect = { LINE = 1121_e }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4292,6 +4572,7 @@ underdeep.1121 = {
 			add_dread = 10
 			underdeep_chronicle_effect = { LINE = 1121_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4311,6 +4592,7 @@ underdeep.1121 = {
 			underdeep_company_opinion_effect = { MOD = good }
 			underdeep_chronicle_effect = { LINE = 1121_g }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4331,6 +4613,7 @@ underdeep.1121 = {
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1121_d }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4352,6 +4635,8 @@ underdeep.1121 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1121_i }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4412,6 +4697,7 @@ underdeep.1122 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1122.a.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1122.a.success
@@ -4423,6 +4709,8 @@ underdeep.1122 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1122.a.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1122.a.failure
@@ -4447,6 +4735,7 @@ underdeep.1122 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1122.b.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1122.b.success
@@ -4458,6 +4747,8 @@ underdeep.1122 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1122.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1122.b.failure
@@ -4483,6 +4774,7 @@ underdeep.1122 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1122.c.success
+				sub_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1122.c.success
@@ -4494,6 +4786,8 @@ underdeep.1122 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1122.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1122.c.failure
@@ -4519,6 +4813,7 @@ underdeep.1122 = {
 			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 1122_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4541,6 +4836,7 @@ underdeep.1122 = {
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_miner TRACK = hewer VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1122_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4560,6 +4856,7 @@ underdeep.1122 = {
 			add_prestige = 50
 			underdeep_chronicle_effect = { LINE = 1122_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4578,6 +4875,7 @@ underdeep.1122 = {
 			add_prestige = 50
 			underdeep_chronicle_effect = { LINE = 1122_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4595,7 +4893,16 @@ underdeep.1122 = {
 			left_icon = root
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			add_prestige = 100
-			random = { chance = 50 underdeep_wound_effect = yes }
+			random_list = {
+				50 = {
+					underdeep_wound_effect = yes
+					sub_major_progress = yes
+					add_major_peril = yes
+				}
+				50 = {
+					add_minor_progress = yes
+				}
+			}
 			underdeep_chronicle_effect = { LINE = 1122_h }
 		}
 		underdeep_next_effect = { COUNT = 1 }
@@ -4615,7 +4922,16 @@ underdeep.1122 = {
 			left_icon = root
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_company_opinion_effect = { MOD = good }
-			random = { chance = 50 underdeep_wound_effect = yes }
+			random_list = {
+				50 = {
+					underdeep_wound_effect = yes
+					sub_major_progress = yes
+					add_major_peril = yes
+				}
+				50 = {
+					add_minor_progress = yes
+				}
+			}
 			underdeep_chronicle_effect = { LINE = 1122_i }
 		}
 		underdeep_next_effect = { COUNT = 1 }
@@ -4639,6 +4955,8 @@ underdeep.1122 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1122_j }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4699,10 +5017,13 @@ underdeep.1123 = {
 			random_list = {
 				75 = {
 					desc = underdeep.1123.a.success
+					add_major_progress = yes
 					underdeep_treasure_loot_effect = { AMOUNT = 30 PLUNDER = 60 }
 				}
 				25 = {
 					desc = underdeep.1123.a.failure
+					sub_major_progress = yes
+					add_major_peril = yes
 					underdeep_wound_effect = yes
 				}
 			}
@@ -4722,6 +5043,7 @@ underdeep.1123 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1123.b.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1123.b.success
@@ -4733,6 +5055,8 @@ underdeep.1123 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1123.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1123.b.failure
@@ -4757,6 +5081,7 @@ underdeep.1123 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1123.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1123.c.success
@@ -4769,6 +5094,8 @@ underdeep.1123 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1123.c.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1123.c.failure
@@ -4795,7 +5122,16 @@ underdeep.1123 = {
 			left_icon = root
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_treasure_loot_effect = { AMOUNT = 90 PLUNDER = 120 }
-			random = { chance = 50 underdeep_wound_effect = yes }
+			random_list = {
+				50 = {
+					underdeep_wound_effect = yes
+					sub_major_progress = yes
+					add_major_peril = yes
+				}
+				50 = {
+					add_minor_progress = yes
+				}
+			}
 			underdeep_chronicle_effect = { LINE = 1123_d }
 		}
 		underdeep_next_effect = { COUNT = 1 }
@@ -4820,6 +5156,7 @@ underdeep.1123 = {
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_artifact_crafting TRACK = weapon_smith VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1123_e }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4839,6 +5176,7 @@ underdeep.1123 = {
 			add_piety = 50
 			underdeep_chronicle_effect = { LINE = 1123_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4859,6 +5197,7 @@ underdeep.1123 = {
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1123_g }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4880,6 +5219,8 @@ underdeep.1123 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1123_h }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4940,6 +5281,7 @@ underdeep.1124 = {
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_chronicle_effect = { LINE = 1124_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -4954,6 +5296,7 @@ underdeep.1124 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1124.b.success
+				sub_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1124.b.success
@@ -4965,6 +5308,8 @@ underdeep.1124 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1124.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1124.b.failure
@@ -4989,6 +5334,7 @@ underdeep.1124 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1124.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1124.c.success
@@ -5001,6 +5347,8 @@ underdeep.1124 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1124.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1124.c.failure
@@ -5030,6 +5378,7 @@ underdeep.1124 = {
 			add_prestige = 50
 			underdeep_chronicle_effect = { LINE = 1124_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5049,6 +5398,7 @@ underdeep.1124 = {
 			add_dread = 10
 			underdeep_chronicle_effect = { LINE = 1124_e }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5071,6 +5421,7 @@ underdeep.1124 = {
 			underdeep_trait_xp_effect = { TRAIT = lifestyle_mystic VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1124_d }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5091,6 +5442,8 @@ underdeep.1124 = {
 			add_stress = 15
 			underdeep_chronicle_effect = { LINE = 1124_g }
 		}
+		sub_minor_progress = yes
+		add_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5112,6 +5465,7 @@ underdeep.1124 = {
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1124_h }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5133,6 +5487,8 @@ underdeep.1124 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1124_i }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5193,6 +5549,7 @@ underdeep.1125 = {
 			add_stress = -10
 			underdeep_chronicle_effect = { LINE = 1125_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5207,6 +5564,7 @@ underdeep.1125 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1125.b.success
+				sub_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1125.b.success
@@ -5219,6 +5577,8 @@ underdeep.1125 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1125.b.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1125.b.failure
@@ -5242,6 +5602,7 @@ underdeep.1125 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1125.c.success
+				sub_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1125.c.success
@@ -5254,6 +5615,8 @@ underdeep.1125 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1125.c.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1125.c.failure
@@ -5282,6 +5645,7 @@ underdeep.1125 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1125.d.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1125.d.success
@@ -5293,6 +5657,8 @@ underdeep.1125 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1125.d.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1125.d.failure
@@ -5322,6 +5688,7 @@ underdeep.1125 = {
 			underdeep_heal_wound_effect = yes
 			underdeep_chronicle_effect = { LINE = 1125_d }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5341,6 +5708,7 @@ underdeep.1125 = {
 			add_stress = -20
 			underdeep_chronicle_effect = { LINE = 1125_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5360,6 +5728,7 @@ underdeep.1125 = {
 			underdeep_company_opinion_effect = { MOD = good }
 			underdeep_chronicle_effect = { LINE = 1125_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5380,6 +5749,7 @@ underdeep.1125 = {
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1125_d }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5401,6 +5771,8 @@ underdeep.1125 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1125_i }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5462,6 +5834,7 @@ underdeep.1126 = {
 			add_piety = 50
 			underdeep_chronicle_effect = { LINE = 1126_a }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5476,6 +5849,7 @@ underdeep.1126 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1126.b.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1126.b.success
@@ -5487,6 +5861,8 @@ underdeep.1126 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1126.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1126.b.failure
@@ -5511,6 +5887,7 @@ underdeep.1126 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1126.c.success
+				sub_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1126.c.success
@@ -5524,6 +5901,8 @@ underdeep.1126 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1126.c.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1126.c.failure
@@ -5552,6 +5931,7 @@ underdeep.1126 = {
 			add_stress = -20
 			underdeep_chronicle_effect = { LINE = 1126_d }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5571,6 +5951,8 @@ underdeep.1126 = {
 			add_dread = 10
 			underdeep_chronicle_effect = { LINE = 1126_e }
 		}
+		sub_minor_progress = yes
+		add_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5590,6 +5972,7 @@ underdeep.1126 = {
 			add_prestige = 100
 			underdeep_chronicle_effect = { LINE = 1126_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5610,6 +5993,7 @@ underdeep.1126 = {
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1126_d }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5631,6 +6015,8 @@ underdeep.1126 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1126_h }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5692,6 +6078,7 @@ underdeep.1127 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1127.a.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1127.a.success
@@ -5703,6 +6090,8 @@ underdeep.1127 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1127.a.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1127.a.failure
@@ -5727,6 +6116,7 @@ underdeep.1127 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1127.b.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1127.b.success
@@ -5738,6 +6128,8 @@ underdeep.1127 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1127.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1127.b.failure
@@ -5763,6 +6155,7 @@ underdeep.1127 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1127.c.success
+				sub_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1127.c.success
@@ -5776,6 +6169,8 @@ underdeep.1127 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1127.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1127.c.failure
@@ -5800,6 +6195,7 @@ underdeep.1127 = {
 			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 1127_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5822,6 +6218,7 @@ underdeep.1127 = {
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_artifact_crafting TRACK = weapon_smith VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1127_d }
 		}
+		add_major_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5842,6 +6239,8 @@ underdeep.1127 = {
 			add_stress = 15
 			underdeep_chronicle_effect = { LINE = 1127_d }
 		}
+		sub_minor_progress = yes
+		add_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5862,6 +6261,7 @@ underdeep.1127 = {
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1127_d }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5883,6 +6283,8 @@ underdeep.1127 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1127_h }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5944,6 +6346,7 @@ underdeep.1128 = {
 			add_stress = -10
 			underdeep_chronicle_effect = { LINE = 1128_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5958,6 +6361,7 @@ underdeep.1128 = {
 			add_piety = 50
 			underdeep_chronicle_effect = { LINE = 1128_b }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -5972,6 +6376,7 @@ underdeep.1128 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1128.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1128.c.success
@@ -5984,6 +6389,8 @@ underdeep.1128 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1128.c.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1128.c.failure
@@ -6007,6 +6414,7 @@ underdeep.1128 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1128.d.success
+				sub_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1128.d.success
@@ -6018,6 +6426,8 @@ underdeep.1128 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1128.d.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1128.d.failure
@@ -6047,6 +6457,7 @@ underdeep.1128 = {
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_hunter TRACK = hunter VALUE = 30 }
 			underdeep_chronicle_effect = { LINE = 1128_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6067,6 +6478,8 @@ underdeep.1128 = {
 			add_stress = 15
 			underdeep_chronicle_effect = { LINE = 1128_d }
 		}
+		sub_minor_progress = yes
+		add_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6087,6 +6500,7 @@ underdeep.1128 = {
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1128_d }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6108,6 +6522,8 @@ underdeep.1128 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1128_h }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6169,6 +6585,7 @@ underdeep.1129 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1129.a.success
+				sub_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1129.a.success
@@ -6180,6 +6597,8 @@ underdeep.1129 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1129.a.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1129.a.failure
@@ -6205,6 +6624,7 @@ underdeep.1129 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1129.b.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1129.b.success
@@ -6216,6 +6636,8 @@ underdeep.1129 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1129.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1129.b.failure
@@ -6240,6 +6662,7 @@ underdeep.1129 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1129.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1129.c.success
@@ -6253,6 +6676,8 @@ underdeep.1129 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1129.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1129.c.failure
@@ -6277,6 +6702,7 @@ underdeep.1129 = {
 			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 1129_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6299,6 +6725,7 @@ underdeep.1129 = {
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_hunter TRACK = hunter VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1129_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6318,6 +6745,8 @@ underdeep.1129 = {
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_chronicle_effect = { LINE = 1129_d }
 		}
+		sub_minor_progress = yes
+		add_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6335,7 +6764,16 @@ underdeep.1129 = {
 			left_icon = root
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			add_prestige = 100
-			random = { chance = 50 underdeep_wound_effect = yes }
+			random_list = {
+				50 = {
+					underdeep_wound_effect = yes
+					sub_major_progress = yes
+					add_major_peril = yes
+				}
+				50 = {
+					add_minor_progress = yes
+				}
+			}
 			underdeep_chronicle_effect = { LINE = 1129_g }
 		}
 		underdeep_next_effect = { COUNT = 1 }
@@ -6359,6 +6797,8 @@ underdeep.1129 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1129_h }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6422,6 +6862,7 @@ underdeep.1130 = {
 			remove_short_term_gold = 50
 			underdeep_chronicle_effect = { LINE = 1130_a }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6436,10 +6877,13 @@ underdeep.1130 = {
 			random_list = {
 				75 = {
 					desc = underdeep.1130.b.success
+					add_major_progress = yes
 					underdeep_treasure_loot_effect = { AMOUNT = 45 PLUNDER = 75 }
 				}
 				25 = {
 					desc = underdeep.1130.b.failure
+					sub_major_progress = yes
+					add_major_peril = yes
 					underdeep_wound_effect = yes
 				}
 			}
@@ -6459,6 +6903,7 @@ underdeep.1130 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1130.c.success
+				sub_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1130.c.success
@@ -6471,6 +6916,8 @@ underdeep.1130 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1130.c.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1130.c.failure
@@ -6494,6 +6941,7 @@ underdeep.1130 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1130.d.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1130.d.success
@@ -6505,6 +6953,8 @@ underdeep.1130 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1130.d.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1130.d.failure
@@ -6534,6 +6984,7 @@ underdeep.1130 = {
 			if = { limit = { has_trait = lifestyle_miner } underdeep_trait_xp_track_effect = { TRAIT = lifestyle_miner TRACK = hewer VALUE = 30 } }
 			underdeep_chronicle_effect = { LINE = 1130_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6551,7 +7002,16 @@ underdeep.1130 = {
 			left_icon = root
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_treasure_loot_effect = { AMOUNT = 90 PLUNDER = 120 }
-			random = { chance = 50 underdeep_wound_effect = yes }
+			random_list = {
+				50 = {
+					underdeep_wound_effect = yes
+					sub_major_progress = yes
+					add_major_peril = yes
+				}
+				50 = {
+					add_minor_progress = yes
+				}
+			}
 			underdeep_chronicle_effect = { LINE = 1130_d }
 		}
 		underdeep_next_effect = { COUNT = 1 }
@@ -6575,6 +7035,7 @@ underdeep.1130 = {
 			remove_short_term_gold = 50
 			underdeep_chronicle_effect = { LINE = 1130_g }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6596,6 +7057,8 @@ underdeep.1130 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1130_h }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6657,6 +7120,7 @@ underdeep.1131 = {
 			add_stress = -10
 			underdeep_chronicle_effect = { LINE = 1131_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6671,6 +7135,7 @@ underdeep.1131 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1131.b.success
+				sub_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1131.b.success
@@ -6683,6 +7148,8 @@ underdeep.1131 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1131.b.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1131.b.failure
@@ -6706,6 +7173,7 @@ underdeep.1131 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1131.c.success
+				sub_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1131.c.success
@@ -6718,6 +7186,8 @@ underdeep.1131 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1131.c.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1131.c.failure
@@ -6747,6 +7217,7 @@ underdeep.1131 = {
 			underdeep_trait_xp_effect = { TRAIT = lifestyle_mystic VALUE = 30 }
 			underdeep_chronicle_effect = { LINE = 1131_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6766,6 +7237,7 @@ underdeep.1131 = {
 			add_stress = -20
 			underdeep_chronicle_effect = { LINE = 1131_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6786,6 +7258,7 @@ underdeep.1131 = {
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1131_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6805,6 +7278,7 @@ underdeep.1131 = {
 			underdeep_company_opinion_effect = { MOD = good }
 			underdeep_chronicle_effect = { LINE = 1131_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6825,6 +7299,7 @@ underdeep.1131 = {
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1131_d }
 		}
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6846,6 +7321,8 @@ underdeep.1131 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1131_i }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6908,6 +7385,8 @@ underdeep.1132 = {
 			add_stress = 15
 			underdeep_chronicle_effect = { LINE = 1132_a }
 		}
+		sub_minor_progress = yes
+		add_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6922,6 +7401,7 @@ underdeep.1132 = {
 			add_piety = 50
 			underdeep_chronicle_effect = { LINE = 1132_b }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -6936,6 +7416,7 @@ underdeep.1132 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1132.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1132.c.success
@@ -6947,6 +7428,8 @@ underdeep.1132 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1132.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1132.c.failure
@@ -6971,6 +7454,7 @@ underdeep.1132 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1132.d.success
+				sub_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1132.d.success
@@ -6984,6 +7468,8 @@ underdeep.1132 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1132.d.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1132.d.failure
@@ -7012,6 +7498,7 @@ underdeep.1132 = {
 			add_piety = 50
 			underdeep_chronicle_effect = { LINE = 1132_e }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -7034,6 +7521,7 @@ underdeep.1132 = {
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_artifact_crafting TRACK = weapon_smith VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1132_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -7051,7 +7539,16 @@ underdeep.1132 = {
 			left_icon = root
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_treasure_loot_effect = { AMOUNT = 90 PLUNDER = 120 }
-			random = { chance = 50 underdeep_wound_effect = yes }
+			random_list = {
+				50 = {
+					underdeep_wound_effect = yes
+					sub_major_progress = yes
+					add_major_peril = yes
+				}
+				50 = {
+					add_minor_progress = yes
+				}
+			}
 			underdeep_chronicle_effect = { LINE = 1132_d }
 		}
 		underdeep_next_effect = { COUNT = 1 }
@@ -7073,6 +7570,7 @@ underdeep.1132 = {
 			underdeep_company_opinion_effect = { MOD = good }
 			underdeep_chronicle_effect = { LINE = 1132_h }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -7094,6 +7592,8 @@ underdeep.1132 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1132_i }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -7155,6 +7655,7 @@ underdeep.1133 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1133.a.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1133.a.success
@@ -7165,6 +7666,8 @@ underdeep.1133 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1133.a.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1133.a.failure
@@ -7190,6 +7693,7 @@ underdeep.1133 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1133.b.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1133.b.success
@@ -7202,6 +7706,8 @@ underdeep.1133 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1133.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1133.b.failure
@@ -7227,6 +7733,7 @@ underdeep.1133 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1133.c.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1133.c.success
@@ -7239,6 +7746,8 @@ underdeep.1133 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
 				desc = underdeep.1133.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
 				send_interface_toast = {
 					type = event_toast_effect_bad
 					title = underdeep.1133.c.failure
@@ -7263,6 +7772,7 @@ underdeep.1133 = {
 			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 1133_d }
 		}
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -7285,6 +7795,7 @@ underdeep.1133 = {
 			underdeep_trait_xp_effect = { TRAIT = lifestyle_blademaster VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1133_e }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -7303,6 +7814,7 @@ underdeep.1133 = {
 			add_prestige = 50
 			underdeep_chronicle_effect = { LINE = 1133_d }
 		}
+		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -7320,7 +7832,16 @@ underdeep.1133 = {
 			left_icon = root
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			add_prestige = 100
-			random = { chance = 50 underdeep_wound_effect = yes }
+			random_list = {
+				50 = {
+					underdeep_wound_effect = yes
+					sub_major_progress = yes
+					add_major_peril = yes
+				}
+				50 = {
+					add_minor_progress = yes
+				}
+			}
 			underdeep_chronicle_effect = { LINE = 1133_d }
 		}
 		underdeep_next_effect = { COUNT = 1 }
@@ -7340,7 +7861,16 @@ underdeep.1133 = {
 			left_icon = root
 			underdeep_supplies_only_effect = { AMOUNT = -80 }
 			underdeep_company_opinion_effect = { MOD = good }
-			random = { chance = 50 underdeep_wound_effect = yes }
+			random_list = {
+				50 = {
+					underdeep_wound_effect = yes
+					sub_major_progress = yes
+					add_major_peril = yes
+				}
+				50 = {
+					add_minor_progress = yes
+				}
+			}
 			underdeep_chronicle_effect = { LINE = 1133_d }
 		}
 		underdeep_next_effect = { COUNT = 1 }
@@ -7364,6 +7894,8 @@ underdeep.1133 = {
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1133_i }
 		}
+		sub_major_progress = yes
+		add_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -12923,6 +13455,7 @@ underdeep.1110 = {
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1110.a.success
+				add_major_progress = yes
 				send_interface_toast = {
 					type = event_toast_effect_good
 					title = underdeep.1110.a.success
@@ -12957,17 +13490,21 @@ underdeep.1110 = {
 			35 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -34 }
 				desc = underdeep.1110.b.success
+				add_major_progress = yes
 				underdeep_treasure_loot_effect = { AMOUNT = 200 PLUNDER = 230 }
 				underdeep_chronicle_effect = { LINE = 1110_b_s }
 			}
 			30 = {
 				desc = underdeep.1110.b.mid
+				add_minor_progress = yes
 				underdeep_treasure_loot_effect = { AMOUNT = 80 PLUNDER = 110 }
 				underdeep_chronicle_effect = { LINE = 1110_b_m }
 			}
 			35 = {
 				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -34 }
 				desc = underdeep.1110.b.failure
+				sub_minor_progress = yes
+				add_minor_peril = yes
 				underdeep_loot_effect = { AMOUNT = 10 }
 				underdeep_chronicle_effect = { LINE = 1110_b_f }
 			}
@@ -12985,6 +13522,7 @@ underdeep.1110 = {
 		add_piety = 300
 		add_stress = -20
 		underdeep_chronicle_effect = { LINE = 1110_c }
+		sub_major_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
@@ -12999,6 +13537,7 @@ underdeep.1110 = {
 		add_dread = 15
 		add_prestige = 100
 		underdeep_chronicle_effect = { LINE = 1110_d }
+		sub_minor_peril = yes
 		underdeep_next_effect = { COUNT = 1 }
 		ai_chance = { base = 10 }
 	}
