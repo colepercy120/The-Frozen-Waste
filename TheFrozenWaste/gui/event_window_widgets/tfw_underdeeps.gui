@@ -10,16 +10,16 @@ vbox = {
 		layoutpolicy_horizontal = expanding
 		spacing = 8
 
-		progressbar = {
+		progressbar_standard = {
 			name = "expedition_progress"
 			layoutpolicy_horizontal = expanding
-			size = { 0 16 }
+			size = { 240 16 }
 			min = 0
 			max = 10
-			value = "[FixedPointToFloat(Activity.MakeScope.Var('tfw_expidition_progress').GetValue)]"
+			value = "[Activity.MakeScope.Var('tfw_expidition_progress').GetValue]"
 			direction = horizontal
-			progresstexture = "gfx/interface/progressbars/tfw_expedition_green.dds"
-			noprogresstexture = "gfx/interface/progressbars/tfw_expedition_empty.dds"
+			progresstexture = "gfx/interface/progressbars/progress_green.dds"
+			noprogresstexture = "gfx/interface/progressbars/progress_black.dds"
 		}
 
 		text_single = {
@@ -36,16 +36,16 @@ vbox = {
 		layoutpolicy_horizontal = expanding
 		spacing = 8
 
-		progressbar = {
+		progressbar_standard = {
 			name = "expedition_peril"
 			layoutpolicy_horizontal = expanding
-			size = { 0 16 }
+			size = { 240 16 }
 			min = 0
 			max = 10
-			value = "[FixedPointToFloat(Activity.MakeScope.Var('tfw_expidition_peril').GetValue)]"
+			value = "[Activity.MakeScope.Var('tfw_expidition_peril').GetValue]"
 			direction = horizontal
-			progresstexture = "gfx/interface/progressbars/tfw_expedition_red.dds"
-			noprogresstexture = "gfx/interface/progressbars/tfw_expedition_empty.dds"
+			progresstexture = "gfx/interface/progressbars/progress_red.dds"
+			noprogresstexture = "gfx/interface/progressbars/progress_black.dds"
 		}
 
 		text_single = {
