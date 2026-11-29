@@ -1,0 +1,619 @@
+namespace = tfw_underdeep_discovery
+
+# Artifact rewards after an Underdeep boss victory.
+
+tfw_underdeep_discovery.0001 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0001.t
+	desc = tfw_underdeep_discovery.0001.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_anguirel_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_anguirel_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_anguirel_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0002 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0002.t
+	desc = tfw_underdeep_discovery.0002.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_hurins_axe_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_hurins_axe_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_hurins_axe_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0003 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0003.t
+	desc = tfw_underdeep_discovery.0003.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_shard_of_angrist_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_shard_of_angrist_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_shard_of_angrist_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0004 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0004.t
+	desc = tfw_underdeep_discovery.0004.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_fingons_broadsword_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_fingons_broadsword_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_fingons_broadsword_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0005 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0005.t
+	desc = tfw_underdeep_discovery.0005.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_kirrauko_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_kirrauko_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_kirrauko_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0006 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0006.t
+	desc = tfw_underdeep_discovery.0006.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_finrods_broadsword_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_finrods_broadsword_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_finrods_broadsword_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0007 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0007.t
+	desc = tfw_underdeep_discovery.0007.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_ringil_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_ringil_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_ringil_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0008 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0008.t
+	desc = tfw_underdeep_discovery.0008.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_nimrist_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_nimrist_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_nimrist_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0009 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0009.t
+	desc = tfw_underdeep_discovery.0009.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_lognor_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_lognor_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_lognor_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0010 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0010.t
+	desc = tfw_underdeep_discovery.0010.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_undamarth_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_undamarth_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_undamarth_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0011 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0011.t
+	desc = tfw_underdeep_discovery.0011.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_pedonor_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_pedonor_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_pedonor_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0012 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0012.t
+	desc = tfw_underdeep_discovery.0012.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_bragolamarth_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_bragolamarth_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_bragolamarth_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0013 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0013.t
+	desc = tfw_underdeep_discovery.0013.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_urgon_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_urgon_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_urgon_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0014 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0014.t
+	desc = tfw_underdeep_discovery.0014.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_morgoths_iron_crown_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_morgoths_iron_crown_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_morgoths_iron_crown_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0015 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0015.t
+	desc = tfw_underdeep_discovery.0015.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_great_helm_of_utumno_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_great_helm_of_utumno_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_great_helm_of_utumno_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0016 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0016.t
+	desc = tfw_underdeep_discovery.0016.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_great_spear_of_melkor_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_great_spear_of_melkor_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_great_spear_of_melkor_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0017 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0017.t
+	desc = tfw_underdeep_discovery.0017.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_nallagurth_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_nallagurth_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_nallagurth_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0018 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0018.t
+	desc = tfw_underdeep_discovery.0018.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_burning_blade_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_burning_blade_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_burning_blade_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0019 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0019.t
+	desc = tfw_underdeep_discovery.0019.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_rauzgnagli_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_rauzgnagli_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_rauzgnagli_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0020 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0020.t
+	desc = tfw_underdeep_discovery.0020.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_nazgauga_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_nazgauga_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_nazgauga_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0021 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0021.t
+	desc = tfw_underdeep_discovery.0021.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_link_of_angainor_discovered }
+	}
+	immediate = {
+		create_artifact_tfw_link_of_angainor_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+			set_global_variable = { name = tfw_link_of_angainor_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0022 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0022.t
+	desc = tfw_underdeep_discovery.0022.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_grond_discovered }
+		NOT = { any_artifact = { has_variable = tfw_grond } }
+	}
+	immediate = {
+		create_artifact_tfw_grond_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
