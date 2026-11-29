@@ -23,7 +23,7 @@ underdeep_encounters_f1 = {
 		400 = underdeep.1252
 		400 = underdeep.1253
 	}
-	fallback = underdeep_door_fallback
+	fallback = underdeep_rooms_f1_any
 }
 
 underdeep_party_events = {
@@ -45,7 +45,7 @@ underdeep_party_events = {
 		100 = underdeep.5015
 		100 = underdeep.5016
 	}
-	fallback = underdeep_door_fallback
+	fallback = underdeep_rooms_f1_any
 }
 
 underdeep_rooms_f1_any = {
@@ -60,6 +60,7 @@ underdeep_rooms_f1_any = {
 		100 = underdeep.1108
 		100 = underdeep.1109
 		100 = underdeep.1110
+		25 = underdeep.1111
 		100 = underdeep.1112
 		100 = underdeep.1113
 		100 = underdeep.1114
@@ -83,7 +84,7 @@ underdeep_rooms_f1_any = {
 		300 = underdeep.1132
 		300 = underdeep.1133
 	}
-	fallback = underdeep_door_fallback
+	fallback = underdeep_retreat_fallback
 }
 
 underdeep_rooms_f1_danger = {
@@ -147,9 +148,9 @@ underdeep_specials_f1 = {
 		100 = underdeep.8002
 		100 = underdeep.8102
 	}
-	fallback = underdeep_door_fallback
+	fallback = underdeep_rooms_f1_any
 }
 
-underdeep_door_fallback = {
-	events = { underdeep.1401 }
+underdeep_retreat_fallback = {
+	effect = { underdeep_end_with = { ENDING = 7001 } }
 }

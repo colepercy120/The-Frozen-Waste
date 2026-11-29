@@ -78,11 +78,8 @@ underdeep_engine.0010 = {
 					involved_activity = { set_variable = { name = underdeep_fortune_seen value = yes } }
 					trigger_event = { id = underdeep.1260 days = 1 }
 				}
-				40 = {
-					trigger_event = { id = underdeep.1401 days = 1 }
-				}
-				25 = {
-					trigger_event = { id = underdeep.1402 days = 1 }
+				65 = {
+					trigger_event = { on_action = underdeep_rooms_f1_any days = 1 }
 				}
 				15 = {
 					trigger_event = { id = underdeep.1403 days = 1 }
