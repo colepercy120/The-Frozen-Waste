@@ -1,0 +1,461 @@
+create_artifact_tfw_anguirel_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_anguirel_name
+		description = tfw_anguirel_description
+		type = sword
+		visuals = tfw_anguirel
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_anguirel_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_anguirel
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_hurins_axe_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_hurins_axe_name
+		description = tfw_hurins_axe_description
+		type = axe
+		visuals = tfw_hurins_axe
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_hurins_axe_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_hurins_axe
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_shard_of_angrist_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_shard_of_angrist_name
+		description = tfw_shard_of_angrist_description
+		type = miscellaneous
+		visuals = tfw_shard_of_angrist
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_shard_of_angrist_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_shard_of_angrist
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_fingons_broadsword_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_fingons_broadsword_name
+		description = tfw_fingons_broadsword_description
+		type = sword
+		visuals = tfw_fingons_broadsword
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_fingons_broadsword_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_fingons_broadsword
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_kirrauko_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_kirrauko_name
+		description = tfw_kirrauko_description
+		type = axe
+		visuals = tfw_kirrauko
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_kirrauko_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_kirrauko
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_finrods_broadsword_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_finrods_broadsword_name
+		description = tfw_finrods_broadsword_description
+		type = sword
+		visuals = tfw_finrods_broadsword
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_finrods_broadsword_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_finrods_broadsword
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_ringil_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_ringil_name
+		description = tfw_ringil_description
+		type = sword
+		visuals = tfw_ringil
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_ringil_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_ringil
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_nimrist_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_nimrist_name
+		description = tfw_nimrist_description
+		type = sword
+		visuals = tfw_nimrist
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_nimrist_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_nimrist
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_lognor_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_lognor_name
+		description = tfw_lognor_description
+		type = mace
+		visuals = tfw_lognor
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_lognor_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_lognor
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_undamarth_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_undamarth_name
+		description = tfw_undamarth_description
+		type = mace
+		visuals = tfw_undamarth
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_undamarth_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_undamarth
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_pedonor_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_pedonor_name
+		description = tfw_pedonor_description
+		type = mace
+		visuals = tfw_pedonor
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_pedonor_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_pedonor
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_bragolamarth_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_bragolamarth_name
+		description = tfw_bragolamarth_description
+		type = sword
+		visuals = tfw_bragolamarth
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_bragolamarth_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_bragolamarth
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_urgon_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_urgon_name
+		description = tfw_urgon_description
+		type = mace
+		visuals = tfw_urgon
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_urgon_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_urgon
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_morgoths_iron_crown_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_morgoths_iron_crown_name
+		description = tfw_morgoths_iron_crown_description
+		type = helmet
+		visuals = tfw_morgoths_iron_crown
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_morgoths_iron_crown_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_morgoths_iron_crown
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_great_helm_of_utumno_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_great_helm_of_utumno_name
+		description = tfw_great_helm_of_utumno_description
+		type = helmet
+		visuals = tfw_great_helm_of_utumno
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_great_helm_of_utumno_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_great_helm_of_utumno
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_great_spear_of_melkor_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_great_spear_of_melkor_name
+		description = tfw_great_spear_of_melkor_description
+		type = spear
+		visuals = tfw_great_spear_of_melkor
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_great_spear_of_melkor_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_great_spear_of_melkor
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_nallagurth_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_nallagurth_name
+		description = tfw_nallagurth_description
+		type = mace
+		visuals = tfw_nallagurth
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_nallagurth_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_nallagurth
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_burning_blade_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_burning_blade_name
+		description = tfw_burning_blade_description
+		type = sword
+		visuals = tfw_burning_blade
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_burning_blade_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_burning_blade
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_rauzgnagli_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_rauzgnagli_name
+		description = tfw_rauzgnagli_description
+		type = miscellaneous
+		visuals = tfw_rauzgnagli
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_rauzgnagli_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_rauzgnagli
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_nazgauga_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_nazgauga_name
+		description = tfw_nazgauga_description
+		type = miscellaneous
+		visuals = tfw_nazgauga
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_nazgauga_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_nazgauga
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_link_of_angainor_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_illustrious = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_link_of_angainor_name
+		description = tfw_link_of_angainor_description
+		type = miscellaneous
+		visuals = tfw_link_of_angainor
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_link_of_angainor_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_link_of_angainor
+		save_scope_as = epic
+	}
+}

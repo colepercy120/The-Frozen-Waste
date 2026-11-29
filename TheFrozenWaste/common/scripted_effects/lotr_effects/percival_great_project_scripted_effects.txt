@@ -221,3 +221,43 @@ upgrade_angband_durnost_great_building_effect = {
 		set_great_building = wonder_durnost_05
 	}
 }
+
+### Choose the player before Tareg receives the county and empire
+tfw_awaken_tareg = {
+	every_player = {
+		limit = { tfw_frostwood_player = yes }
+		if = {
+			limit = { OR = { NOT = { exists = scope:tfw_highest } highest_held_title_tier > scope:tfw_highest.primary_title.tier } }
+			save_scope_as = tfw_highest
+		}
+	}
+	if = {
+		limit = { exists = scope:tfw_highest }
+		if = {
+			limit = { title:c_frostwood_14.holder ?= { tfw_frostwood_player = yes highest_held_title_tier = scope:tfw_highest.primary_title.tier } }
+			title:c_frostwood_14.holder = { save_scope_as = tfw_tareg_recipient }
+		}
+		else_if = {
+			limit = { scope:founder ?= { tfw_frostwood_player = yes highest_held_title_tier = scope:tfw_highest.primary_title.tier } }
+			scope:founder = { save_scope_as = tfw_tareg_recipient }
+		}
+		else = {
+			random_player = { limit = { tfw_frostwood_player = yes highest_held_title_tier = scope:tfw_highest.primary_title.tier } save_scope_as = tfw_tareg_recipient }
+		}
+	}
+	else = { title:c_frostwood_14.holder = { save_scope_as = tfw_tareg_recipient } }
+	scope:tfw_tareg_recipient = { trigger_event = tfw_situation.0003 }
+}
+
+### Notify the situation even if the sponsor belongs to a different court
+tfw_announce_northern_cleansing = {
+	random_ruler = {
+		limit = { any_character_situation = { situation_type = frozen_waste } }
+		every_character_situation = {
+			limit = { situation_type = frozen_waste }
+			tfw_frozen_waste_monthly_tick = yes
+			every_situation_participant = { trigger_event = $NEWS_EVENT$ }
+		}
+	}
+}
+

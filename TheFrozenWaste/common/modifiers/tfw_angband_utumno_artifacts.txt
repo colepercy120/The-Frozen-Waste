@@ -1,0 +1,113 @@
+tfw_anguirel_modifier = {
+	prowess_no_portrait = 16
+	enemy_hard_casualty_modifier = 0.1
+}
+
+tfw_hurins_axe_modifier = {
+	prowess_no_portrait = 13
+	defender_advantage = 5
+}
+
+tfw_shard_of_angrist_modifier = {
+	monthly_prestige = 0.75
+	monthly_crafting_lifestyle_xp_gain_mult = 0.15
+}
+
+tfw_fingons_broadsword_modifier = {
+	prowess_no_portrait = 14
+	martial = 3
+	monthly_prestige = 0.5
+}
+
+tfw_kirrauko_modifier = {
+	prowess_no_portrait = 17
+	different_faith_opinion = -5
+	controlled_province_advantage = 5
+}
+
+tfw_finrods_broadsword_modifier = {
+	prowess_no_portrait = 13
+	diplomacy = 3
+	monthly_piety = 0.5
+}
+
+tfw_ringil_modifier = {
+	prowess_no_portrait = 22
+	martial = 3
+	negate_prowess_penalty_add = 4
+}
+
+tfw_nimrist_modifier = {
+	prowess_no_portrait = 18
+	dread_baseline_add = 10
+}
+
+tfw_lognor_modifier = {
+	prowess_no_portrait = 11
+	dread_baseline_add = 12
+}
+
+tfw_undamarth_modifier = {
+	prowess_no_portrait = 12
+	defender_advantage = 4
+}
+
+tfw_pedonor_modifier = {
+	prowess_no_portrait = 14
+	dread_baseline_add = 15
+}
+
+tfw_bragolamarth_modifier = {
+	prowess_no_portrait = 17
+	enemy_hard_casualty_modifier = 0.12
+}
+
+tfw_urgon_modifier = {
+	prowess_no_portrait = 15
+	martial = 3
+	dread_baseline_add = 8
+}
+
+tfw_morgoths_iron_crown_modifier = {
+	monthly_prestige = 1.5
+	dread_baseline_add = 20
+	martial = 2
+}
+
+tfw_great_helm_of_utumno_modifier = {
+	prowess_no_portrait = 9
+	dread_baseline_add = 12
+	monthly_piety = -0.5
+}
+
+tfw_great_spear_of_melkor_modifier = {
+	prowess_no_portrait = 18
+	pikemen_damage_mult = 0.12
+}
+
+tfw_nallagurth_modifier = {
+	prowess_no_portrait = 17
+	enemy_hard_casualty_modifier = 0.14
+}
+
+tfw_burning_blade_modifier = {
+	prowess_no_portrait = 15
+	dread_baseline_add = 8
+	enemy_hard_casualty_modifier = 0.05
+}
+
+tfw_rauzgnagli_modifier = {
+	learning = 3
+	monthly_prestige = 0.5
+}
+
+tfw_nazgauga_modifier = {
+	intrigue = 3
+	dread_baseline_add = 10
+	monthly_piety = -0.25
+}
+
+tfw_link_of_angainor_modifier = {
+	monthly_piety = 1
+	learning = 2
+}
