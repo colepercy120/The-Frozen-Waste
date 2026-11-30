@@ -10,14 +10,14 @@ activity_underdeep_delve = {
 	can_start_showing_failures_only = {
 		is_available_adult = yes
 		is_at_war = no
-		custom_tooltip = {
-			text = underdeep_no_entrances
-			any_sub_realm_county = {
-				any_county_province = {
-					has_province_modifier = underdeep_entrance_modifier
-				}
-			}
-		}
+		#custom_tooltip = {
+		#	text = underdeep_no_entrances
+		#	any_sub_realm_county = {
+		#		any_county_province = {
+		#			has_province_modifier = underdeep_entrance_modifier
+		#		}
+		#	}
+		#}
 	}
 
 	is_valid = {
@@ -201,15 +201,16 @@ activity_underdeep_delve = {
 	province_description = { desc = activity_underdeep_delve_province_desc }
 
 	is_location_valid = {
-		custom_tooltip = {
-			text = activity_underdeep_delve_location_check
-			geographical_region = underdeep_entrances
-		}
-		
-		custom_tooltip = {
-			text = activity_underdeep_delve_existing_chasm
-			has_province_modifier = underdeep_entrance_modifier
-		}
+		#custom_tooltip = {
+		#	text = activity_underdeep_delve_location_check
+		#	geographical_region = underdeep_entrances
+		#}
+		#
+		#custom_tooltip = {
+		#	text = activity_underdeep_delve_existing_chasm
+		#	has_province_modifier = underdeep_entrance_modifier
+		#}
+		always = yes
 	}
 
 	province_score = {
