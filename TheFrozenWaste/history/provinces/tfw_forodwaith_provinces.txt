@@ -5454,9 +5454,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_iron_spine_pass_3 | Province 8037
 8037 = {
 	buildings = {
-		dwarven_depths_03
+		castle_03
 	}
-	holding = dwarven_holding
+	holding = castle_holding
 	religion = faith_unbowed
 	culture = adlantrim
 
@@ -5789,9 +5789,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_iron_spine_6 | Province 8131
 8131 = {
 	buildings = {
-		dwarven_depths_02
+		castle_02
 	}
-	holding = dwarven_holding
+	holding = castle_holding
 	religion = faith_unbowed
 	culture = adlantrim
 
