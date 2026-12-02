@@ -2,7 +2,7 @@
 # UMLI CHARACTER LINES - 6700 TO 7200
 # ============================================================
 # Culture: umli
-# Faith: faith_khazad
+# Faith: faith_umli
 # Base-stat total (diplomacy + martial + stewardship +
 # intrigue + learning + prowess): 20-30 for every character.
 # Umli are short humans, NOT Dwarves:
@@ -31,7 +31,7 @@ tfw_lineofumli_motsognir_001 = { # Founder; ROYAL LINE
 	name = tfw_lineofumli_motsognir_001_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -65,7 +65,7 @@ tfw_lineoflowborn_umli_001 = { # Lowborn spouse of Sindri
 	name = tfw_lineoflowborn_umli_001_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -100,7 +100,7 @@ tfw_lineofumli_motsognir_002 = { # Generation 1 continuation
 	name = tfw_lineofumli_motsognir_002_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_001
@@ -137,7 +137,7 @@ tfw_lineoflowborn_umli_002 = { # Lowborn spouse into House Motsognir (generation
 	name = tfw_lineoflowborn_umli_002_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -167,7 +167,7 @@ tfw_lineofumli_motsognir_003 = { # Generation 1 sibling
 	name = tfw_lineofumli_motsognir_003_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_001
@@ -201,7 +201,7 @@ tfw_lineofumli_motsognir_004 = { # Generation 1 sibling
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_001
@@ -239,7 +239,7 @@ tfw_lineofumli_motsognir_005 = { # Generation 2 continuation
 	name = tfw_lineofumli_motsognir_005_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_002
@@ -276,7 +276,7 @@ tfw_lineoflowborn_umli_003 = { # Lowborn spouse into House Motsognir (generation
 	name = tfw_lineoflowborn_umli_003_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -306,7 +306,7 @@ tfw_lineofumli_motsognir_006 = { # Generation 2 sibling
 	name = tfw_lineofumli_motsognir_006_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_002
@@ -340,7 +340,7 @@ tfw_lineofumli_motsognir_007 = { # Generation 2 sibling
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_002
@@ -378,7 +378,7 @@ tfw_lineofumli_motsognir_008 = { # Generation 3 continuation
 	name = tfw_lineofumli_motsognir_008_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_005
@@ -415,7 +415,7 @@ tfw_lineoflowborn_umli_004 = { # Lowborn spouse into House Motsognir (generation
 	name = tfw_lineoflowborn_umli_004_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = honest
@@ -445,7 +445,7 @@ tfw_lineofumli_motsognir_009 = { # Generation 3 sibling
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_005
@@ -478,7 +478,7 @@ tfw_lineofumli_motsognir_010 = { # Generation 3 sibling
 	name = tfw_lineofumli_motsognir_010_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_005
@@ -511,7 +511,7 @@ tfw_lineofumli_motsognir_011 = { # Generation 3 sibling
 	name = tfw_lineofumli_motsognir_011_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_005
@@ -549,7 +549,7 @@ tfw_lineofumli_motsognir_012 = { # Generation 4 continuation
 	name = tfw_lineofumli_motsognir_012_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_008
@@ -587,7 +587,7 @@ tfw_lineofumli_motsognir_013 = { # Generation 4 sibling
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_008
@@ -625,7 +625,7 @@ tfw_lineofumli_motsognir_014 = { # Generation 5 continuation
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_012
@@ -661,7 +661,7 @@ tfw_lineofumli_motsognir_014 = { # Generation 5 continuation
 tfw_lineoflowborn_umli_005 = { # Lowborn spouse into House Motsognir (generation 5)
 	name = tfw_lineoflowborn_umli_005_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = shy
@@ -690,7 +690,7 @@ tfw_lineofumli_motsognir_015 = { # Generation 5 sibling
 	name = tfw_lineofumli_motsognir_015_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_012
@@ -724,7 +724,7 @@ tfw_lineofumli_motsognir_016 = { # Generation 5 sibling
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_012
@@ -758,7 +758,7 @@ tfw_lineofumli_motsognir_017 = { # Generation 5 sibling
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_012
@@ -797,7 +797,7 @@ tfw_lineofumli_motsognir_018 = { # Generation 6 continuation
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_005
@@ -833,7 +833,7 @@ tfw_lineofumli_motsognir_018 = { # Generation 6 continuation
 tfw_lineoflowborn_umli_006 = { # Lowborn spouse into House Motsognir (generation 6)
 	name = tfw_lineoflowborn_umli_006_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -863,7 +863,7 @@ tfw_lineofumli_motsognir_019 = { # Generation 6 sibling
 	name = tfw_lineofumli_motsognir_019_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_005
@@ -901,7 +901,7 @@ tfw_lineofumli_motsognir_020 = { # Generation 7 continuation
 	name = tfw_lineofumli_motsognir_020_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_006
@@ -938,7 +938,7 @@ tfw_lineoflowborn_umli_007 = { # Lowborn spouse into House Motsognir (generation
 	name = tfw_lineoflowborn_umli_007_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -968,7 +968,7 @@ tfw_lineofumli_motsognir_021 = { # Generation 7 sibling
 	name = tfw_lineofumli_motsognir_021_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_006
@@ -1002,7 +1002,7 @@ tfw_lineofumli_motsognir_022 = { # Generation 7 sibling
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_006
@@ -1036,7 +1036,7 @@ tfw_lineofumli_motsognir_023 = { # Generation 7 sibling
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_006
@@ -1074,7 +1074,7 @@ tfw_lineofumli_motsognir_024 = { # Generation 8 continuation
 	name = tfw_lineofumli_motsognir_024_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_020
@@ -1111,7 +1111,7 @@ tfw_lineoflowborn_umli_008 = { # Lowborn spouse into House Motsognir (generation
 	name = tfw_lineoflowborn_umli_008_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = temperate
@@ -1141,7 +1141,7 @@ tfw_lineofumli_motsognir_025 = { # Generation 8 sibling; spouse into House Nori
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_020
@@ -1179,7 +1179,7 @@ tfw_lineofumli_motsognir_026 = { # Generation 9 continuation
 	name = tfw_lineofumli_motsognir_026_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_024
@@ -1216,7 +1216,7 @@ tfw_lineoflowborn_umli_009 = { # Lowborn spouse into House Motsognir (generation
 	name = tfw_lineoflowborn_umli_009_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = craven
@@ -1246,7 +1246,7 @@ tfw_lineofumli_motsognir_027 = { # Generation 9 sibling
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_024
@@ -1279,7 +1279,7 @@ tfw_lineofumli_motsognir_028 = { # Generation 9 sibling
 	name = tfw_lineofumli_motsognir_028_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_024
@@ -1317,7 +1317,7 @@ tfw_lineofumli_motsognir_029 = { # Generation 10 continuation
 	name = tfw_lineofumli_motsognir_029_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_026
@@ -1354,7 +1354,7 @@ tfw_lineoflowborn_umli_010 = { # Lowborn spouse into House Motsognir (generation
 	name = tfw_lineoflowborn_umli_010_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -1384,7 +1384,7 @@ tfw_lineofumli_motsognir_030 = { # Generation 10 sibling
 	name = tfw_lineofumli_motsognir_030_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_026
@@ -1417,7 +1417,7 @@ tfw_lineofumli_motsognir_031 = { # Generation 10 sibling
 	name = tfw_lineofumli_motsognir_031_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_026
@@ -1455,7 +1455,7 @@ tfw_lineofumli_motsognir_032 = { # Generation 11 continuation
 	name = tfw_lineofumli_motsognir_032_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_029
@@ -1492,7 +1492,7 @@ tfw_lineoflowborn_umli_011 = { # Lowborn spouse into House Motsognir (generation
 	name = tfw_lineoflowborn_umli_011_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -1522,7 +1522,7 @@ tfw_lineofumli_motsognir_033 = { # Generation 11 sibling
 	name = tfw_lineofumli_motsognir_033_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_029
@@ -1556,7 +1556,7 @@ tfw_lineofumli_motsognir_034 = { # Generation 11 sibling
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_029
@@ -1594,7 +1594,7 @@ tfw_lineofumli_motsognir_035 = { # Generation 12 continuation
 	name = tfw_lineofumli_motsognir_035_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_032
@@ -1631,7 +1631,7 @@ tfw_lineoflowborn_umli_012 = { # Lowborn spouse into House Motsognir (generation
 	name = tfw_lineoflowborn_umli_012_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -1661,7 +1661,7 @@ tfw_lineofumli_motsognir_036 = { # Generation 12 sibling
 	name = tfw_lineofumli_motsognir_036_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_032
@@ -1693,7 +1693,7 @@ tfw_lineofumli_motsognir_037 = { # Generation 12 sibling
 	name = tfw_lineofumli_motsognir_037_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_032
@@ -1731,7 +1731,7 @@ tfw_lineofumli_motsognir_038 = { # Generation 13 continuation
 	name = tfw_lineofumli_motsognir_038_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_035
@@ -1768,7 +1768,7 @@ tfw_lineoflowborn_umli_013 = { # Lowborn spouse into House Motsognir (generation
 	name = tfw_lineoflowborn_umli_013_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -1799,7 +1799,7 @@ tfw_lineofumli_motsognir_039 = { # Generation 13 sibling
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_035
@@ -1831,7 +1831,7 @@ tfw_lineofumli_motsognir_040 = { # Generation 13 sibling
 	name = tfw_lineofumli_motsognir_040_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_035
@@ -1864,7 +1864,7 @@ tfw_lineofumli_motsognir_041 = { # Generation 13 sibling
 	name = tfw_lineofumli_motsognir_041_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_035
@@ -1902,7 +1902,7 @@ tfw_lineofumli_motsognir_042 = { # Generation 14 continuation
 	name = tfw_lineofumli_motsognir_042_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_038
@@ -1939,7 +1939,7 @@ tfw_lineofumli_motsognir_043 = { # Generation 14 sibling
 	name = tfw_lineofumli_motsognir_043_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_038
@@ -1977,7 +1977,7 @@ tfw_lineofumli_motsognir_044 = { # Generation 15 continuation
 	name = tfw_lineofumli_motsognir_044_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_042
@@ -2014,7 +2014,7 @@ tfw_lineoflowborn_umli_014 = { # Lowborn spouse into House Motsognir (generation
 	name = tfw_lineoflowborn_umli_014_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -2041,7 +2041,7 @@ tfw_lineofumli_motsognir_045 = { # Generation 15 sibling
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_042
@@ -2075,7 +2075,7 @@ tfw_lineofumli_motsognir_046 = { # Generation 16 continuation
 	name = tfw_lineofumli_motsognir_046_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_044
@@ -2108,7 +2108,7 @@ tfw_lineoflowborn_umli_015 = { # Lowborn spouse into House Motsognir (generation
 	name = tfw_lineoflowborn_umli_015_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = stubborn
@@ -2134,7 +2134,7 @@ tfw_lineofumli_motsognir_047 = { # Generation 16 sibling
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_044
@@ -2164,7 +2164,7 @@ tfw_lineofumli_motsognir_048 = { # Generation 16 sibling
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_044
@@ -2198,7 +2198,7 @@ tfw_lineofumli_motsognir_049 = { # Generation 17 continuation
 	name = tfw_lineofumli_motsognir_049_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_046
@@ -2228,7 +2228,7 @@ tfw_lineofumli_motsognir_050 = { # Generation 17 sibling
 	female = yes
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_046
@@ -2257,7 +2257,7 @@ tfw_lineofumli_motsognir_051 = { # Generation 17 sibling
 	name = tfw_lineofumli_motsognir_051_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_046
@@ -2286,7 +2286,7 @@ tfw_lineofumli_motsognir_052 = { # Generation 17 sibling
 	name = tfw_lineofumli_motsognir_052_name
 
 	dynasty = dynasty_umli_motsognir
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_motsognir_046
@@ -2320,7 +2320,7 @@ tfw_lineofumli_dvalin_001 = { # Founder
 	name = tfw_lineofumli_dvalin_001_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -2354,7 +2354,7 @@ tfw_lineoflowborn_umli_016 = { # Lowborn spouse of Dvalin
 	name = tfw_lineoflowborn_umli_016_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -2389,7 +2389,7 @@ tfw_lineofumli_dvalin_002 = { # Generation 1 continuation
 	name = tfw_lineofumli_dvalin_002_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_001
@@ -2426,7 +2426,7 @@ tfw_lineoflowborn_umli_017 = { # Lowborn spouse into House Dvalin (generation 1)
 	name = tfw_lineoflowborn_umli_017_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -2456,7 +2456,7 @@ tfw_lineofumli_dvalin_003 = { # Generation 1 sibling
 	name = tfw_lineofumli_dvalin_003_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_001
@@ -2494,7 +2494,7 @@ tfw_lineofumli_dvalin_004 = { # Generation 2 continuation
 	name = tfw_lineofumli_dvalin_004_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_002
@@ -2531,7 +2531,7 @@ tfw_lineoflowborn_umli_018 = { # Lowborn spouse into House Dvalin (generation 2)
 	name = tfw_lineoflowborn_umli_018_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -2562,7 +2562,7 @@ tfw_lineofumli_dvalin_005 = { # Generation 2 sibling
 	female = yes
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_002
@@ -2600,7 +2600,7 @@ tfw_lineofumli_dvalin_006 = { # Generation 3 continuation
 	name = tfw_lineofumli_dvalin_006_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_004
@@ -2637,7 +2637,7 @@ tfw_lineoflowborn_umli_019 = { # Lowborn spouse into House Dvalin (generation 3)
 	name = tfw_lineoflowborn_umli_019_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -2667,7 +2667,7 @@ tfw_lineofumli_dvalin_007 = { # Generation 3 sibling
 	name = tfw_lineofumli_dvalin_007_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_004
@@ -2700,7 +2700,7 @@ tfw_lineofumli_dvalin_008 = { # Generation 3 sibling
 	name = tfw_lineofumli_dvalin_008_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_004
@@ -2739,7 +2739,7 @@ tfw_lineofumli_dvalin_009 = { # Generation 4 continuation
 	female = yes
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_006
@@ -2775,7 +2775,7 @@ tfw_lineofumli_dvalin_009 = { # Generation 4 continuation
 tfw_lineoflowborn_umli_020 = { # Lowborn spouse into House Dvalin (generation 4)
 	name = tfw_lineoflowborn_umli_020_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -2806,7 +2806,7 @@ tfw_lineofumli_dvalin_010 = { # Generation 4 sibling; spouse into House Motsogni
 	female = yes
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_006
@@ -2844,7 +2844,7 @@ tfw_lineofumli_dvalin_011 = { # Generation 5 continuation
 	name = tfw_lineofumli_dvalin_011_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_020
@@ -2881,7 +2881,7 @@ tfw_lineoflowborn_umli_021 = { # Lowborn spouse into House Dvalin (generation 5)
 	name = tfw_lineoflowborn_umli_021_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -2911,7 +2911,7 @@ tfw_lineofumli_dvalin_012 = { # Generation 5 sibling
 	name = tfw_lineofumli_dvalin_012_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_020
@@ -2944,7 +2944,7 @@ tfw_lineofumli_dvalin_013 = { # Generation 5 sibling
 	name = tfw_lineofumli_dvalin_013_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_020
@@ -2977,7 +2977,7 @@ tfw_lineofumli_dvalin_014 = { # Generation 5 sibling
 	name = tfw_lineofumli_dvalin_014_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_020
@@ -3015,7 +3015,7 @@ tfw_lineofumli_dvalin_015 = { # Generation 6 continuation
 	name = tfw_lineofumli_dvalin_015_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_011
@@ -3052,7 +3052,7 @@ tfw_lineoflowborn_umli_022 = { # Lowborn spouse into House Dvalin (generation 6)
 	name = tfw_lineoflowborn_umli_022_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -3082,7 +3082,7 @@ tfw_lineofumli_dvalin_016 = { # Generation 6 sibling
 	name = tfw_lineofumli_dvalin_016_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_011
@@ -3116,7 +3116,7 @@ tfw_lineofumli_dvalin_017 = { # Generation 6 sibling
 	female = yes
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_011
@@ -3154,7 +3154,7 @@ tfw_lineofumli_dvalin_018 = { # Generation 7 continuation
 	name = tfw_lineofumli_dvalin_018_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_015
@@ -3191,7 +3191,7 @@ tfw_lineoflowborn_umli_023 = { # Lowborn spouse into House Dvalin (generation 7)
 	name = tfw_lineoflowborn_umli_023_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -3222,7 +3222,7 @@ tfw_lineofumli_dvalin_019 = { # Generation 7 sibling
 	female = yes
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_015
@@ -3255,7 +3255,7 @@ tfw_lineofumli_dvalin_020 = { # Generation 7 sibling
 	name = tfw_lineofumli_dvalin_020_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_015
@@ -3289,7 +3289,7 @@ tfw_lineofumli_dvalin_021 = { # Generation 7 sibling
 	female = yes
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_015
@@ -3327,7 +3327,7 @@ tfw_lineofumli_dvalin_022 = { # Generation 8 continuation
 	name = tfw_lineofumli_dvalin_022_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_018
@@ -3364,7 +3364,7 @@ tfw_lineoflowborn_umli_024 = { # Lowborn spouse into House Dvalin (generation 8)
 	name = tfw_lineoflowborn_umli_024_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -3394,7 +3394,7 @@ tfw_lineofumli_dvalin_023 = { # Generation 8 sibling
 	name = tfw_lineofumli_dvalin_023_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_018
@@ -3427,7 +3427,7 @@ tfw_lineofumli_dvalin_024 = { # Generation 8 sibling
 	name = tfw_lineofumli_dvalin_024_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_018
@@ -3465,7 +3465,7 @@ tfw_lineofumli_dvalin_025 = { # Generation 9 continuation
 	name = tfw_lineofumli_dvalin_025_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_022
@@ -3502,7 +3502,7 @@ tfw_lineoflowborn_umli_025 = { # Lowborn spouse into House Dvalin (generation 9)
 	name = tfw_lineoflowborn_umli_025_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -3532,7 +3532,7 @@ tfw_lineofumli_dvalin_026 = { # Generation 9 sibling
 	name = tfw_lineofumli_dvalin_026_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_022
@@ -3566,7 +3566,7 @@ tfw_lineofumli_dvalin_027 = { # Generation 9 sibling
 	female = yes
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_022
@@ -3604,7 +3604,7 @@ tfw_lineofumli_dvalin_028 = { # Generation 10 continuation
 	name = tfw_lineofumli_dvalin_028_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_025
@@ -3641,7 +3641,7 @@ tfw_lineofumli_dvalin_029 = { # Generation 10 sibling
 	name = tfw_lineofumli_dvalin_029_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_025
@@ -3680,7 +3680,7 @@ tfw_lineofumli_dvalin_030 = { # Generation 11 continuation
 	female = yes
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_028
@@ -3716,7 +3716,7 @@ tfw_lineofumli_dvalin_030 = { # Generation 11 continuation
 tfw_lineoflowborn_umli_026 = { # Lowborn spouse into House Dvalin (generation 11)
 	name = tfw_lineoflowborn_umli_026_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -3746,7 +3746,7 @@ tfw_lineofumli_dvalin_031 = { # Generation 11 sibling
 	name = tfw_lineofumli_dvalin_031_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_028
@@ -3779,7 +3779,7 @@ tfw_lineofumli_dvalin_032 = { # Generation 11 sibling
 	name = tfw_lineofumli_dvalin_032_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_028
@@ -3817,7 +3817,7 @@ tfw_lineofumli_dvalin_033 = { # Generation 12 continuation
 	name = tfw_lineofumli_dvalin_033_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_026
@@ -3854,7 +3854,7 @@ tfw_lineoflowborn_umli_027 = { # Lowborn spouse into House Dvalin (generation 12
 	name = tfw_lineoflowborn_umli_027_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -3885,7 +3885,7 @@ tfw_lineofumli_dvalin_034 = { # Generation 12 sibling
 	female = yes
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_026
@@ -3919,7 +3919,7 @@ tfw_lineofumli_dvalin_035 = { # Generation 12 sibling
 	female = yes
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_026
@@ -3957,7 +3957,7 @@ tfw_lineofumli_dvalin_036 = { # Generation 13 continuation
 	name = tfw_lineofumli_dvalin_036_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_033
@@ -3994,7 +3994,7 @@ tfw_lineoflowborn_umli_028 = { # Lowborn spouse into House Dvalin (generation 13
 	name = tfw_lineoflowborn_umli_028_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -4024,7 +4024,7 @@ tfw_lineofumli_dvalin_037 = { # Generation 13 sibling
 	name = tfw_lineofumli_dvalin_037_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_033
@@ -4057,7 +4057,7 @@ tfw_lineofumli_dvalin_038 = { # Generation 13 sibling
 	name = tfw_lineofumli_dvalin_038_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_033
@@ -4095,7 +4095,7 @@ tfw_lineofumli_dvalin_039 = { # Generation 14 continuation
 	name = tfw_lineofumli_dvalin_039_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_036
@@ -4132,7 +4132,7 @@ tfw_lineoflowborn_umli_029 = { # Lowborn spouse into House Dvalin (generation 14
 	name = tfw_lineoflowborn_umli_029_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -4162,7 +4162,7 @@ tfw_lineofumli_dvalin_040 = { # Generation 14 sibling
 	name = tfw_lineofumli_dvalin_040_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_036
@@ -4195,7 +4195,7 @@ tfw_lineofumli_dvalin_041 = { # Generation 14 sibling
 	female = yes
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_036
@@ -4233,7 +4233,7 @@ tfw_lineofumli_dvalin_042 = { # Generation 15 continuation
 	name = tfw_lineofumli_dvalin_042_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_039
@@ -4266,7 +4266,7 @@ tfw_lineoflowborn_umli_030 = { # Lowborn spouse into House Dvalin (generation 15
 	name = tfw_lineoflowborn_umli_030_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -4293,7 +4293,7 @@ tfw_lineofumli_dvalin_043 = { # Generation 15 sibling
 	female = yes
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_039
@@ -4331,7 +4331,7 @@ tfw_lineofumli_dvalin_044 = { # Generation 16 continuation
 	name = tfw_lineofumli_dvalin_044_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_042
@@ -4364,7 +4364,7 @@ tfw_lineoflowborn_umli_031 = { # Lowborn spouse into House Dvalin (generation 16
 	name = tfw_lineoflowborn_umli_031_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -4390,7 +4390,7 @@ tfw_lineofumli_dvalin_045 = { # Generation 16 sibling
 	name = tfw_lineofumli_dvalin_045_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_042
@@ -4419,7 +4419,7 @@ tfw_lineofumli_dvalin_046 = { # Generation 16 sibling
 	name = tfw_lineofumli_dvalin_046_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_042
@@ -4454,7 +4454,7 @@ tfw_lineofumli_dvalin_047 = { # Generation 17 continuation
 	female = yes
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_044
@@ -4483,7 +4483,7 @@ tfw_lineofumli_dvalin_048 = { # Generation 17 sibling
 	female = yes
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_044
@@ -4512,7 +4512,7 @@ tfw_lineofumli_dvalin_049 = { # Generation 17 sibling
 	name = tfw_lineofumli_dvalin_049_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_044
@@ -4541,7 +4541,7 @@ tfw_lineofumli_dvalin_050 = { # Generation 17 sibling
 	name = tfw_lineofumli_dvalin_050_name
 
 	dynasty = dynasty_umli_dvalin
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_dvalin_044
@@ -4575,7 +4575,7 @@ tfw_lineofumli_brokkr_001 = { # Founder
 	name = tfw_lineofumli_brokkr_001_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -4609,7 +4609,7 @@ tfw_lineoflowborn_umli_032 = { # Lowborn spouse of Brokkr
 	name = tfw_lineoflowborn_umli_032_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -4644,7 +4644,7 @@ tfw_lineofumli_brokkr_002 = { # Generation 1 continuation
 	name = tfw_lineofumli_brokkr_002_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_001
@@ -4681,7 +4681,7 @@ tfw_lineoflowborn_umli_033 = { # Lowborn spouse into House Brokkr (generation 1)
 	name = tfw_lineoflowborn_umli_033_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = stubborn
@@ -4710,7 +4710,7 @@ tfw_lineofumli_brokkr_003 = { # Generation 1 sibling
 	name = tfw_lineofumli_brokkr_003_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_001
@@ -4742,7 +4742,7 @@ tfw_lineofumli_brokkr_004 = { # Generation 1 sibling
 	name = tfw_lineofumli_brokkr_004_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_001
@@ -4780,7 +4780,7 @@ tfw_lineofumli_brokkr_005 = { # Generation 2 continuation
 	name = tfw_lineofumli_brokkr_005_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_002
@@ -4817,7 +4817,7 @@ tfw_lineoflowborn_umli_034 = { # Lowborn spouse into House Brokkr (generation 2)
 	name = tfw_lineoflowborn_umli_034_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -4848,7 +4848,7 @@ tfw_lineofumli_brokkr_006 = { # Generation 2 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_002
@@ -4881,7 +4881,7 @@ tfw_lineofumli_brokkr_007 = { # Generation 2 sibling
 	name = tfw_lineofumli_brokkr_007_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_002
@@ -4919,7 +4919,7 @@ tfw_lineofumli_brokkr_008 = { # Generation 3 continuation
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_005
@@ -4955,7 +4955,7 @@ tfw_lineofumli_brokkr_008 = { # Generation 3 continuation
 tfw_lineoflowborn_umli_035 = { # Lowborn spouse into House Brokkr (generation 3)
 	name = tfw_lineoflowborn_umli_035_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = generous
@@ -4985,7 +4985,7 @@ tfw_lineofumli_brokkr_009 = { # Generation 3 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_005
@@ -5019,7 +5019,7 @@ tfw_lineofumli_brokkr_010 = { # Generation 3 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_005
@@ -5058,7 +5058,7 @@ tfw_lineofumli_brokkr_011 = { # Generation 4 continuation
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_035
@@ -5094,7 +5094,7 @@ tfw_lineofumli_brokkr_011 = { # Generation 4 continuation
 tfw_lineoflowborn_umli_036 = { # Lowborn spouse into House Brokkr (generation 4)
 	name = tfw_lineoflowborn_umli_036_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = gregarious
@@ -5124,7 +5124,7 @@ tfw_lineofumli_brokkr_012 = { # Generation 4 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_035
@@ -5157,7 +5157,7 @@ tfw_lineofumli_brokkr_013 = { # Generation 4 sibling
 	name = tfw_lineofumli_brokkr_013_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_035
@@ -5195,7 +5195,7 @@ tfw_lineofumli_brokkr_014 = { # Generation 5 continuation
 	name = tfw_lineofumli_brokkr_014_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_036
@@ -5233,7 +5233,7 @@ tfw_lineofumli_brokkr_015 = { # Generation 5 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_036
@@ -5267,7 +5267,7 @@ tfw_lineofumli_brokkr_016 = { # Generation 5 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_036
@@ -5301,7 +5301,7 @@ tfw_lineofumli_brokkr_017 = { # Generation 5 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_036
@@ -5339,7 +5339,7 @@ tfw_lineofumli_brokkr_018 = { # Generation 6 continuation
 	name = tfw_lineofumli_brokkr_018_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_014
@@ -5376,7 +5376,7 @@ tfw_lineoflowborn_umli_037 = { # Lowborn spouse into House Brokkr (generation 6)
 	name = tfw_lineoflowborn_umli_037_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -5407,7 +5407,7 @@ tfw_lineofumli_brokkr_019 = { # Generation 6 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_014
@@ -5441,7 +5441,7 @@ tfw_lineofumli_brokkr_020 = { # Generation 6 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_014
@@ -5473,7 +5473,7 @@ tfw_lineofumli_brokkr_021 = { # Generation 6 sibling
 	name = tfw_lineofumli_brokkr_021_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_014
@@ -5511,7 +5511,7 @@ tfw_lineofumli_brokkr_022 = { # Generation 7 continuation
 	name = tfw_lineofumli_brokkr_022_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_018
@@ -5548,7 +5548,7 @@ tfw_lineoflowborn_umli_038 = { # Lowborn spouse into House Brokkr (generation 7)
 	name = tfw_lineoflowborn_umli_038_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -5578,7 +5578,7 @@ tfw_lineofumli_brokkr_023 = { # Generation 7 sibling
 	name = tfw_lineofumli_brokkr_023_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_018
@@ -5611,7 +5611,7 @@ tfw_lineofumli_brokkr_024 = { # Generation 7 sibling
 	name = tfw_lineofumli_brokkr_024_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_018
@@ -5649,7 +5649,7 @@ tfw_lineofumli_brokkr_025 = { # Generation 8 continuation
 	name = tfw_lineofumli_brokkr_025_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_022
@@ -5686,7 +5686,7 @@ tfw_lineoflowborn_umli_039 = { # Lowborn spouse into House Brokkr (generation 8)
 	name = tfw_lineoflowborn_umli_039_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -5716,7 +5716,7 @@ tfw_lineofumli_brokkr_026 = { # Generation 8 sibling
 	name = tfw_lineofumli_brokkr_026_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_022
@@ -5755,7 +5755,7 @@ tfw_lineofumli_brokkr_027 = { # Generation 9 continuation
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_025
@@ -5791,7 +5791,7 @@ tfw_lineofumli_brokkr_027 = { # Generation 9 continuation
 tfw_lineoflowborn_umli_040 = { # Lowborn spouse into House Brokkr (generation 9)
 	name = tfw_lineoflowborn_umli_040_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -5821,7 +5821,7 @@ tfw_lineofumli_brokkr_028 = { # Generation 9 sibling
 	name = tfw_lineofumli_brokkr_028_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_025
@@ -5855,7 +5855,7 @@ tfw_lineofumli_brokkr_029 = { # Generation 9 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_025
@@ -5893,7 +5893,7 @@ tfw_lineofumli_brokkr_030 = { # Generation 10 continuation
 	name = tfw_lineofumli_brokkr_030_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_040
@@ -5930,7 +5930,7 @@ tfw_lineoflowborn_umli_041 = { # Lowborn spouse into House Brokkr (generation 10
 	name = tfw_lineoflowborn_umli_041_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = paranoid
@@ -5960,7 +5960,7 @@ tfw_lineofumli_brokkr_031 = { # Generation 10 sibling; spouse into House Dvalin
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_040
@@ -5993,7 +5993,7 @@ tfw_lineofumli_brokkr_032 = { # Generation 10 sibling
 	name = tfw_lineofumli_brokkr_032_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_040
@@ -6031,7 +6031,7 @@ tfw_lineofumli_brokkr_033 = { # Generation 11 continuation
 	name = tfw_lineofumli_brokkr_033_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_030
@@ -6068,7 +6068,7 @@ tfw_lineoflowborn_umli_042 = { # Lowborn spouse into House Brokkr (generation 11
 	name = tfw_lineoflowborn_umli_042_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -6098,7 +6098,7 @@ tfw_lineofumli_brokkr_034 = { # Generation 11 sibling
 	name = tfw_lineofumli_brokkr_034_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_030
@@ -6136,7 +6136,7 @@ tfw_lineofumli_brokkr_035 = { # Generation 12 continuation
 	name = tfw_lineofumli_brokkr_035_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_033
@@ -6173,7 +6173,7 @@ tfw_lineoflowborn_umli_043 = { # Lowborn spouse into House Brokkr (generation 12
 	name = tfw_lineoflowborn_umli_043_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -6204,7 +6204,7 @@ tfw_lineofumli_brokkr_036 = { # Generation 12 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_033
@@ -6242,7 +6242,7 @@ tfw_lineofumli_brokkr_037 = { # Generation 13 continuation
 	name = tfw_lineofumli_brokkr_037_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_035
@@ -6278,7 +6278,7 @@ tfw_lineoflowborn_umli_044 = { # Lowborn spouse into House Brokkr (generation 13
 	name = tfw_lineoflowborn_umli_044_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -6309,7 +6309,7 @@ tfw_lineofumli_brokkr_038 = { # Generation 13 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_035
@@ -6342,7 +6342,7 @@ tfw_lineofumli_brokkr_039 = { # Generation 13 sibling
 	name = tfw_lineofumli_brokkr_039_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_035
@@ -6376,7 +6376,7 @@ tfw_lineofumli_brokkr_040 = { # Generation 13 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_035
@@ -6414,7 +6414,7 @@ tfw_lineofumli_brokkr_041 = { # Generation 14 continuation
 	name = tfw_lineofumli_brokkr_041_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_037
@@ -6451,7 +6451,7 @@ tfw_lineoflowborn_umli_045 = { # Lowborn spouse into House Brokkr (generation 14
 	name = tfw_lineoflowborn_umli_045_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -6482,7 +6482,7 @@ tfw_lineofumli_brokkr_042 = { # Generation 14 sibling; spouse into House Motsogn
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_037
@@ -6516,7 +6516,7 @@ tfw_lineofumli_brokkr_043 = { # Generation 14 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_037
@@ -6554,7 +6554,7 @@ tfw_lineofumli_brokkr_044 = { # Generation 15 continuation
 	name = tfw_lineofumli_brokkr_044_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_041
@@ -6591,7 +6591,7 @@ tfw_lineoflowborn_umli_046 = { # Lowborn spouse into House Brokkr (generation 15
 	name = tfw_lineoflowborn_umli_046_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -6621,7 +6621,7 @@ tfw_lineofumli_brokkr_045 = { # Generation 15 sibling
 	name = tfw_lineofumli_brokkr_045_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_041
@@ -6655,7 +6655,7 @@ tfw_lineofumli_brokkr_046 = { # Generation 15 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_041
@@ -6689,7 +6689,7 @@ tfw_lineofumli_brokkr_047 = { # Generation 16 continuation
 	name = tfw_lineofumli_brokkr_047_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_044
@@ -6722,7 +6722,7 @@ tfw_lineoflowborn_umli_047 = { # Lowborn spouse into House Brokkr (generation 16
 	name = tfw_lineoflowborn_umli_047_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -6749,7 +6749,7 @@ tfw_lineofumli_brokkr_048 = { # Generation 16 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_044
@@ -6778,7 +6778,7 @@ tfw_lineofumli_brokkr_049 = { # Generation 16 sibling
 	name = tfw_lineofumli_brokkr_049_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_044
@@ -6812,7 +6812,7 @@ tfw_lineofumli_brokkr_050 = { # Generation 17 continuation
 	name = tfw_lineofumli_brokkr_050_name
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_047
@@ -6842,7 +6842,7 @@ tfw_lineofumli_brokkr_051 = { # Generation 17 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_047
@@ -6872,7 +6872,7 @@ tfw_lineofumli_brokkr_052 = { # Generation 17 sibling
 	female = yes
 
 	dynasty = dynasty_umli_brokkr
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_brokkr_047
@@ -6905,7 +6905,7 @@ tfw_lineofumli_andvari_001 = { # Founder
 	name = tfw_lineofumli_andvari_001_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -6939,7 +6939,7 @@ tfw_lineoflowborn_umli_048 = { # Lowborn spouse of Andvari
 	name = tfw_lineoflowborn_umli_048_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -6974,7 +6974,7 @@ tfw_lineofumli_andvari_002 = { # Generation 1 continuation
 	name = tfw_lineofumli_andvari_002_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_001
@@ -7011,7 +7011,7 @@ tfw_lineoflowborn_umli_049 = { # Lowborn spouse into House Andvari (generation 1
 	name = tfw_lineoflowborn_umli_049_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -7041,7 +7041,7 @@ tfw_lineofumli_andvari_003 = { # Generation 1 sibling
 	name = tfw_lineofumli_andvari_003_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_001
@@ -7075,7 +7075,7 @@ tfw_lineofumli_andvari_004 = { # Generation 1 sibling
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_001
@@ -7114,7 +7114,7 @@ tfw_lineofumli_andvari_005 = { # Generation 2 continuation
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_002
@@ -7150,7 +7150,7 @@ tfw_lineofumli_andvari_005 = { # Generation 2 continuation
 tfw_lineoflowborn_umli_050 = { # Lowborn spouse into House Andvari (generation 2)
 	name = tfw_lineoflowborn_umli_050_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -7180,7 +7180,7 @@ tfw_lineofumli_andvari_006 = { # Generation 2 sibling
 	name = tfw_lineofumli_andvari_006_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_002
@@ -7213,7 +7213,7 @@ tfw_lineofumli_andvari_007 = { # Generation 2 sibling
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_002
@@ -7251,7 +7251,7 @@ tfw_lineofumli_andvari_008 = { # Generation 3 continuation
 	name = tfw_lineofumli_andvari_008_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_050
@@ -7288,7 +7288,7 @@ tfw_lineoflowborn_umli_051 = { # Lowborn spouse into House Andvari (generation 3
 	name = tfw_lineoflowborn_umli_051_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -7318,7 +7318,7 @@ tfw_lineofumli_andvari_009 = { # Generation 3 sibling
 	name = tfw_lineofumli_andvari_009_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_050
@@ -7351,7 +7351,7 @@ tfw_lineofumli_andvari_010 = { # Generation 3 sibling
 	name = tfw_lineofumli_andvari_010_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_050
@@ -7389,7 +7389,7 @@ tfw_lineofumli_andvari_011 = { # Generation 4 continuation
 	name = tfw_lineofumli_andvari_011_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_008
@@ -7426,7 +7426,7 @@ tfw_lineoflowborn_umli_052 = { # Lowborn spouse into House Andvari (generation 4
 	name = tfw_lineoflowborn_umli_052_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -7457,7 +7457,7 @@ tfw_lineofumli_andvari_012 = { # Generation 4 sibling
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_008
@@ -7490,7 +7490,7 @@ tfw_lineofumli_andvari_013 = { # Generation 4 sibling
 	name = tfw_lineofumli_andvari_013_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_008
@@ -7524,7 +7524,7 @@ tfw_lineofumli_andvari_014 = { # Generation 4 sibling
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_008
@@ -7562,7 +7562,7 @@ tfw_lineofumli_andvari_015 = { # Generation 5 continuation
 	name = tfw_lineofumli_andvari_015_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_011
@@ -7599,7 +7599,7 @@ tfw_lineoflowborn_umli_053 = { # Lowborn spouse into House Andvari (generation 5
 	name = tfw_lineoflowborn_umli_053_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -7630,7 +7630,7 @@ tfw_lineofumli_andvari_016 = { # Generation 5 sibling; spouse into House Brokkr
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_011
@@ -7664,7 +7664,7 @@ tfw_lineofumli_andvari_017 = { # Generation 5 sibling
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_011
@@ -7702,7 +7702,7 @@ tfw_lineofumli_andvari_018 = { # Generation 6 continuation
 	name = tfw_lineofumli_andvari_018_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_015
@@ -7739,7 +7739,7 @@ tfw_lineoflowborn_umli_054 = { # Lowborn spouse into House Andvari (generation 6
 	name = tfw_lineoflowborn_umli_054_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -7769,7 +7769,7 @@ tfw_lineofumli_andvari_019 = { # Generation 6 sibling
 	name = tfw_lineofumli_andvari_019_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_015
@@ -7803,7 +7803,7 @@ tfw_lineofumli_andvari_020 = { # Generation 6 sibling
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_015
@@ -7841,7 +7841,7 @@ tfw_lineofumli_andvari_021 = { # Generation 7 continuation
 	name = tfw_lineofumli_andvari_021_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_018
@@ -7878,7 +7878,7 @@ tfw_lineoflowborn_umli_055 = { # Lowborn spouse into House Andvari (generation 7
 	name = tfw_lineoflowborn_umli_055_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -7909,7 +7909,7 @@ tfw_lineofumli_andvari_022 = { # Generation 7 sibling
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_018
@@ -7947,7 +7947,7 @@ tfw_lineofumli_andvari_023 = { # Generation 8 continuation
 	name = tfw_lineofumli_andvari_023_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_021
@@ -7984,7 +7984,7 @@ tfw_lineoflowborn_umli_056 = { # Lowborn spouse into House Andvari (generation 8
 	name = tfw_lineoflowborn_umli_056_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -8014,7 +8014,7 @@ tfw_lineofumli_andvari_024 = { # Generation 8 sibling
 	name = tfw_lineofumli_andvari_024_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_021
@@ -8048,7 +8048,7 @@ tfw_lineofumli_andvari_025 = { # Generation 8 sibling
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_021
@@ -8086,7 +8086,7 @@ tfw_lineofumli_andvari_026 = { # Generation 9 continuation
 	name = tfw_lineofumli_andvari_026_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_023
@@ -8123,7 +8123,7 @@ tfw_lineoflowborn_umli_057 = { # Lowborn spouse into House Andvari (generation 9
 	name = tfw_lineoflowborn_umli_057_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = content
@@ -8152,7 +8152,7 @@ tfw_lineofumli_andvari_027 = { # Generation 9 sibling
 	name = tfw_lineofumli_andvari_027_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_023
@@ -8185,7 +8185,7 @@ tfw_lineofumli_andvari_028 = { # Generation 9 sibling
 	name = tfw_lineofumli_andvari_028_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_023
@@ -8222,7 +8222,7 @@ tfw_lineofumli_andvari_029 = { # Generation 10 continuation
 	name = tfw_lineofumli_andvari_029_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_026
@@ -8259,7 +8259,7 @@ tfw_lineoflowborn_umli_058 = { # Lowborn spouse into House Andvari (generation 1
 	name = tfw_lineoflowborn_umli_058_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -8289,7 +8289,7 @@ tfw_lineofumli_andvari_030 = { # Generation 10 sibling
 	name = tfw_lineofumli_andvari_030_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_026
@@ -8323,7 +8323,7 @@ tfw_lineofumli_andvari_031 = { # Generation 10 sibling
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_026
@@ -8357,7 +8357,7 @@ tfw_lineofumli_andvari_032 = { # Generation 10 sibling
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_026
@@ -8395,7 +8395,7 @@ tfw_lineofumli_andvari_033 = { # Generation 11 continuation
 	name = tfw_lineofumli_andvari_033_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_029
@@ -8432,7 +8432,7 @@ tfw_lineoflowborn_umli_059 = { # Lowborn spouse into House Andvari (generation 1
 	name = tfw_lineoflowborn_umli_059_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -8462,7 +8462,7 @@ tfw_lineofumli_andvari_034 = { # Generation 11 sibling
 	name = tfw_lineofumli_andvari_034_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_029
@@ -8496,7 +8496,7 @@ tfw_lineofumli_andvari_035 = { # Generation 11 sibling
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_029
@@ -8534,7 +8534,7 @@ tfw_lineofumli_andvari_036 = { # Generation 12 continuation
 	name = tfw_lineofumli_andvari_036_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_033
@@ -8570,7 +8570,7 @@ tfw_lineofumli_andvari_037 = { # Generation 12 sibling
 	name = tfw_lineofumli_andvari_037_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_033
@@ -8608,7 +8608,7 @@ tfw_lineofumli_andvari_038 = { # Generation 13 continuation
 	name = tfw_lineofumli_andvari_038_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_036
@@ -8645,7 +8645,7 @@ tfw_lineoflowborn_umli_060 = { # Lowborn spouse into House Andvari (generation 1
 	name = tfw_lineoflowborn_umli_060_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -8676,7 +8676,7 @@ tfw_lineofumli_andvari_039 = { # Generation 13 sibling
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_036
@@ -8709,7 +8709,7 @@ tfw_lineofumli_andvari_040 = { # Generation 13 sibling
 	name = tfw_lineofumli_andvari_040_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_036
@@ -8748,7 +8748,7 @@ tfw_lineofumli_andvari_041 = { # Generation 14 continuation
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_038
@@ -8784,7 +8784,7 @@ tfw_lineofumli_andvari_041 = { # Generation 14 continuation
 tfw_lineoflowborn_umli_061 = { # Lowborn spouse into House Andvari (generation 14)
 	name = tfw_lineoflowborn_umli_061_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -8814,7 +8814,7 @@ tfw_lineofumli_andvari_042 = { # Generation 14 sibling
 	name = tfw_lineofumli_andvari_042_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_038
@@ -8847,7 +8847,7 @@ tfw_lineofumli_andvari_043 = { # Generation 14 sibling
 	name = tfw_lineofumli_andvari_043_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_038
@@ -8885,7 +8885,7 @@ tfw_lineofumli_andvari_044 = { # Generation 15 continuation
 	name = tfw_lineofumli_andvari_044_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_061
@@ -8922,7 +8922,7 @@ tfw_lineoflowborn_umli_062 = { # Lowborn spouse into House Andvari (generation 1
 	name = tfw_lineoflowborn_umli_062_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -8953,7 +8953,7 @@ tfw_lineofumli_andvari_045 = { # Generation 15 sibling
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_061
@@ -8987,7 +8987,7 @@ tfw_lineofumli_andvari_046 = { # Generation 15 sibling
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_061
@@ -9022,7 +9022,7 @@ tfw_lineofumli_andvari_047 = { # Generation 16 continuation
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_044
@@ -9054,7 +9054,7 @@ tfw_lineofumli_andvari_047 = { # Generation 16 continuation
 tfw_lineoflowborn_umli_063 = { # Lowborn spouse into House Andvari (generation 16)
 	name = tfw_lineoflowborn_umli_063_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -9080,7 +9080,7 @@ tfw_lineofumli_andvari_048 = { # Generation 16 sibling
 	name = tfw_lineofumli_andvari_048_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_044
@@ -9109,7 +9109,7 @@ tfw_lineofumli_andvari_049 = { # Generation 16 sibling
 	name = tfw_lineofumli_andvari_049_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_andvari_044
@@ -9144,7 +9144,7 @@ tfw_lineofumli_andvari_050 = { # Generation 17 continuation
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_063
@@ -9173,7 +9173,7 @@ tfw_lineofumli_andvari_051 = { # Generation 17 sibling
 	name = tfw_lineofumli_andvari_051_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_063
@@ -9202,7 +9202,7 @@ tfw_lineofumli_andvari_052 = { # Generation 17 sibling
 	name = tfw_lineofumli_andvari_052_name
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_063
@@ -9232,7 +9232,7 @@ tfw_lineofumli_andvari_053 = { # Generation 17 sibling
 	female = yes
 
 	dynasty = dynasty_umli_andvari
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_063
@@ -9266,7 +9266,7 @@ tfw_lineofumli_nori_001 = { # Founder
 	name = tfw_lineofumli_nori_001_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -9300,7 +9300,7 @@ tfw_lineoflowborn_umli_064 = { # Lowborn spouse of Nori
 	name = tfw_lineoflowborn_umli_064_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -9336,7 +9336,7 @@ tfw_lineofumli_nori_002 = { # Generation 1 continuation
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_001
@@ -9372,7 +9372,7 @@ tfw_lineofumli_nori_002 = { # Generation 1 continuation
 tfw_lineoflowborn_umli_065 = { # Lowborn spouse into House Nori (generation 1)
 	name = tfw_lineoflowborn_umli_065_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = content
@@ -9402,7 +9402,7 @@ tfw_lineofumli_nori_003 = { # Generation 1 sibling
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_001
@@ -9436,7 +9436,7 @@ tfw_lineofumli_nori_004 = { # Generation 1 sibling
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_001
@@ -9469,7 +9469,7 @@ tfw_lineofumli_nori_005 = { # Generation 1 sibling
 	name = tfw_lineofumli_nori_005_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_001
@@ -9506,7 +9506,7 @@ tfw_lineofumli_nori_006 = { # Generation 2 continuation
 	name = tfw_lineofumli_nori_006_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_065
@@ -9543,7 +9543,7 @@ tfw_lineoflowborn_umli_066 = { # Lowborn spouse into House Nori (generation 2)
 	name = tfw_lineoflowborn_umli_066_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -9574,7 +9574,7 @@ tfw_lineofumli_nori_007 = { # Generation 2 sibling
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_065
@@ -9608,7 +9608,7 @@ tfw_lineofumli_nori_008 = { # Generation 2 sibling
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_065
@@ -9641,7 +9641,7 @@ tfw_lineofumli_nori_009 = { # Generation 2 sibling
 	name = tfw_lineofumli_nori_009_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_065
@@ -9679,7 +9679,7 @@ tfw_lineofumli_nori_010 = { # Generation 3 continuation
 	name = tfw_lineofumli_nori_010_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_006
@@ -9716,7 +9716,7 @@ tfw_lineoflowborn_umli_067 = { # Lowborn spouse into House Nori (generation 3)
 	name = tfw_lineoflowborn_umli_067_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -9747,7 +9747,7 @@ tfw_lineofumli_nori_011 = { # Generation 3 sibling
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_006
@@ -9780,7 +9780,7 @@ tfw_lineofumli_nori_012 = { # Generation 3 sibling
 	name = tfw_lineofumli_nori_012_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_006
@@ -9818,7 +9818,7 @@ tfw_lineofumli_nori_013 = { # Generation 4 continuation
 	name = tfw_lineofumli_nori_013_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_010
@@ -9855,7 +9855,7 @@ tfw_lineoflowborn_umli_068 = { # Lowborn spouse into House Nori (generation 4)
 	name = tfw_lineoflowborn_umli_068_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -9885,7 +9885,7 @@ tfw_lineofumli_nori_014 = { # Generation 4 sibling
 	name = tfw_lineofumli_nori_014_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_010
@@ -9918,7 +9918,7 @@ tfw_lineofumli_nori_015 = { # Generation 4 sibling
 	name = tfw_lineofumli_nori_015_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_010
@@ -9956,7 +9956,7 @@ tfw_lineofumli_nori_016 = { # Generation 5 continuation
 	name = tfw_lineofumli_nori_016_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_013
@@ -9993,7 +9993,7 @@ tfw_lineoflowborn_umli_069 = { # Lowborn spouse into House Nori (generation 5)
 	name = tfw_lineoflowborn_umli_069_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -10023,7 +10023,7 @@ tfw_lineofumli_nori_017 = { # Generation 5 sibling
 	name = tfw_lineofumli_nori_017_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_013
@@ -10062,7 +10062,7 @@ tfw_lineofumli_nori_018 = { # Generation 6 continuation
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_016
@@ -10098,7 +10098,7 @@ tfw_lineofumli_nori_018 = { # Generation 6 continuation
 tfw_lineoflowborn_umli_070 = { # Lowborn spouse into House Nori (generation 6)
 	name = tfw_lineoflowborn_umli_070_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -10128,7 +10128,7 @@ tfw_lineofumli_nori_019 = { # Generation 6 sibling
 	name = tfw_lineofumli_nori_019_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_016
@@ -10161,7 +10161,7 @@ tfw_lineofumli_nori_020 = { # Generation 6 sibling
 	name = tfw_lineofumli_nori_020_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_016
@@ -10200,7 +10200,7 @@ tfw_lineofumli_nori_021 = { # Generation 7 continuation
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_070
@@ -10236,7 +10236,7 @@ tfw_lineofumli_nori_021 = { # Generation 7 continuation
 tfw_lineoflowborn_umli_071 = { # Lowborn spouse into House Nori (generation 7)
 	name = tfw_lineoflowborn_umli_071_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = cynical
@@ -10265,7 +10265,7 @@ tfw_lineofumli_nori_022 = { # Generation 7 sibling
 	name = tfw_lineofumli_nori_022_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_070
@@ -10303,7 +10303,7 @@ tfw_lineofumli_nori_023 = { # Generation 8 continuation
 	name = tfw_lineofumli_nori_023_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_071
@@ -10341,7 +10341,7 @@ tfw_lineofumli_nori_024 = { # Generation 8 sibling
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_071
@@ -10379,7 +10379,7 @@ tfw_lineofumli_nori_025 = { # Generation 9 continuation
 	name = tfw_lineofumli_nori_025_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_023
@@ -10416,7 +10416,7 @@ tfw_lineoflowborn_umli_072 = { # Lowborn spouse into House Nori (generation 9)
 	name = tfw_lineoflowborn_umli_072_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -10447,7 +10447,7 @@ tfw_lineofumli_nori_026 = { # Generation 9 sibling
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_023
@@ -10480,7 +10480,7 @@ tfw_lineofumli_nori_027 = { # Generation 9 sibling
 	name = tfw_lineofumli_nori_027_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_023
@@ -10519,7 +10519,7 @@ tfw_lineofumli_nori_028 = { # Generation 10 continuation
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_025
@@ -10555,7 +10555,7 @@ tfw_lineofumli_nori_028 = { # Generation 10 continuation
 tfw_lineoflowborn_umli_073 = { # Lowborn spouse into House Nori (generation 10)
 	name = tfw_lineoflowborn_umli_073_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = ambitious
@@ -10584,7 +10584,7 @@ tfw_lineofumli_nori_029 = { # Generation 10 sibling
 	name = tfw_lineofumli_nori_029_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_025
@@ -10617,7 +10617,7 @@ tfw_lineofumli_nori_030 = { # Generation 10 sibling
 	name = tfw_lineofumli_nori_030_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_025
@@ -10655,7 +10655,7 @@ tfw_lineofumli_nori_031 = { # Generation 11 continuation
 	name = tfw_lineofumli_nori_031_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_073
@@ -10692,7 +10692,7 @@ tfw_lineoflowborn_umli_074 = { # Lowborn spouse into House Nori (generation 11)
 	name = tfw_lineoflowborn_umli_074_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -10722,7 +10722,7 @@ tfw_lineofumli_nori_032 = { # Generation 11 sibling
 	name = tfw_lineofumli_nori_032_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_073
@@ -10761,7 +10761,7 @@ tfw_lineofumli_nori_033 = { # Generation 12 continuation
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_031
@@ -10796,7 +10796,7 @@ tfw_lineofumli_nori_033 = { # Generation 12 continuation
 tfw_lineoflowborn_umli_075 = { # Lowborn spouse into House Nori (generation 12)
 	name = tfw_lineoflowborn_umli_075_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -10827,7 +10827,7 @@ tfw_lineofumli_nori_034 = { # Generation 12 sibling; spouse into House Andvari
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_031
@@ -10861,7 +10861,7 @@ tfw_lineofumli_nori_035 = { # Generation 12 sibling
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_031
@@ -10900,7 +10900,7 @@ tfw_lineofumli_nori_036 = { # Generation 13 continuation
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_075
@@ -10936,7 +10936,7 @@ tfw_lineofumli_nori_036 = { # Generation 13 continuation
 tfw_lineoflowborn_umli_076 = { # Lowborn spouse into House Nori (generation 13)
 	name = tfw_lineoflowborn_umli_076_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -10967,7 +10967,7 @@ tfw_lineofumli_nori_037 = { # Generation 13 sibling
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_075
@@ -11000,7 +11000,7 @@ tfw_lineofumli_nori_038 = { # Generation 13 sibling
 	name = tfw_lineofumli_nori_038_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_075
@@ -11038,7 +11038,7 @@ tfw_lineofumli_nori_039 = { # Generation 14 continuation
 	name = tfw_lineofumli_nori_039_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_076
@@ -11075,7 +11075,7 @@ tfw_lineoflowborn_umli_077 = { # Lowborn spouse into House Nori (generation 14)
 	name = tfw_lineoflowborn_umli_077_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -11105,7 +11105,7 @@ tfw_lineofumli_nori_040 = { # Generation 14 sibling
 	name = tfw_lineofumli_nori_040_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_076
@@ -11138,7 +11138,7 @@ tfw_lineofumli_nori_041 = { # Generation 14 sibling
 	name = tfw_lineofumli_nori_041_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_076
@@ -11176,7 +11176,7 @@ tfw_lineofumli_nori_042 = { # Generation 15 continuation
 	name = tfw_lineofumli_nori_042_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_039
@@ -11209,7 +11209,7 @@ tfw_lineoflowborn_umli_078 = { # Lowborn spouse into House Nori (generation 15)
 	name = tfw_lineoflowborn_umli_078_name
 	female = yes
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -11235,7 +11235,7 @@ tfw_lineofumli_nori_043 = { # Generation 15 sibling
 	name = tfw_lineofumli_nori_043_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_039
@@ -11265,7 +11265,7 @@ tfw_lineofumli_nori_044 = { # Generation 15 sibling
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_039
@@ -11299,7 +11299,7 @@ tfw_lineofumli_nori_045 = { # Generation 15 sibling
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_039
@@ -11338,7 +11338,7 @@ tfw_lineofumli_nori_046 = { # Generation 16 continuation
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_042
@@ -11370,7 +11370,7 @@ tfw_lineofumli_nori_046 = { # Generation 16 continuation
 tfw_lineoflowborn_umli_079 = { # Lowborn spouse into House Nori (generation 16)
 	name = tfw_lineoflowborn_umli_079_name
 
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	trait = dwarf
@@ -11396,7 +11396,7 @@ tfw_lineofumli_nori_047 = { # Generation 16 sibling
 	name = tfw_lineofumli_nori_047_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_042
@@ -11426,7 +11426,7 @@ tfw_lineofumli_nori_048 = { # Generation 16 sibling
 	female = yes
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineofumli_nori_042
@@ -11460,7 +11460,7 @@ tfw_lineofumli_nori_049 = { # Generation 17 continuation
 	name = tfw_lineofumli_nori_049_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_079
@@ -11489,7 +11489,7 @@ tfw_lineofumli_nori_050 = { # Generation 17 sibling
 	name = tfw_lineofumli_nori_050_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_079
@@ -11518,7 +11518,7 @@ tfw_lineofumli_nori_051 = { # Generation 17 sibling
 	name = tfw_lineofumli_nori_051_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_079
@@ -11547,7 +11547,7 @@ tfw_lineofumli_nori_052 = { # Generation 17 sibling
 	name = tfw_lineofumli_nori_052_name
 
 	dynasty = dynasty_umli_nori
-	religion = faith_khazad
+	religion = faith_umli
 	culture = umli
 
 	father = tfw_lineoflowborn_umli_079

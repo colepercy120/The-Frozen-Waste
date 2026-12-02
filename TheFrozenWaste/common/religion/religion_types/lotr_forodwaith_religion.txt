@@ -230,6 +230,40 @@ forodwaith_religion = {
 	}
 
 	faiths = {
+		faith_umli = {
+			color = { 160 99 54 }
+			icon = tfw_umli_forge
+			reformed_icon = tfw_umli_forge
+
+			holy_site = korkeama
+			holy_site = isa_point
+			holy_site = kuru_leiri
+			holy_site = boiling_river
+			holy_site = kiehuva_jarvi
+
+			holy_order_names = {
+				{ name = "holy_order_tfw_keepers_of_the_anvil" }
+			}
+
+			doctrine = tenet_primacy_of_aule
+			### Provisional tenets
+			doctrine = tenet_communal_identity
+			doctrine = tenet_ritual_hospitality
+
+			doctrine = doctrine_echoes_of_the_ainur
+
+			localization = {
+				HighGodName = lotr_good_god_aule
+				HighGodName2 = lotr_good_god_aule
+				HighGodNamePossessive = tfw_umli_aule_possessive
+				HighGodNameAlternate = lotr_good_god_aule
+				HighGodName2Alternate = lotr_good_god_aule
+				HighGodNameAlternatePossessive = tfw_umli_aule_possessive
+				HighGodNameSheHe = CHARACTER_SHEHE_HE
+				HighGodHerHis = CHARACTER_HERHIS_HIS
+			}
+		}
+
 		faith_lossoth = { # Tespra Yspymrä - Perfect Balance in the World
 			color = { 0 235 249 }
 			icon = custom_inukshuk
