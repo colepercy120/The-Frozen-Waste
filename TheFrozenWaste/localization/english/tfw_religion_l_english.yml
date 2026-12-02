@@ -203,6 +203,14 @@ l_english:
   # ============================================================
   # Werewolf Faith
   # ============================================================
+  faith_umli: "Song of the Anvil"
+  faith_umli_adj: "Anvil-Sung"
+  faith_umli_adherent: "Anvil-Singer"
+  faith_umli_adherent_plural: "Anvil-Singers"
+  faith_umli_desc: "When an Umli smith takes on an apprentice, the first lesson is a song. The smith beats out a measure on the anvil and the apprentice answers, learning by ear where the next blow should fall. The Umli hold that Aulë learned his craft in the Music of the Ainur, and that a little of that music can still be heard wherever people make things together."
+  tfw_umli_aule_possessive: "Aulë’s"
+  holy_order_tfw_keepers_of_the_anvil: "Keepers of the Anvil"
+
   faith_werewolves: "Wolfsworn"
   faith_werewolves_adj: "Wolfsworn"
   faith_werewolves_adherent: "Wolfsworn"
