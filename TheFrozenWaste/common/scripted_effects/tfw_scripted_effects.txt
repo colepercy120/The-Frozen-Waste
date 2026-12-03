@@ -380,6 +380,24 @@ tfw_special_building_start = {
 	province:8236 = {
 		add_special_building = wonder_evermist_falls
 	}
+	province:9187 = { # b_bleak_mountains_2 - Orod Certhas
+		add_special_building = wonder_orod_certhas
+	}
+	province:9220 = { # b_nidavellir_13 - Mines of Aeglir Arvethéd
+		add_special_building = wonder_aeglir_arvethed_01
+	}
+	province:9223 = { # b_nidavellir_16 - Amon Anlug
+		add_special_building = wonder_amon_anlug_01
+	}
+	province:8149 = { # b_north_iron_mountains_7 - Pendrath na-Udûn
+		add_special_building = wonder_pendrath_na_udun
+	}
+	province:9231 = { # b_bleak_mountains_24 - Cirith-i-Nudevyn
+		add_special_building = wonder_cirith_i_nudevyn
+	}
+	province:9244 = { # b_bleak_mountains_37 - Torogmar
+		add_special_building = wonder_torogmar_01
+	}
 	province:8528 = {
 		add_special_building = wonder_boiling_lake
 	}

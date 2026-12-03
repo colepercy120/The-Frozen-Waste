@@ -156,6 +156,52 @@
   building_wonder_hyvat_kalat: "Hyvät Kalat"
   building_wonder_hyvat_kalat_desc: "Hyvät Kalat, Good Fish, lies amid the lakes and waterways of the eastern North. The [lossoth|e] meet traders from the lands of the Umli here, exchanging fish, furs, and goods carried along the inland routes. Its fisheries and position on the trading paths make the settlement an important link between the two peoples."
 
+  # Orod Certhas - Rune Mountain
+  building_type_wonder_orod_certhas: "Orod Certhas"
+  building_type_wonder_orod_certhas_desc: "$building_wonder_orod_certhas_desc$"
+  building_wonder_orod_certhas: "Orod Certhas"
+  building_wonder_orod_certhas_desc: "Upon the granite faces of Orod Certhas, the Rune Mountain, the Noldor of [evermist|e] have inscribed words of power and the fruits of their long study of the hidden arts. Those who understand the ancient inscriptions may learn from this living record of Elven wisdom, and pilgrims have long journeyed to the mountain to add to its store of knowledge."
+
+  # Mines of Aeglir Arvethéd
+  building_type_wonder_aeglir_arvethed_01: "Mines of Aeglir Arvethéd"
+  building_type_wonder_aeglir_arvethed_01_desc: "The Unending Peaks conceal ancient workings and deep mineral-bearing passages, once sought by Dwarven miners. Their shafts offer the promise of industry and wealth to those willing to reclaim them."
+  building_wonder_aeglir_arvethed_01: "Old Mines of Aeglir Arvethéd"
+  building_wonder_aeglir_arvethed_01_desc: "The old Dwarven workings wind beneath the Unending Peaks. Long abandoned to the creatures of the mountains, these shafts still hold the promise of rich veins for miners bold enough to clear them."
+  building_wonder_aeglir_arvethed_02: "Mines of Aeglir Arvethéd"
+  building_wonder_aeglir_arvethed_02_desc: "The miners have cleared the old passages, strengthened the shafts, and established workshops to process the ore brought up from the depths. The reopened mines supply stone and metal to the surrounding mountain settlements."
+  building_wonder_aeglir_arvethed_03: "Great Mines of Aeglir Arvethéd"
+  building_wonder_aeglir_arvethed_03_desc: "A vast network of shafts, galleries, and workshops now stretches through the Unending Peaks. The industry of the miners has transformed the old abandoned workings into a flourishing source of wealth, although rumors persist of passages reaching far deeper beneath the mountains."
+
+  # Amon Anlug - Worm's Hill
+  building_type_wonder_amon_anlug_01: "Amon Anlug"
+  building_type_wonder_amon_anlug_01_desc: "Worm's Hill bears the remains of an ancient Orcish stronghold, once haunted by the marsh-drake Ningarach. Its position among the foothills makes it a valuable defensive site."
+  building_wonder_amon_anlug_01: "Stronghold of Amon Anlug"
+  building_wonder_amon_anlug_01_desc: "The ancient fortifications of Worm's Hill rise above the foothills. Once an Orcish stronghold and the haunt of the marsh-drake Ningarach, the site offers a commanding position from which to defend the surrounding lands."
+  building_wonder_amon_anlug_02: "Fortress of Amon Anlug"
+  building_wonder_amon_anlug_02_desc: "The ancient stronghold of Amon Anlug has been rebuilt into a formidable fortress. Reinforced walls and deep chambers shelter its defenders, while watchposts command the approaches through the foothills. The memory of its former Orcish masters and dragon inhabitant still clings to its stones."
+
+  # Pendrath na-Udûn - Stairs to Hell
+  building_type_wonder_pendrath_na_udun: "Pendrath na-Udûn"
+  building_type_wonder_pendrath_na_udun_desc: "$building_wonder_pendrath_na_udun_desc$"
+  building_wonder_pendrath_na_udun: "Pendrath na-Udûn"
+  building_wonder_pendrath_na_udun_desc: "Carved into the slopes of Naur Firnen in the days of [morgothcharacter|e], the Stairs to Hell ascend toward the cavern mouth known as Doom's Door. Once guarded by a Balrog, this ancient entrance leads into a network of passages descending toward subterranean fires and the Underdeeps. Its forbidding stonework survives as a reminder of the power once wielded in the northern mountains."
+
+  # Cirith-i-Nudevyn - Rifts of the Underdeeps
+  building_type_wonder_cirith_i_nudevyn: "Cirith-i-Nudevyn"
+  building_type_wonder_cirith_i_nudevyn_desc: "$building_wonder_cirith_i_nudevyn_desc$"
+  building_wonder_cirith_i_nudevyn: "Cirith-i-Nudevyn"
+  building_wonder_cirith_i_nudevyn_desc: "Two immense rifts scar the mountains near [durnost|e], where the subterranean passages of Morgoth collapsed in the upheavals at the end of the [elderdays|e]. Broken galleries and dark openings remain visible in their sides, and the depths are said to connect to the ancient Underdeeps. The ravines form a formidable natural barrier, though their treacherous paths are dangerous to travelers."
+
+  # Torogmar - Troll Warrens
+  building_type_wonder_torogmar_01: "Torogmar"
+  building_type_wonder_torogmar_01_desc: "The mountains of Torogmar are riddled with interconnected caverns long inhabited by Snow-trolls. The warrens offer shelter and strong defenses to those who command their dark passages."
+  building_wonder_torogmar_01: "Warrens of Torogmar"
+  building_wonder_torogmar_01_desc: "The natural caves of Torogmar have long sheltered Snow-trolls. Narrow entrances and twisting passages make the warrens difficult to assault, while the surrounding mountains conceal countless hidden approaches."
+  building_wonder_torogmar_02: "Deep Warrens of Torogmar"
+  building_wonder_torogmar_02_desc: "The caves of Torogmar have been joined into an extensive network of defensible underground chambers. Their deep galleries provide shelter, stores, and gathering places for the inhabitants of the mountains."
+  building_wonder_torogmar_03: "Great Warrens of Torogmar"
+  building_wonder_torogmar_03_desc: "The great warrens extend far beneath Torogmar, forming a formidable subterranean stronghold. Vast chambers and guarded passages shelter its inhabitants, and the hidden routes through the mountains allow defenders to gather and strike from unexpected quarters."
+
   # Boiling Lake
   building_type_wonder_boiling_lake: "Boiling Lake"
   building_type_wonder_boiling_lake_desc: "$building_wonder_boiling_lake_desc$"

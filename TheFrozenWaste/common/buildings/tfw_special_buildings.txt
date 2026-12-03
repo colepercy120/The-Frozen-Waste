@@ -874,6 +874,272 @@ wonder_hyvat_kalat = {
 }
 
 
+# Orod Certhas - Rune Mountain
+wonder_orod_certhas = {
+	type_icon = "icon_building_observatory.dds"
+
+	character_modifier = {
+		learning = 2
+		monthly_learning_lifestyle_xp_gain_mult = 0.15
+		monthly_piety = 0.5
+	}
+
+	type = special
+	flag = travel_point_of_interest_religious
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+# Mines of Aeglir Arvethéd - Level 1
+wonder_aeglir_arvethed_01 = {
+	type_icon = "icon_structure_mines.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+
+	province_modifier = {
+		monthly_income = 0.5
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.05
+	}
+
+	next_building = wonder_aeglir_arvethed_02
+	type = special
+	flag = travel_point_of_interest_economic
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+# Mines of Aeglir Arvethéd - Level 2
+wonder_aeglir_arvethed_02 = {
+	type_icon = "icon_structure_mines.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 900
+
+	province_modifier = {
+		monthly_income = 2
+		tax_mult = 0.05
+		build_gold_cost = -0.05
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.15
+	}
+
+	next_building = wonder_aeglir_arvethed_03
+	type = special
+	flag = travel_point_of_interest_economic
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+# Mines of Aeglir Arvethéd - Level 3
+wonder_aeglir_arvethed_03 = {
+	type_icon = "icon_structure_mines.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 1500
+
+	province_modifier = {
+		monthly_income = 4
+		tax_mult = 0.1
+		build_gold_cost = -0.1
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.25
+	}
+
+	character_modifier = {
+		monthly_prestige = 0.25
+	}
+
+	type = special
+	flag = travel_point_of_interest_economic
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+# Amon Anlug - Worm's Hill - Level 1
+wonder_amon_anlug_01 = {
+	type_icon = "icon_building_dragon.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+
+	province_modifier = {
+		fort_level = 3
+		garrison_size = 0.1
+	}
+
+	county_modifier = {
+		defender_holding_advantage = 5
+	}
+
+	next_building = wonder_amon_anlug_02
+	type = special
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+# Amon Anlug - Worm's Hill - Level 2
+wonder_amon_anlug_02 = {
+	type_icon = "icon_building_dragon.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 1000
+
+	province_modifier = {
+		fort_level = 6
+		garrison_size = 0.25
+		stationed_maa_damage_mult = 0.1
+	}
+
+	county_modifier = {
+		defender_holding_advantage = 10
+	}
+
+	type = special
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+# Pendrath na-Udûn - Stairs to Hell
+wonder_pendrath_na_udun = {
+	type_icon = "icon_wonder_orodruin.dds"
+
+	province_modifier = {
+		fort_level = 2
+		travel_danger = 10
+	}
+
+	character_modifier = {
+		monthly_prestige = 0.25
+	}
+
+	type = special
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+# Cirith-i-Nudevyn - Rifts of the Underdeeps
+wonder_cirith_i_nudevyn = {
+	type_icon = "icon_structure_mines.dds"
+
+	province_modifier = {
+		travel_danger = 15
+	}
+
+	county_modifier = {
+		defender_holding_advantage = 5
+	}
+
+	character_modifier = {
+		learning = 1
+	}
+
+	type = special
+	flag = travel_point_of_interest_natural_feature
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+# Torogmar - Troll Warrens - Level 1
+wonder_torogmar_01 = {
+	type_icon = "icon_structure_mines.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+
+	province_modifier = {
+		fort_level = 2
+		garrison_size = 0.1
+	}
+
+	county_modifier = {
+		defender_holding_advantage = 3
+	}
+
+	next_building = wonder_torogmar_02
+	type = special
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+# Torogmar - Troll Warrens - Level 2
+wonder_torogmar_02 = {
+	type_icon = "icon_structure_mines.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 750
+
+	province_modifier = {
+		fort_level = 4
+		garrison_size = 0.2
+		stationed_maa_toughness_mult = 0.1
+	}
+
+	county_modifier = {
+		defender_holding_advantage = 6
+	}
+
+	next_building = wonder_torogmar_03
+	type = special
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+# Torogmar - Troll Warrens - Level 3
+wonder_torogmar_03 = {
+	type_icon = "icon_structure_mines.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 1250
+
+	province_modifier = {
+		fort_level = 6
+		garrison_size = 0.3
+		stationed_maa_toughness_mult = 0.2
+		stationed_maa_damage_mult = 0.1
+	}
+
+	county_modifier = {
+		defender_holding_advantage = 10
+	}
+
+	type = special
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
 # Boiling Lake
 wonder_boiling_lake = {
 	type_icon = "icon_structure_maharloo_lake.dds"
