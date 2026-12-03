@@ -141,3 +141,40 @@ forovirian = {
 		arctic_attrition_mult = -0.25
 	}
 }
+
+### Umli
+
+tfw_umli_baraz_rukhs = {
+	county = c_komi_3
+	character_modifier = {
+		stewardship = 1
+	}
+}
+
+tfw_umli_nargun_zaram = {
+	county = c_komi_4
+	character_modifier = {
+		monthly_piety_gain_mult = 0.1
+	}
+}
+
+tfw_umli_azan_zaram = {
+	county = c_komi_9
+	character_modifier = {
+		learning = 1
+	}
+}
+
+tfw_umli_hrimfeld = {
+	county = c_mosha_1
+	character_modifier = {
+		diplomacy = 1
+	}
+}
+
+tfw_umli_whitefield = {
+	county = c_mosha_28
+	character_modifier = {
+		build_gold_cost = -0.05
+	}
+}

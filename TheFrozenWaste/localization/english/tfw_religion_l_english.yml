@@ -277,3 +277,10 @@ l_english:
   # Werewolf Holy Sites
   # ============================================================
   holy_site_forovirian_name: "Forovirian"
+
+  ### Umli holy sites
+  holy_site_tfw_umli_baraz_rukhs_name: "$c_komi_3$"
+  holy_site_tfw_umli_nargun_zaram_name: "$c_komi_4$"
+  holy_site_tfw_umli_azan_zaram_name: "$c_komi_9$"
+  holy_site_tfw_umli_hrimfeld_name: "$c_mosha_1$"
+  holy_site_tfw_umli_whitefield_name: "$c_mosha_28$"

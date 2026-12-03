@@ -5946,7 +5946,7 @@ holding = wastelands_holding
 		buildings = {
 			castle_01
 		}
-		religion = faith_khazad
+		religion = faith_umli
 		culture = umli
 	}
 }
@@ -6023,7 +6023,7 @@ holding = wastelands_holding
 		buildings = {
 			castle_01
 		}
-		religion = faith_khazad
+		religion = faith_umli
 		culture = umli
 	}
 }
@@ -6337,7 +6337,7 @@ holding = wastelands_holding
 		buildings = {
 			castle_01
 		}
-		religion = faith_khazad
+		religion = faith_umli
 		culture = umli
 	}
 }
@@ -6448,7 +6448,7 @@ holding = wastelands_holding
 		buildings = {
 			castle_01
 		}
-		religion = faith_khazad
+		religion = faith_umli
 		culture = umli
 	}
 }
@@ -7455,7 +7455,7 @@ holding = wastelands_holding
 		buildings = {
 			castle_01
 		}
-		religion = faith_khazad
+		religion = faith_umli
 		culture = umli
 	}
 }
@@ -7476,7 +7476,7 @@ holding = wastelands_holding
 		buildings = {
 			castle_01
 		}
-		religion = faith_khazad
+		religion = faith_umli
 		culture = umli
 	}
 }
@@ -7497,7 +7497,7 @@ holding = wastelands_holding
 		buildings = {
 			castle_01
 		}
-		religion = faith_khazad
+		religion = faith_umli
 		culture = umli
 	}
 }
@@ -7522,7 +7522,7 @@ holding = wastelands_holding
 		buildings = {
 			castle_01
 		}
-		religion = faith_khazad
+		religion = faith_umli
 		culture = umli
 	}
 }
@@ -7543,7 +7543,7 @@ holding = wastelands_holding
 		buildings = {
 			castle_01
 		}
-		religion = faith_khazad
+		religion = faith_umli
 		culture = umli
 	}
 }
@@ -7564,7 +7564,7 @@ holding = wastelands_holding
 		buildings = {
 			castle_01
 		}
-		religion = faith_khazad
+		religion = faith_umli
 		culture = umli
 	}
 }
@@ -7585,7 +7585,7 @@ holding = wastelands_holding
 		buildings = {
 			castle_02
 		}
-		religion = faith_khazad
+		religion = faith_umli
 		culture = umli
 	}
 }
@@ -7610,7 +7610,7 @@ holding = wastelands_holding
 		buildings = {
 			castle_01
 		}
-		religion = faith_khazad
+		religion = faith_umli
 		culture = umli
 	}
 }
@@ -7631,7 +7631,7 @@ holding = wastelands_holding
 		buildings = {
 			castle_01
 		}
-		religion = faith_khazad
+		religion = faith_umli
 		culture = umli
 	}
 }

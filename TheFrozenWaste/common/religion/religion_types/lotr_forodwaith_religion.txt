@@ -235,11 +235,11 @@ forodwaith_religion = {
 			icon = tfw_umli_forge
 			reformed_icon = tfw_umli_forge
 
-			holy_site = korkeama
-			holy_site = isa_point
-			holy_site = kuru_leiri
-			holy_site = boiling_river
-			holy_site = kiehuva_jarvi
+			holy_site = tfw_umli_baraz_rukhs
+			holy_site = tfw_umli_nargun_zaram
+			holy_site = tfw_umli_azan_zaram
+			holy_site = tfw_umli_hrimfeld
+			holy_site = tfw_umli_whitefield
 
 			holy_order_names = {
 				{ name = "holy_order_tfw_keepers_of_the_anvil" }
