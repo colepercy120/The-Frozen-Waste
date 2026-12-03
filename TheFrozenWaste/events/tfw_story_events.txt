@@ -281,6 +281,7 @@ tfw_story.006 = {
 
 	option = {
 		name = tfw_story.006.a
+		create_artifact_tfw_faron_skull_effect = { OWNER = this }
 
 		add_gold = 10000
 		province:8071 = {
