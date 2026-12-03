@@ -874,7 +874,7 @@ wonder_hyvat_kalat = {
 }
 
 
-# Rond Naur - Hall of Fire - Level 1
+# Rynd Ioer Tain - Hall of Fire - Level 1
 wonder_rond_naur_01 = {
 	type_icon = "icon_building_blacksmiths.dds"
 	construction_time = very_slow_construction_time
@@ -917,7 +917,7 @@ wonder_rond_naur_01 = {
 }
 
 
-# Rond Naur - Hall of Fire - Level 2
+# Rynd Ioer Tain - Hall of Fire - Level 2
 wonder_rond_naur_02 = {
 	type_icon = "icon_building_blacksmiths.dds"
 	construction_time = very_slow_construction_time
@@ -962,7 +962,7 @@ wonder_rond_naur_02 = {
 }
 
 
-# Rond Naur - Hall of Fire - Level 3
+# Rynd Ioer Tain - Hall of Fire - Level 3
 wonder_rond_naur_03 = {
 	type_icon = "icon_building_blacksmiths.dds"
 	construction_time = very_slow_construction_time
@@ -1006,7 +1006,7 @@ wonder_rond_naur_03 = {
 }
 
 
-# Parth Angband - Garden of Angband - Level 1
+# Saint Nuir - Garden of Angband - Level 1
 wonder_parth_angband_01 = {
 	type_icon = "icon_wonder_caras_galadhon_2.dds"
 	construction_time = very_slow_construction_time
@@ -1050,7 +1050,7 @@ wonder_parth_angband_01 = {
 }
 
 
-# Parth Angband - Garden of Angband - Level 2
+# Saint Nuir - Garden of Angband - Level 2
 wonder_parth_angband_02 = {
 	type_icon = "icon_wonder_caras_galadhon_2.dds"
 	construction_time = very_slow_construction_time
@@ -1094,7 +1094,7 @@ wonder_parth_angband_02 = {
 }
 
 
-# Parth Angband - Garden of Angband - Level 3
+# Saint Nuir - Garden of Angband - Level 3
 wonder_parth_angband_03 = {
 	type_icon = "icon_wonder_caras_galadhon_2.dds"
 	construction_time = very_slow_construction_time
@@ -1137,7 +1137,7 @@ wonder_parth_angband_03 = {
 }
 
 
-# Iâ Yrch - Pit of Orcs
+# Iai Yrch Minui - Pit of Orcs
 wonder_ia_yrch = {
 	type_icon = "icon_structure_newgrange.dds"
 
@@ -1166,7 +1166,7 @@ wonder_ia_yrch = {
 }
 
 
-# Iâ Lhuig - Pit of Wyrms - Level 1
+# Iai Lhuig - Pit of Wyrms - Level 1
 wonder_ia_lhuig_01 = {
 	type_icon = "icon_building_dragon.dds"
 	construction_time = very_slow_construction_time
@@ -1210,7 +1210,7 @@ wonder_ia_lhuig_01 = {
 }
 
 
-# Iâ Lhuig - Pit of Wyrms - Level 2
+# Iai Lhuig - Pit of Wyrms - Level 2
 wonder_ia_lhuig_02 = {
 	type_icon = "icon_building_dragon.dds"
 	construction_time = very_slow_construction_time
@@ -1253,7 +1253,7 @@ wonder_ia_lhuig_02 = {
 }
 
 
-# Nîn Angband - Waters of Angband - Level 1
+# Aelin Bilig Angband - Waters of Angband - Level 1
 wonder_nin_angband_01 = {
 	type_icon = "icon_structure_maharloo_lake.dds"
 	construction_time = very_slow_construction_time
@@ -1300,7 +1300,7 @@ wonder_nin_angband_01 = {
 }
 
 
-# Nîn Angband - Waters of Angband - Level 2
+# Aelin Bilig Angband - Waters of Angband - Level 2
 wonder_nin_angband_02 = {
 	type_icon = "icon_structure_maharloo_lake.dds"
 	construction_time = very_slow_construction_time

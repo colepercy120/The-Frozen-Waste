@@ -156,46 +156,46 @@
   building_wonder_hyvat_kalat: "Hyvät Kalat"
   building_wonder_hyvat_kalat_desc: "Hyvät Kalat, Good Fish, lies amid the lakes and waterways of the eastern North. The [lossoth|e] meet traders from the lands of the Umli here, exchanging fish, furs, and goods carried along the inland routes. Its fisheries and position on the trading paths make the settlement an important link between the two peoples."
 
-  # Rond Naur - Hall of Fire
-  building_type_wonder_rond_naur_01: "Rond Naur"
+  # Rynd Ioer Tain - Hall of Fire
+  building_type_wonder_rond_naur_01: "Rynd Ioer Tain"
   building_type_wonder_rond_naur_01_desc: "$building_wonder_rond_naur_01_desc$"
-  building_wonder_rond_naur_01: "Rond Naur"
+  building_wonder_rond_naur_01: "Rynd Ioer Tain"
   building_wonder_rond_naur_01_desc: "The ancient smithies of [angband|e] still draw upon the fires beneath the Iron Mountains. Reclaimed by the [adlantrim|e], their furnaces now produce tools and weapons for a free people rather than for the armies of their former master."
-  building_wonder_rond_naur_02: "Rond Naur"
+  building_wonder_rond_naur_02: "Rynd Ioer Tain"
   building_wonder_rond_naur_02_desc: "Restored furnaces and workshops fill the Hall of Fire. Once an arsenal of [angband|e], its vast chambers now sustain the industry and defenses of the [adlantrim|e], whose smiths have reclaimed the ancient craft for themselves."
-  building_wonder_rond_naur_03: "Rond Naur"
+  building_wonder_rond_naur_03: "Rynd Ioer Tain"
   building_wonder_rond_naur_03_desc: "The great furnaces of the Hall of Fire roar once more, supplied by ancient shafts and passages carved in the days of [angband|e]. Where weapons and chains were once forged for Morgoth, the [adlantrim|e] now fashion arms, tools, and works of skill for the prosperity of their realm."
 
-  # Parth Angband - Garden of Angband
-  building_type_wonder_parth_angband_01: "Parth Angband"
+  # Saint Nuir - Garden of Angband
+  building_type_wonder_parth_angband_01: "Saint Nuir"
   building_type_wonder_parth_angband_01_desc: "$building_wonder_parth_angband_01_desc$"
-  building_wonder_parth_angband_01: "Parth Angband"
+  building_wonder_parth_angband_01: "Saint Nuir"
   building_wonder_parth_angband_01_desc: "Beneath the mountains lie ancient cultivation chambers that once fed the hosts of [angband|e]. The [adlantrim|e] tend beds of fungi and roots in the warmth of the earth, bringing the abandoned gardens back to life."
-  building_wonder_parth_angband_02: "Parth Angband"
+  building_wonder_parth_angband_02: "Saint Nuir"
   building_wonder_parth_angband_02_desc: "The subterranean gardens spread through a network of warm caverns irrigated by restored channels. The harvests sustain growing communities of the [adlantrim|e], freeing them from dependence on the harsh lands above."
-  building_wonder_parth_angband_03: "Parth Angband"
+  building_wonder_parth_angband_03: "Saint Nuir"
   building_wonder_parth_angband_03_desc: "The ancient gardens of [angband|e] have become a great subterranean agricultural complex. Across countless terraces and cavern floors the [adlantrim|e] raise crops for their own households, transforming the infrastructure of their former bondage into the foundation of a thriving free realm."
 
-  # Iâ Yrch - Pit of Orcs
-  building_type_wonder_ia_yrch: "Iâ Yrch"
+  # Iai Yrch Minui - Pit of Orcs
+  building_type_wonder_ia_yrch: "Iai Yrch Minui"
   building_type_wonder_ia_yrch_desc: "$building_wonder_ia_yrch_desc$"
-  building_wonder_ia_yrch: "Iâ Yrch"
+  building_wonder_ia_yrch: "Iai Yrch Minui"
   building_wonder_ia_yrch_desc: "Deep within the old workings of [angband|e] lie chambers that the [adlantrim|e] remember as the pits of their earliest kin, where Morgoth continued the corruption and breeding of Orcs. The ancient instruments of bondage have been left as a memorial to their suffering. Here the Adlantrim remember those who never knew freedom and reaffirm their hope of reclaiming their birthright as Children of [iluvatar|e]."
 
-  # Iâ Lhuig - Pit of Wyrms
-  building_type_wonder_ia_lhuig_01: "Iâ Lhuig"
+  # Iai Lhuig - Pit of Wyrms
+  building_type_wonder_ia_lhuig_01: "Iai Lhuig"
   building_type_wonder_ia_lhuig_01_desc: "$building_wonder_ia_lhuig_01_desc$"
-  building_wonder_ia_lhuig_01: "Iâ Lhuig"
+  building_wonder_ia_lhuig_01: "Iai Lhuig"
   building_wonder_ia_lhuig_01_desc: "The scorched walls of these immense chambers bear witness to the breeding of dragons beneath [angband|e]. The ancient restraints and bones that remain are studied by the [adlantrim|e], who seek knowledge of the creatures that still threaten their realm."
-  building_wonder_ia_lhuig_02: "Iâ Lhuig"
+  building_wonder_ia_lhuig_02: "Iai Lhuig"
   building_wonder_ia_lhuig_02_desc: "The [adlantrim|e] have cleared and fortified the cavernous dragon pits of [angband|e]. Their scholars study the remnants of Morgoth's terrible experiments, while the largest chambers serve as mustering grounds and places of training for warriors who must face the great beasts of the North."
 
-  # Nîn Angband - Waters of Angband
-  building_type_wonder_nin_angband_01: "Nîn Angband"
+  # Aelin Bilig Angband - Waters of Angband
+  building_type_wonder_nin_angband_01: "Aelin Bilig Angband"
   building_type_wonder_nin_angband_01_desc: "$building_wonder_nin_angband_01_desc$"
-  building_wonder_nin_angband_01: "Nîn Angband"
+  building_wonder_nin_angband_01: "Aelin Bilig Angband"
   building_wonder_nin_angband_01_desc: "Ancient reservoirs and stone channels carry water through the depths of the mountains. Once built to sustain the furnaces and hosts of [angband|e], the cisterns have been reclaimed by the [adlantrim|e] to provide clean water for their settlements."
-  building_wonder_nin_angband_02: "Nîn Angband"
+  building_wonder_nin_angband_02: "Aelin Bilig Angband"
   building_wonder_nin_angband_02_desc: "The great cisterns of [angband|e] flow once more through restored aqueducts, sluices, and underground reservoirs. The [adlantrim|e] have labored for generations to turn this ancient work of Morgoth into a source of life, supplying fresh water to homes, workshops, and gardens throughout the mountain realm."
 
   # Orod Certhas - Rune Mountain
