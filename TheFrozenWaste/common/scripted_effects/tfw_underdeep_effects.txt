@@ -1012,6 +1012,12 @@ apply_underdeep_entrance_modifiers_effect = {
     province:5038 = {
         add_province_modifier = underdeep_entrance_modifier
     }
+    province:8149 = { # Pendrath na-Udun
+        add_province_modifier = underdeep_entrance_modifier
+    }
+    province:9231 = { # Cirith-i-Nudevyn
+        add_province_modifier = underdeep_entrance_modifier
+    }
 }
 # Reserve the first Tear reward for local rulers who qualify for the boosted rate.
 underdeep_roll_artifact_reward_effect = {
