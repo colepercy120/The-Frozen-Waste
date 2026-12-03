@@ -52,15 +52,15 @@
   building_wonder_faron_dragon_site: "The Barrow of Faron"
   building_wonder_faron_dragon_site_desc: "Here, according to the songs of the [forodain|e], the hero Beowulf faced the [dragon|e] Faron and slew the beast after a terrible struggle. Cairns and weathered memorial stones mark the battlefield, and warriors still come to honor the courage of the hero whose deed has echoed through generations."
 
-  # Evermist
-  building_type_wonder_evermist_01: "Evermist"
-  building_type_wonder_evermist_01_desc: "Hidden among mist-shrouded heights, [evermist|e] is an ancient [elven|e] refuge where stone, water, and living wood have been shaped into a harmonious whole."
-  building_wonder_evermist_01: "Refuge of Evermist"
-  building_wonder_evermist_01_desc: "Veiled by perpetual mist, the first halls of [evermist|e] lie concealed among steep ridges, sheltered gardens, and clear-running streams. Its quiet beauty offers safety and restoration to those who dwell within, while the surrounding terrain makes the refuge exceedingly difficult for an enemy to approach."
-  building_wonder_evermist_02: "Stronghold of Evermist"
-  building_wonder_evermist_02_desc: "[evermist|e] has grown into a formidable hidden stronghold. Terraced halls, guarded paths, concealed storehouses, and carefully cultivated gardens blend so completely into the landscape that fortress and wilderness seem part of a single design."
-  building_wonder_evermist_03: "Sanctuary of Evermist"
-  building_wonder_evermist_03_desc: "At its height, [evermist|e] is both sanctuary and fortress, a place of learning, healing, contemplation, and unyielding defense. Its halls disappear into the mist and stone, while its gardens and waters seem untouched by the passing of years."
+  # Caras Caladnen
+  building_type_wonder_evermist_01: "Caras Caladnen"
+  building_type_wonder_evermist_01_desc: "Caras Caladnen, the City of Shining Waters, is the hidden seat of the Noldor of [evermist|e], raised amid the mist-veiled heights and clear waters of their northern refuge."
+  building_wonder_evermist_01: "Citadel of Caras Caladnen"
+  building_wonder_evermist_01_desc: "A sturdy citadel of dressed stone commands the approaches to [evermist|e]. Guarded gates, fortified terraces, and sheltered halls offer the Noldor a secure refuge in the far North. Though built chiefly for defense, its walls and towers bear the first signs of the artistry of its builders."
+  building_wonder_evermist_02: "City of Caras Caladnen"
+  building_wonder_evermist_02_desc: "Beyond the walls of the old citadel, a city of growing beauty has begun to take shape. Graceful houses and finely worked halls rise beside clear pools and flowing channels, while gardens and stone terraces soften the rugged mountainside. The craftsmen of the Noldor bring something of the splendor of their lost homelands to [evermist|e]."
+  building_wonder_evermist_03: "Great City of Caras Caladnen"
+  building_wonder_evermist_03_desc: "Caras Caladnen stands as one of the great cities of the Noldor. Tall and graceful towers, splendid halls, and intricate works of stone overlook gardens and shining waters. Its workshops and halls of learning preserve the arts and wisdom of the Elder Days, while its beauty recalls the vanished cities of the West. Hidden within [evermist|e], this mighty city endures as a testament to the skill and perseverance of the Noldor."
 
   # Helloth
   building_type_wonder_helloth_01: "Helloth"

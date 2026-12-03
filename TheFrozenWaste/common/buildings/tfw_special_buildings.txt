@@ -327,9 +327,9 @@ wonder_faron_dragon_site = {
 # THREE-LEVEL SPECIAL BUILDINGS
 # ============================================================
 
-# Evermist - Level 1
+# Caras Caladnen - Level 1
 wonder_evermist_01 = {
-	type_icon = "icon_structure_maharloo_lake.dds"
+	type_icon = "icon_wonder_caras_galadhon_2.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 	cost_prestige = 500
@@ -376,9 +376,9 @@ wonder_evermist_01 = {
 }
 
 
-# Evermist - Level 2
+# Caras Caladnen - Level 2
 wonder_evermist_02 = {
-	type_icon = "icon_structure_maharloo_lake.dds"
+	type_icon = "icon_wonder_caras_galadhon_2.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 	cost_prestige = 500
@@ -428,9 +428,9 @@ wonder_evermist_02 = {
 }
 
 
-# Evermist - Level 3
+# Caras Caladnen - Level 3
 wonder_evermist_03 = {
-	type_icon = "icon_structure_maharloo_lake.dds"
+	type_icon = "icon_wonder_caras_galadhon_2.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 	cost_prestige = 500
