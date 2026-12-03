@@ -125,3 +125,9 @@ l_english:
 
  decision_form_winter_five_empires: "You must personally hold at least 5 [empire|e]-tier [title|e]s."
  decision_form_winter_de_jure_effect: "Every [empire|e] you completely control becomes [de_jure|e] territory of [GetTitleByKey('h_winter').GetName]."
+
+ decision_tfw_tol_ely: "Seek Visions at Tol Ely"
+ decision_tfw_tol_ely_desc: "Upon the secluded Isle of Visions in [evermist|e], the faithful have long sought the wisdom of Irmo. If I quiet my thoughts and attend to the visions that come to me, I may glimpse events far beyond my sight, or even possibilities yet to unfold."
+ decision_tfw_tol_ely_tooltip: "Visit Tol Ely and seek a vision."
+ decision_tfw_tol_ely_confirm: "Let me behold what may be."
+ decision_tfw_tol_ely_tt: "Tol Ely must lie within your [realm|e] and its sanctuary must be present."

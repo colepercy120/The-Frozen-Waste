@@ -1,0 +1,63 @@
+# Tol Ely - Isle of Visions
+decision_tfw_tol_ely = {
+	title = decision_tfw_tol_ely
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_mirror_of_galadriel.dds"
+	}
+
+	ai_check_interval_by_tier = {
+		barony = 50
+		county = 50
+		duchy = 50
+		kingdom = 50
+		empire = 50
+		hegemony = 50
+	}
+	ai_potential = {
+		always = yes
+	}
+	ai_will_do = {
+		base = 100
+	}
+
+	sort_order = 500
+
+	cooldown = { days = 1825 }
+
+	selection_tooltip = decision_tfw_tol_ely_tooltip
+	desc = decision_tfw_tol_ely_desc
+	confirm_text = decision_tfw_tol_ely_confirm
+
+	decision_group_type = realms_in_exile_minor
+
+	is_shown = {
+		completely_controls = title:b_evermist_3
+		is_in_valinor = no
+	}
+
+	is_valid = {
+		is_imprisoned = no
+		custom_tooltip = {
+			text = decision_tfw_tol_ely_tt
+			completely_controls = title:b_evermist_3
+			province:8229 = {
+				has_building_or_higher = wonder_tol_ely
+			}
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_lotr_adult = yes
+	}
+
+	effect = {
+		add_character_flag = {
+			flag = looking_into_the_mirror
+			days = 500
+		}
+		trigger_event = {
+			id = palantir.0001
+			days = 1
+		}
+	}
+}

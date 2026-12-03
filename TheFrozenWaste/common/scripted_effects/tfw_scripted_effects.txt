@@ -340,6 +340,9 @@ tfw_special_building_start = {
 	province:9180 = {
 		add_special_building = wonder_helecthil_02
 	}
+	province:8229 = { # b_evermist_3 - Tol Ely
+		add_special_building = wonder_tol_ely
+	}
 	province:8236 = {
 		add_special_building = wonder_evermist_falls
 	}

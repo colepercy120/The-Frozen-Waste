@@ -78,6 +78,12 @@
   building_wonder_evermist_falls: "Lanthir Annauthad"
   building_wonder_evermist_falls_desc: "The waters of the Mistmere plunge from the mist-shrouded heights of [evermist|e] in the tallest waterfall in [middleearth|e], before flowing through a wooded ravine and a broad estuary into the Ice Bay. Along the banks grow holly trees raised from seeds rescued from Eregion before its fall, a living remembrance of the homeland lost by the Noldor. Enchantment veils the paths beside the falls, where the [elves|e] wander in peace and contemplation, hidden from the eyes of unwelcome visitors."
 
+  # Tol Ely
+  building_type_wonder_tol_ely: "Tol Ely"
+  building_type_wonder_tol_ely_desc: "$building_wonder_tol_ely_desc$"
+  building_wonder_tol_ely: "Tol Ely"
+  building_wonder_tol_ely_desc: "Known as the Isle of Visions, Tol Ely is a secluded sanctuary of [evermist|e] dedicated to Irmo, master of dreams and visions. Those who come to the island in quiet contemplation may glimpse things that have passed, things that are, and things that have yet to come. Yet the meaning of these visions is seldom clear, and even the wise cannot know with certainty what the future holds."
+
   # Boiling Lake
   building_type_wonder_boiling_lake: "Boiling Lake"
   building_type_wonder_boiling_lake_desc: "$building_wonder_boiling_lake_desc$"
