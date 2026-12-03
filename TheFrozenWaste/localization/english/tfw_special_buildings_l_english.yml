@@ -84,6 +84,12 @@
   building_wonder_evermist_falls: "Lanthir Annauthad"
   building_wonder_evermist_falls_desc: "The waters of the Mistmere plunge from the mist-shrouded heights of [evermist|e] in the tallest waterfall in [middleearth|e], before flowing through a wooded ravine and a broad estuary into the Ice Bay. Along the banks grow holly trees raised from seeds rescued from Eregion before its fall, a living remembrance of the homeland lost by the Noldor. Enchantment veils the paths beside the falls, where the [elves|e] wander in peace and contemplation, hidden from the eyes of unwelcome visitors."
 
+  # Vale of Evermist
+  building_type_wonder_vale_of_evermist: "Vale of Evermist"
+  building_type_wonder_vale_of_evermist_desc: "$building_wonder_vale_of_evermist_desc$"
+  building_wonder_vale_of_evermist: "Vale of Evermist"
+  building_wonder_vale_of_evermist_desc: "Hidden beneath a perpetual veil of mist, the valley of [evermist|e] is warmed by springs rising from the depths of the earth. Sheltered from the bitter winds of [forodwaith|e], its wooded slopes, clear waters, and tranquil gardens offer a refuge of extraordinary beauty and peace. The renown of this hidden haven endures among the Noldor, and those who dwell within its bounds find respite from the burdens of the world."
+
   # Tol Ely
   building_type_wonder_tol_ely: "Tol Ely"
   building_type_wonder_tol_ely_desc: "$building_wonder_tol_ely_desc$"

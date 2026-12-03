@@ -329,7 +329,7 @@ wonder_faron_dragon_site = {
 
 # Caras Caladnen - Level 1
 wonder_evermist_01 = {
-	type_icon = "icon_wonder_caras_galadhon_2.dds"
+	type_icon = "icon_building_observatory.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 	cost_prestige = 500
@@ -359,11 +359,6 @@ wonder_evermist_01 = {
 	}
 
 	character_modifier = {
-        monthly_prestige = 0.25
-		monthly_learning_lifestyle_xp_gain_mult = 0.1
-		stress_loss_mult = 0.3
-		negate_health_penalty_add = 2
-		health = 1
 		controlled_province_advantage = 10
 	}
 
@@ -378,7 +373,7 @@ wonder_evermist_01 = {
 
 # Caras Caladnen - Level 2
 wonder_evermist_02 = {
-	type_icon = "icon_wonder_caras_galadhon_2.dds"
+	type_icon = "icon_building_observatory.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 	cost_prestige = 500
@@ -411,11 +406,6 @@ wonder_evermist_02 = {
 	}
 
 	character_modifier = {
-        monthly_prestige = 0.5
-		monthly_learning_lifestyle_xp_gain_mult = 0.1
-		stress_loss_mult = 0.3
-		negate_health_penalty_add = 2
-		health = 1
 		controlled_province_advantage = 10
 	}
 
@@ -430,7 +420,7 @@ wonder_evermist_02 = {
 
 # Caras Caladnen - Level 3
 wonder_evermist_03 = {
-	type_icon = "icon_wonder_caras_galadhon_2.dds"
+	type_icon = "icon_building_observatory.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 	cost_prestige = 500
@@ -463,11 +453,6 @@ wonder_evermist_03 = {
 	}
 
 	character_modifier = {
-        monthly_prestige = 1
-		monthly_learning_lifestyle_xp_gain_mult = 0.1
-		stress_loss_mult = 0.3
-		negate_health_penalty_add = 2
-		health = 1
 		controlled_province_advantage = 10
 	}
 
@@ -639,8 +624,8 @@ wonder_evermist_falls = {
 }
 
 
-# Tol Ely - Isle of Visions
-wonder_tol_ely = {
+# Vale of Evermist
+wonder_vale_of_evermist = {
 	type_icon = "icon_structure_maharloo_lake.dds"
 
 	ai_value = {
@@ -648,7 +633,28 @@ wonder_tol_ely = {
 	}
 
 	character_modifier = {
+		monthly_prestige = 1
+		stress_loss_mult = 0.3
+		negate_health_penalty_add = 2
+		health = 1
+	}
+
+	type = special
+	flag = travel_point_of_interest_natural_feature
+}
+
+
+# Tol Ely - Isle of Visions
+wonder_tol_ely = {
+	type_icon = "icon_structure_shrouded_isles.dds"
+
+	ai_value = {
+		base = 100
+	}
+
+	character_modifier = {
 		learning = 1
+		monthly_learning_lifestyle_xp_gain_mult = 0.1
 		monthly_piety = 0.5
 		stress_gain_mult = -0.1
 	}
