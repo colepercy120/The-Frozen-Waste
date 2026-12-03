@@ -168,6 +168,24 @@
   building_wonder_forges_of_the_winden: "Forges of the Winden"
   building_wonder_forges_of_the_winden_desc: "The Winden have raised a great complex of furnaces, workshops, stone yards, and smithies where the wealth of the surrounding lands is shaped into tools, weapons, armor, and building materials. Their disciplined craftsmen support both war and peace, making the forges a center of industry and construction throughout the realm."
 
+  # Vasaran Ahjo - Forge of the Hammer
+  building_type_wonder_vasaran_ahjo_01: "Vasaran Ahjo"
+  building_type_wonder_vasaran_ahjo_01_desc: "Vasaran Ahjo, the Forge of the Hammer, is an ancient fortified center of Umli smithcraft. Its workshops supply finely wrought metal goods to the [elves|e] of Taurethon, their principal trading partners."
+  building_wonder_vasaran_ahjo_01: "Forge of the Hammer"
+  building_wonder_vasaran_ahjo_01_desc: "Stone houses and a fortified enclosure stand above the workshops of Vasaran Ahjo. Its Umli smiths fashion tools, weapons, and ornaments for their own people and for the [elves|e] of Taurethon."
+  building_wonder_vasaran_ahjo_02: "Forges of Vasaran Ahjo"
+  building_wonder_vasaran_ahjo_02_desc: "Deep workshops and furnaces extend beneath the fortified settlement, while stone quays serve its growing commerce. The Umli maintain especially close trade with the [elves|e] of Taurethon, exchanging fine metalwork and weapons for goods from their wooded lands."
+  building_wonder_vasaran_ahjo_03: "Great Forges of Vasaran Ahjo"
+  building_wonder_vasaran_ahjo_03_desc: "The master smiths of Vasaran Ahjo command a great complex of subterranean furnaces and workshops. Their finest arms, delicate metalwork, and enchanted creations are prized throughout the northern realms. Trade with Taurethon remains the lifeblood of this thriving Umli city, and its strong walls guard the wealth and skills of generations."
+
+  # Puolihmisten Satama - Harbor of the Half-men
+  building_type_wonder_puolihmisten_satama_01: "Puolihmisten Satama"
+  building_type_wonder_puolihmisten_satama_01_desc: "Puolihmisten Satama, the Harbor of the Half-men, is an Umli mining and trading settlement built around a sturdy stone quay and fortified underground chambers."
+  building_wonder_puolihmisten_satama_01: "Harbor of the Half-men"
+  building_wonder_puolihmisten_satama_01_desc: "A stone quay provides shelter for vessels carrying ores and goods from the Umli mines. Beneath the settlement, fortified caverns offer refuge against the dangers of the North. Merchants from Taurethon trade here, and travelers find a welcome resting place."
+  building_wonder_puolihmisten_satama_02: "Great Harbor of the Half-men"
+  building_wonder_puolihmisten_satama_02_desc: "The harbor has grown into a permanent center of Umli commerce, its stone quays lined with warehouses and its underground chambers extended to shelter miners and merchants. Ores and worked metals flow through the port to the [elves|e] of Taurethon and other northern peoples, while strong defenses secure its prosperous trade."
+
   # Hwenti Halls
   building_type_wonder_hwenti_halls: "Thalas"
   building_type_wonder_hwenti_halls_desc: "$building_wonder_hwenti_halls_desc$"

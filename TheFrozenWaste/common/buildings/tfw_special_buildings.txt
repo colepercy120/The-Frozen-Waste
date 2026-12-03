@@ -955,6 +955,211 @@ wonder_forges_of_the_winden = {
 }
 
 
+# Vasaran Ahjo - Forge of the Hammer - Level 1
+wonder_vasaran_ahjo_01 = {
+	type_icon = "icon_building_blacksmiths.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+
+	can_construct_potential = {
+
+	}
+
+	can_construct = {
+
+	}
+
+	is_enabled = {
+
+	}
+
+	character_modifier = {
+		monthly_crafting_lifestyle_xp_gain_mult = 0.1
+	}
+
+	province_modifier = {
+		monthly_income = 1
+		fort_level = 2
+		build_gold_cost = -0.05
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.1
+	}
+
+	next_building = wonder_vasaran_ahjo_02
+	type = special
+	flag = travel_point_of_interest_economic
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+# Vasaran Ahjo - Forge of the Hammer - Level 2
+wonder_vasaran_ahjo_02 = {
+	type_icon = "icon_building_blacksmiths.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 750
+
+	can_construct_potential = {
+
+	}
+
+	can_construct = {
+
+	}
+
+	is_enabled = {
+
+	}
+
+	character_modifier = {
+		monthly_crafting_lifestyle_xp_gain_mult = 0.2
+		monthly_prestige = 0.25
+	}
+
+	province_modifier = {
+		monthly_income = 2
+		fort_level = 4
+		build_gold_cost = -0.1
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.2
+	}
+
+	next_building = wonder_vasaran_ahjo_03
+	type = special
+	flag = travel_point_of_interest_economic
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+# Vasaran Ahjo - Forge of the Hammer - Level 3
+wonder_vasaran_ahjo_03 = {
+	type_icon = "icon_building_blacksmiths.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 1000
+
+	can_construct_potential = {
+
+	}
+
+	can_construct = {
+
+	}
+
+	is_enabled = {
+
+	}
+
+	character_modifier = {
+		monthly_crafting_lifestyle_xp_gain_mult = 0.3
+		monthly_prestige = 0.5
+	}
+
+	province_modifier = {
+		monthly_income = 3
+		fort_level = 6
+		build_gold_cost = -0.15
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.3
+	}
+
+	type = special
+	flag = travel_point_of_interest_economic
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+# Puolihmisten Satama - Harbor of the Half-men - Level 1
+wonder_puolihmisten_satama_01 = {
+	type_icon = "icon_building_tradeport.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+
+	can_construct_potential = {
+
+	}
+
+	can_construct = {
+
+	}
+
+	is_enabled = {
+
+	}
+
+	province_modifier = {
+		monthly_income = 1
+		fort_level = 2
+		supply_limit_mult = 0.15
+		travel_danger = -10
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.1
+	}
+
+	next_building = wonder_puolihmisten_satama_02
+	type = special
+	flag = travel_point_of_interest_economic
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+# Puolihmisten Satama - Harbor of the Half-men - Level 2
+wonder_puolihmisten_satama_02 = {
+	type_icon = "icon_building_tradeport.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 750
+
+	can_construct_potential = {
+
+	}
+
+	can_construct = {
+
+	}
+
+	is_enabled = {
+
+	}
+
+	province_modifier = {
+		monthly_income = 2
+		fort_level = 4
+		supply_limit_mult = 0.3
+		travel_danger = -20
+		tax_mult = 0.1
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.25
+	}
+
+	type = special
+	flag = travel_point_of_interest_economic
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
 # Hwenti Halls
 wonder_hwenti_halls = {
 	type_icon = "icon_wonder_thranduil_hall.dds"

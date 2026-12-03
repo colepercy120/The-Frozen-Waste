@@ -386,6 +386,12 @@ tfw_special_building_start = {
 	province:8762 = {
 		add_special_building = wonder_forges_of_the_winden
 	}
+	province:9124 = { # b_mosha_94 - Vasaran Ahjo
+		add_special_building = wonder_vasaran_ahjo_02
+	}
+	province:9085 = { # b_mosha_1 - Puolihmisten Satama
+		add_special_building = wonder_puolihmisten_satama_01
+	}
 	province:8782 = {
 		add_special_building = wonder_hwenti_halls
 	}
