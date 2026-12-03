@@ -169,3 +169,9 @@ tfw_grond_modifier = {
 	dread_baseline_add = 30
 	enemy_hard_casualty_modifier = 0.20
 }
+
+tfw_rimeglass_modifier = {
+	diplomacy_per_prestige_level = 0.5
+	intrigue_per_prestige_level = 0.5
+	owned_hostile_scheme_success_chance_add = 5
+}

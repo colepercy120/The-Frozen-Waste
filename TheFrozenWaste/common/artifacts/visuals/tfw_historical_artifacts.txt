@@ -21,3 +21,9 @@ tfw_broken_chain = {
 tfw_grond = {
 	icon = "tfw_grond.dds"
 }
+
+tfw_rimeglass = {
+	icon = "tfw_rimeglass.dds"
+	pedestal = "tall_pillow"
+	asset = ep1_generic_diamond_massive_01_a_entity
+}

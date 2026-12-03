@@ -640,6 +640,31 @@ create_artifact_tfw_runeknife_of_risinti_effect = {
 	}
 }
 
+create_artifact_tfw_rimeglass_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_famed = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_rimeglass_name
+		description = tfw_rimeglass_description
+		creator = character:tfw_lineofnixni_001
+		type = pedestal
+		visuals = tfw_rimeglass
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_rimeglass_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_rimeglass
+		set_variable = ai_ungiftable
+		equip_artifact_to_owner_replace = yes
+		save_scope_as = epic
+	}
+}
+
 tfw_grant_starting_regalia = {
 	if = {
 		limit = {
@@ -651,6 +676,7 @@ tfw_grant_starting_regalia = {
 		title:e_winter_court.holder = {
 			create_artifact_tfw_e_winter_court_crown_effect = { OWNER = this }
 			create_artifact_tfw_e_winter_court_weapon_effect = { OWNER = this }
+			create_artifact_tfw_rimeglass_effect = { OWNER = this }
 			add_character_flag = tfw_received_starting_regalia
 		}
 	}
