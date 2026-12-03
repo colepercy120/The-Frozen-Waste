@@ -90,6 +90,24 @@
   building_wonder_tol_ely: "Tol Ely"
   building_wonder_tol_ely_desc: "Known as the Isle of Visions, Tol Ely is a secluded sanctuary of [evermist|e] dedicated to Irmo, master of dreams and visions. Those who come to the island in quiet contemplation may glimpse things that have passed, things that are, and things that have yet to come. Yet the meaning of these visions is seldom clear, and even the wise cannot know with certainty what the future holds."
 
+  # Gardens of Losp'indel
+  building_type_wonder_gardens_of_lospindel: "Gardens of Losp'indel"
+  building_type_wonder_gardens_of_lospindel_desc: "$building_wonder_gardens_of_lospindel_desc$"
+  building_wonder_gardens_of_lospindel: "Gardens of Losp'indel"
+  building_wonder_gardens_of_lospindel_desc: "In the shadow of Helloth, the [lossidil|e] tend terraced gardens sheltered from the polar winds. Nourished by the gentle radiance of [helecthil|e], plants flourish where little else could take root. These precious gardens sustain the northern Elves through the long darkness, their green terraces a living marvel amid the ice."
+
+  # Lindrund - Halls of Song
+  building_type_wonder_lindrund: "Lindrund"
+  building_type_wonder_lindrund_desc: "$building_wonder_lindrund_desc$"
+  building_wonder_lindrund: "Lindrund"
+  building_wonder_lindrund_desc: "Three splendid halls carved from ice form Lindrund, the Halls of Song. Within their gleaming chambers, the voices of the [lossidil|e] preserve the memory of their people and the ancient melodies of the [elves|e]. Beneath the light of [helecthil|e], their songs bring fellowship and solace through the long northern night."
+
+  # Dol Cembereth
+  building_type_wonder_dol_cembereth: "Dol Cembereth"
+  building_type_wonder_dol_cembereth_desc: "$building_wonder_dol_cembereth_desc$"
+  building_wonder_dol_cembereth: "Dol Cembereth"
+  building_wonder_dol_cembereth_desc: "Upon Dol Cembereth lies a sacred grove devoted to Yavanna, the Giver of Fruits. Here the [elves|e] shelter and nurture living things despite the relentless cold of [forodwaith|e]. Among its trees the faithful give thanks for the gifts of the earth, tending the grove as a sign of hope that life will endure even in the frozen North."
+
   # Boiling Lake
   building_type_wonder_boiling_lake: "Boiling Lake"
   building_type_wonder_boiling_lake_desc: "$building_wonder_boiling_lake_desc$"

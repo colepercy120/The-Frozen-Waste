@@ -533,6 +533,7 @@ wonder_helloth_02 = {
 	}
 
 	province_modifier = {
+		travel_danger = -20
 		monthly_income = 2
 		fort_level = 10
 	}
@@ -566,6 +567,7 @@ wonder_helloth_03 = {
 	}
 
 	province_modifier = {
+		travel_danger = -20
 		monthly_income = 4
 		fort_level = 15
 	}
@@ -653,6 +655,67 @@ wonder_tol_ely = {
 
 	type = special
 	flag = travel_point_of_interest_natural_feature
+}
+
+
+# Gardens of Losp'indel
+wonder_gardens_of_lospindel = {
+	type_icon = "icon_wonder_caras_galadhon_2.dds"
+
+	ai_value = {
+		base = 100
+	}
+
+	province_modifier = {
+		monthly_income = 1
+		supply_limit_mult = 0.25
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.25
+	}
+
+	type = special
+}
+
+
+# Lindrund - Halls of Song
+wonder_lindrund = {
+	type_icon = "elven_hall_icon.dds"
+
+	ai_value = {
+		base = 100
+	}
+
+	character_modifier = {
+		monthly_prestige = 0.5
+		diplomacy = 1
+		stress_loss_mult = 0.15
+	}
+
+	type = special
+}
+
+
+# Dol Cembereth
+wonder_dol_cembereth = {
+	type_icon = "icon_wonder_thranduil_hall.dds"
+
+	ai_value = {
+		base = 100
+	}
+
+	character_modifier = {
+		monthly_piety = 0.5
+		health = 0.25
+	}
+
+	county_modifier = {
+		county_opinion_add = 10
+		development_growth_factor = 0.15
+	}
+
+	type = special
 }
 
 

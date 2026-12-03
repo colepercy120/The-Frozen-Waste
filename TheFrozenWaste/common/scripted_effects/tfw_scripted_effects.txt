@@ -341,6 +341,15 @@ tfw_special_building_start = {
 		add_special_building = wonder_helloth_02
 		add_great_building = wonder_helecthil
 	}
+	province:9179 = { # b_aurora_isles_1 - Gardens of Losp'indel
+		add_special_building = wonder_gardens_of_lospindel
+	}
+	province:9182 = { # b_aurora_isles_4 - Lindrund
+		add_special_building = wonder_lindrund
+	}
+	province:8469 = { # b_taurethon_6 - Dol Cembereth
+		add_special_building = wonder_dol_cembereth
+	}
 	province:8229 = { # b_evermist_3 - Tol Ely
 		add_special_building = wonder_tol_ely
 	}
