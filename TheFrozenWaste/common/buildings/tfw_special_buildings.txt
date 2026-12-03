@@ -738,12 +738,139 @@ wonder_ei_missa = {
 		monthly_piety = 0.25
 	}
 
+	province_modifier = {
+		monthly_income = 1
+	}
+
 	county_modifier = {
 		development_growth_factor = 0.10
 	}
 
 	type = special
 	flag = travel_point_of_interest_religious
+}
+
+
+# Kylmätalo - Cold House
+wonder_kylmatalo = {
+	type_icon = "icon_structure_newgrange.dds"
+
+	ai_value = {
+		base = 100
+	}
+
+	character_modifier = {
+		learning = 1
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.1
+	}
+
+	type = special
+}
+
+
+# Pieni Satama - Small Harbor
+wonder_pieni_satama = {
+	type_icon = "icon_building_tradeport.dds"
+
+	ai_value = {
+		base = 100
+	}
+
+	province_modifier = {
+		monthly_income = 0.5
+		supply_limit_mult = 0.15
+	}
+
+	character_modifier = {
+		monthly_piety = 0.25
+	}
+
+	type = special
+	flag = travel_point_of_interest_religious
+}
+
+
+# Homela - Place of Lichen
+wonder_homela = {
+	type_icon = "icon_building_tradeport.dds"
+
+	ai_value = {
+		base = 100
+	}
+
+	province_modifier = {
+		monthly_income = 1
+		tax_mult = 0.1
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.2
+	}
+
+	type = special
+}
+
+
+# Ruskea Vene - Brown Boat
+wonder_ruskea_vene = {
+	type_icon = "icon_building_tradeport.dds"
+
+	ai_value = {
+		base = 100
+	}
+
+	province_modifier = {
+		monthly_income = 0.75
+		travel_danger = -10
+		supply_limit_mult = 0.15
+	}
+
+	type = special
+}
+
+
+# Veistyt Muurit - Sculpted Walls
+wonder_veistyt_muurit = {
+	type_icon = "icon_structure_newgrange.dds"
+
+	ai_value = {
+		base = 100
+	}
+
+	character_modifier = {
+		learning = 1
+		monthly_prestige = 0.25
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.1
+	}
+
+	type = special
+}
+
+
+# Hyvät Kalat - Good Fish
+wonder_hyvat_kalat = {
+	type_icon = "icon_building_tradeport.dds"
+
+	ai_value = {
+		base = 100
+	}
+
+	province_modifier = {
+		monthly_income = 0.75
+		supply_limit_mult = 0.2
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.1
+	}
+
+	type = special
 }
 
 

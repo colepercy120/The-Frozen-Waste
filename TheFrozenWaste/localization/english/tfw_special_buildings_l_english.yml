@@ -118,7 +118,43 @@
   building_type_wonder_ei_missa: "Nowhere"
   building_type_wonder_ei_missa_desc: "$building_wonder_ei_missa_desc$"
   building_wonder_ei_missa: "Nowhere"
-  building_wonder_ei_missa_desc: "Known in the northern tongue as Ei Missä, the buried ruins of Nowhere once formed a sacred gathering place of the Beadmakers. Their priests fashioned clay beads and animal figurines in the kilns of this ancient settlement, imbuing their craft with rites and runes now only imperfectly understood. The Beadmakers traced their ancestry to Edain who remained in the North and to those freed from the bondage of [angband|e] after the wars of the [elderdays|e]. In the [secondage|e], their descendants mingled with [numenorean|e] settlers, becoming ancestors of the [forodain|e]. Though the old settlement lies silent, its relics bear witness to the forgotten origins of the people of these islands."
+  building_wonder_ei_missa_desc: "Known in the northern tongue as Ei Missä, Nowhere is a living city of the [forodain|e] and one of the oldest surviving settlements of their people. Founded by the Beadmakers, its stone streets and ancient sacred precincts still shelter potters, beadmakers, and keepers of the old runes. The ancestors of these craftsmen were Edain who remained in the North and captives freed from [angband|e] after the wars of the [elderdays|e]. In the [secondage|e], they welcomed [numenorean|e] settlers, whose descendants shared in the life of the city and its traditions. Nowhere remains a center of worship and craftsmanship, a living witness to the mingling of the peoples from whom the Forodain arose."
+
+  # Kylmätalo - Cold House
+  building_type_wonder_kylmatalo: "Kylmätalo"
+  building_type_wonder_kylmatalo_desc: "$building_wonder_kylmatalo_desc$"
+  building_wonder_kylmatalo: "Kylmätalo"
+  building_wonder_kylmatalo_desc: "The ancient settlement of Kylmätalo, the Cold House, lies upon the narrow land bridge joining Rast Losnaeth to the mainland. Fragments of pottery, beads, and stonework from the vanished settlements of the Beadmakers can still be found here. Though the old houses are no longer inhabited, their remains offer a glimpse into the lives and craftsmanship of the earliest settled peoples of the North."
+
+  # Pieni Satama - Small Harbor
+  building_type_wonder_pieni_satama: "Pieni Satama"
+  building_type_wonder_pieni_satama_desc: "$building_wonder_pieni_satama_desc$"
+  building_wonder_pieni_satama: "Pieni Satama"
+  building_wonder_pieni_satama_desc: "Pieni Satama, the Small Harbor, shelters the boats of the [lossoth|e] along the western shores of Rast Losnaeth. Here whalers gather to share their catch, repair their vessels, and observe the ceremonies that attend the hunt. Its sheltered waters and traditions make it a place of both trade and spiritual importance."
+
+  # Homela - Place of Lichen
+  building_type_wonder_homela: "Homela"
+  building_type_wonder_homela_desc: "$building_wonder_homela_desc$"
+  building_wonder_homela: "Homela"
+  building_wonder_homela_desc: "Homela, the Place of Lichen, stands upon a peninsula overlooking the Bay of Cracking Ice. Hunters, herders, and fishermen of the [lossoth|e] gather here to exchange furs, fish, and the products of the tundra. Its position upon the bay has made it a welcome meeting place for traders from the surrounding lands."
+
+  # Ruskea Vene - Brown Boat
+  building_type_wonder_ruskea_vene: "Ruskea Vene"
+  building_type_wonder_ruskea_vene_desc: "$building_wonder_ruskea_vene_desc$"
+  building_wonder_ruskea_vene: "Ruskea Vene"
+  building_wonder_ruskea_vene_desc: "Ruskea Vene, the Brown Boat, occupies the mouth of the Everhir where the river meets the Bay of Cracking Ice. Its harbor is a gathering place for whalers, fishermen, and traders, linking the settlements of the inland tundra to the northern sea. Boats and supplies are readied here before voyages into the treacherous waters of the bay."
+
+  # Veistyt Muurit - Sculpted Walls
+  building_type_wonder_veistyt_muurit: "Veistyt Muurit"
+  building_type_wonder_veistyt_muurit_desc: "$building_wonder_veistyt_muurit_desc$"
+  building_wonder_veistyt_muurit: "Veistyt Muurit"
+  building_wonder_veistyt_muurit_desc: "At Veistyt Muurit, the Sculpted Walls, ancient reliefs preserve the memory of encounters between the Beadmakers and the mariners of [numenor|e]. Their weathered carvings are among the few surviving records of the early inhabitants of the North and their dealings with the peoples beyond its shores."
+
+  # Hyvät Kalat - Good Fish
+  building_type_wonder_hyvat_kalat: "Hyvät Kalat"
+  building_type_wonder_hyvat_kalat_desc: "$building_wonder_hyvat_kalat_desc$"
+  building_wonder_hyvat_kalat: "Hyvät Kalat"
+  building_wonder_hyvat_kalat_desc: "Hyvät Kalat, Good Fish, lies amid the lakes and waterways of the eastern North. The [lossoth|e] meet traders from the lands of the Umli here, exchanging fish, furs, and goods carried along the inland routes. Its fisheries and position on the trading paths make the settlement an important link between the two peoples."
 
   # Boiling Lake
   building_type_wonder_boiling_lake: "Boiling Lake"

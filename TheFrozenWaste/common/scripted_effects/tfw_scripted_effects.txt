@@ -320,6 +320,24 @@ tfw_special_building_start = {
 	province:7994 = { # b_frost_isle_4 - Ei Missä
 		add_special_building = wonder_ei_missa
 	}
+	province:8299 = { # b_rast_losnaeth_12 - Kylmätalo
+		add_special_building = wonder_kylmatalo
+	}
+	province:8096 = { # b_rast_losnaeth_4 - Pieni Satama
+		add_special_building = wonder_pieni_satama
+	}
+	province:8553 = { # b_everdalf_8 - Homela
+		add_special_building = wonder_homela
+	}
+	province:8549 = { # b_everdalf_4 - Ruskea Vene
+		add_special_building = wonder_ruskea_vene
+	}
+	province:8509 = { # b_calendalf_18 - Veistyt Muurit
+		add_special_building = wonder_veistyt_muurit
+	}
+	province:8400 = { # b_ailindalf_45 - Hyvät Kalat
+		add_special_building = wonder_hyvat_kalat
+	}
 	province:8075 = {
 		add_special_building = wonder_morgoths_well
 	}
