@@ -878,6 +878,12 @@ wonder_hyvat_kalat = {
 wonder_orod_certhas = {
 	type_icon = "icon_building_observatory.dds"
 
+	is_enabled = {
+		scope:holder ?= {
+			is_elf = yes
+		}
+	}
+
 	character_modifier = {
 		learning = 2
 		monthly_learning_lifestyle_xp_gain_mult = 0.15
@@ -1072,6 +1078,18 @@ wonder_torogmar_01 = {
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 
+	can_construct = {
+		scope:holder ?= {
+			is_orc = yes
+		}
+	}
+
+	is_enabled = {
+		scope:holder ?= {
+			is_orc = yes
+		}
+	}
+
 	province_modifier = {
 		fort_level = 2
 		garrison_size = 0.1
@@ -1095,6 +1113,18 @@ wonder_torogmar_02 = {
 	type_icon = "icon_structure_mines.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 750
+
+	can_construct = {
+		scope:holder ?= {
+			is_orc = yes
+		}
+	}
+
+	is_enabled = {
+		scope:holder ?= {
+			is_orc = yes
+		}
+	}
 
 	province_modifier = {
 		fort_level = 4
@@ -1120,6 +1150,18 @@ wonder_torogmar_03 = {
 	type_icon = "icon_structure_mines.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 1250
+
+	can_construct = {
+		scope:holder ?= {
+			is_orc = yes
+		}
+	}
+
+	is_enabled = {
+		scope:holder ?= {
+			is_orc = yes
+		}
+	}
 
 	province_modifier = {
 		fort_level = 6
