@@ -725,6 +725,28 @@ wonder_dol_cembereth = {
 }
 
 
+# Ei Missä - Nowhere
+wonder_ei_missa = {
+	type_icon = "icon_structure_newgrange.dds"
+
+	ai_value = {
+		base = 100
+	}
+
+	character_modifier = {
+		learning = 1
+		monthly_piety = 0.25
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.10
+	}
+
+	type = special
+	flag = travel_point_of_interest_religious
+}
+
+
 # Boiling Lake
 wonder_boiling_lake = {
 	type_icon = "icon_structure_maharloo_lake.dds"

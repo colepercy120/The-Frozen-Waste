@@ -114,6 +114,12 @@
   building_wonder_dol_cembereth: "Dol Cembereth"
   building_wonder_dol_cembereth_desc: "Upon Dol Cembereth lies a sacred grove devoted to Yavanna, the Giver of Fruits. Here the [elves|e] shelter and nurture living things despite the relentless cold of [forodwaith|e]. Among its trees the faithful give thanks for the gifts of the earth, tending the grove as a sign of hope that life will endure even in the frozen North."
 
+  # Ei Missä - Nowhere
+  building_type_wonder_ei_missa: "Nowhere"
+  building_type_wonder_ei_missa_desc: "$building_wonder_ei_missa_desc$"
+  building_wonder_ei_missa: "Nowhere"
+  building_wonder_ei_missa_desc: "Known in the northern tongue as Ei Missä, the buried ruins of Nowhere once formed a sacred gathering place of the Beadmakers. Their priests fashioned clay beads and animal figurines in the kilns of this ancient settlement, imbuing their craft with rites and runes now only imperfectly understood. The Beadmakers traced their ancestry to Edain who remained in the North and to those freed from the bondage of [angband|e] after the wars of the [elderdays|e]. In the [secondage|e], their descendants mingled with [numenorean|e] settlers, becoming ancestors of the [forodain|e]. Though the old settlement lies silent, its relics bear witness to the forgotten origins of the people of these islands."
+
   # Boiling Lake
   building_type_wonder_boiling_lake: "Boiling Lake"
   building_type_wonder_boiling_lake_desc: "$building_wonder_boiling_lake_desc$"

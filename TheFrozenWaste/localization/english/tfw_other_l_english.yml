@@ -67,7 +67,7 @@ l_english:
  game_concept_giftlord_desc: "The Giftlord is a mysterious [maiagod|e] said to dwell at the very top of the world. His followers know him above all as a bringer of gifts, aid, and joy to those in need, and honor him especially during the depths of midwinter.\n\nThe Anwantar who revere the Giftlord place generosity among the highest virtues. They travel widely, distribute gifts and wealth, support charitable works, and seek to bring hope to others during the darkest season of the year."
 
  game_concept_forodain: "Forodain"
- game_concept_forodain_desc: "The Forodain are a people of the far North descended from [numenorean|e] whalers who settled in [forodwaith|e] and mingled with [men|e] already living there, later receiving strong cultural influence from the [dunedain|e] of [arnor|e]. The fall of [numenor|e] and the dangers of the North left their communities scattered among the broken lands of the region.\n\nForodain tradition places great importance on endurance, courage, loyalty, genealogy, and the keeping of oaths. The histories of the [elderdays|e] are preserved not merely as distant legend, but as lessons and obligations carried forward through song and memory."
+ game_concept_forodain_desc: "The Forodain are a people of the far North descended from [numenorean|e] whalers who settled in [forodwaith|e] and mingled with the Beadmakers, an ancient northern people descended from Edain who remained in the North and former captives liberated from [angband|e] at the end of the [elderdays|e]. Known for their enchanted beads and mastery of runes, the Beadmakers passed their heritage to the emerging Forodain. The Forodain later received strong cultural influence from the [dunedain|e] of [arnor|e]. The fall of [numenor|e] and the dangers of the North left their communities scattered among the broken lands of the region.\n\nForodain tradition places great importance on endurance, courage, loyalty, genealogy, and the keeping of oaths. The histories of the [elderdays|e] are preserved not merely as distant legend, but as lessons and obligations carried forward through song and memory."
 
  game_concept_lossidil: "Lossidil"
  game_concept_lossidil_desc: "The Lossidil are northern [elves|e] descended from Nandorin peoples who journeyed into the far North and later mingled with [sindarelves|e] fleeing the destruction of [beleriand|e] after the [warofwrath|e]. They adapted to the long darkness and bitter cold of [forodwaith|e], creating enduring communities far from the great Elven realms of the South.\n\nTheir spiritual and cultural life is closely bound to [helecthil|e], whose light serves as a beacon of refuge and hope beneath the auroras of the northern sky."
@@ -208,8 +208,8 @@ l_english:
  forodain: "Forodain"
  forodain_prefix: "Forodain"
  forodain_collective_noun: "Forodain"
- forodain_history_loc: "Descendants of [numenorean|e] whalers who mingled with the [men|e] of the North and later received strong cultural influence from the [dunedain|e] of [arnor|e]."
- forodain_desc: "Descendants of [numenorean|e] whalers who mingled with the [men|e] of the North and later received strong cultural influence from the [dunedain|e] of [arnor|e]."
+ forodain_history_loc: "Descendants of [numenorean|e] whalers and the Beadmakers, an ancient northern people of Edain and freed captives of [angband|e] ancestry, later influenced by the [dunedain|e] of [arnor|e]."
+ forodain_desc: "Descendants of [numenorean|e] whalers and the Beadmakers, an ancient northern people of Edain and freed captives of [angband|e] ancestry, later influenced by the [dunedain|e] of [arnor|e]."
 
  lossidil: "Lossidil"
  lossidil_prefix: "Lossidil"

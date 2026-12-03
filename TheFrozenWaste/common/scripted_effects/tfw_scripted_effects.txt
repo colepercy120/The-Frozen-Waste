@@ -317,6 +317,9 @@ tfw_special_building_start = {
 	province:8000 = {
 		add_special_building = wonder_forodain_whaling_city
 	}
+	province:7994 = { # b_frost_isle_4 - Ei Missä
+		add_special_building = wonder_ei_missa
+	}
 	province:8075 = {
 		add_special_building = wonder_morgoths_well
 	}
