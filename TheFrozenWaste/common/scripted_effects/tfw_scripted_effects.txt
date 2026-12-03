@@ -419,6 +419,21 @@ tfw_special_building_start = {
 	province:8181 = {
 		add_special_building = wonder_halls_of_talanthir_03
 	}
+	province:8130 = { # b_iron_spine_2 - Rond Naur
+		add_special_building = wonder_rond_naur_02
+	}
+	province:8166 = { # b_iron_mountain_8 - Parth Angband
+		add_special_building = wonder_parth_angband_02
+	}
+	province:8138 = { # b_iron_spine_13 - Iâ Yrch
+		add_special_building = wonder_ia_yrch
+	}
+	province:8159 = { # b_iron_spine_8 - Iâ Lhuig
+		add_special_building = wonder_ia_lhuig_01
+	}
+	province:8148 = { # b_north_iron_mountains_4 - Nîn Angband
+		add_special_building = wonder_nin_angband_01
+	}
 	province:9243 = {
 		add_special_building = wonder_bleak_diamond_01
 		add_province_modifier = mining_diamond_province_modifier
