@@ -202,7 +202,7 @@ wonder_forodain_whaling_city = {
 
 # Morgoth's Well
 wonder_morgoths_well = {
-	type_icon = "icon_wonder_orodruin.dds"
+	type_icon = "tfw_morgoths_well_icon.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 	cost_prestige = 500
@@ -466,7 +466,7 @@ wonder_evermist_03 = {
 
 # Helloth - Level 1
 wonder_helloth_01 = {
-	type_icon = "elven_hall_icon.dds"
+	type_icon = "tfw_helloth_icon.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 	cost_prestige = 500
@@ -500,7 +500,7 @@ wonder_helloth_01 = {
 
 # Helloth - Level 2
 wonder_helloth_02 = {
-	type_icon = "elven_hall_icon.dds"
+	type_icon = "tfw_helloth_icon.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 	cost_prestige = 500
@@ -534,7 +534,7 @@ wonder_helloth_02 = {
 
 # Helloth - Level 3
 wonder_helloth_03 = {
-	type_icon = "elven_hall_icon.dds"
+	type_icon = "tfw_helloth_icon.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 	cost_prestige = 500
@@ -666,7 +666,7 @@ wonder_tol_ely = {
 
 # Gardens of Losp'indel
 wonder_gardens_of_lospindel = {
-	type_icon = "icon_wonder_caras_galadhon_2.dds"
+	type_icon = "tfw_lospindel_icon.dds"
 
 	ai_value = {
 		base = 100
@@ -687,7 +687,7 @@ wonder_gardens_of_lospindel = {
 
 # Lindrund - Halls of Song
 wonder_lindrund = {
-	type_icon = "elven_hall_icon.dds"
+	type_icon = "tfw_lindrund_icon.dds"
 
 	ai_value = {
 		base = 100
@@ -705,7 +705,7 @@ wonder_lindrund = {
 
 # Dol Cembereth
 wonder_dol_cembereth = {
-	type_icon = "icon_wonder_thranduil_hall.dds"
+	type_icon = "tfw_dol_cembereth_icon.dds"
 
 	ai_value = {
 		base = 100
@@ -1008,7 +1008,7 @@ wonder_rond_naur_03 = {
 
 # Saint Nuir - Garden of Angband - Level 1
 wonder_parth_angband_01 = {
-	type_icon = "icon_wonder_caras_galadhon_2.dds"
+	type_icon = "tfw_saint_nuir_icon.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 
@@ -1052,7 +1052,7 @@ wonder_parth_angband_01 = {
 
 # Saint Nuir - Garden of Angband - Level 2
 wonder_parth_angband_02 = {
-	type_icon = "icon_wonder_caras_galadhon_2.dds"
+	type_icon = "tfw_saint_nuir_icon.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 750
 
@@ -1096,7 +1096,7 @@ wonder_parth_angband_02 = {
 
 # Saint Nuir - Garden of Angband - Level 3
 wonder_parth_angband_03 = {
-	type_icon = "icon_wonder_caras_galadhon_2.dds"
+	type_icon = "tfw_saint_nuir_icon.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 1250
 
@@ -1255,7 +1255,7 @@ wonder_ia_lhuig_02 = {
 
 # Aelin Bilig Angband - Waters of Angband - Level 1
 wonder_nin_angband_01 = {
-	type_icon = "icon_structure_maharloo_lake.dds"
+	type_icon = "tfw_cisterns_of_angband_icon.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 
@@ -1302,7 +1302,7 @@ wonder_nin_angband_01 = {
 
 # Aelin Bilig Angband - Waters of Angband - Level 2
 wonder_nin_angband_02 = {
-	type_icon = "icon_structure_maharloo_lake.dds"
+	type_icon = "tfw_cisterns_of_angband_icon.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 1000
 
@@ -1452,7 +1452,7 @@ wonder_aeglir_arvethed_03 = {
 
 # Amon Anlug - Worm's Hill - Level 1
 wonder_amon_anlug_01 = {
-	type_icon = "icon_building_dragon.dds"
+	type_icon = "tfw_amon_anlug_icon.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 
@@ -1476,7 +1476,7 @@ wonder_amon_anlug_01 = {
 
 # Amon Anlug - Worm's Hill - Level 2
 wonder_amon_anlug_02 = {
-	type_icon = "icon_building_dragon.dds"
+	type_icon = "tfw_amon_anlug_icon.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 1000
 
@@ -1500,7 +1500,7 @@ wonder_amon_anlug_02 = {
 
 # Pendrath na-Udûn - Stairs to Hell
 wonder_pendrath_na_udun = {
-	type_icon = "icon_wonder_orodruin.dds"
+	type_icon = "tfw_stairs_to_hell_icon.dds"
 
 	province_modifier = {
 		fort_level = 2
@@ -1546,7 +1546,7 @@ wonder_cirith_i_nudevyn = {
 
 # Torogmar - Troll Warrens - Level 1
 wonder_torogmar_01 = {
-	type_icon = "icon_structure_mines.dds"
+	type_icon = "tfw_torogmar_icon.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 
@@ -1582,7 +1582,7 @@ wonder_torogmar_01 = {
 
 # Torogmar - Troll Warrens - Level 2
 wonder_torogmar_02 = {
-	type_icon = "icon_structure_mines.dds"
+	type_icon = "tfw_torogmar_icon.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 750
 
@@ -1619,7 +1619,7 @@ wonder_torogmar_02 = {
 
 # Torogmar - Troll Warrens - Level 3
 wonder_torogmar_03 = {
-	type_icon = "icon_structure_mines.dds"
+	type_icon = "tfw_torogmar_icon.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 1250
 
