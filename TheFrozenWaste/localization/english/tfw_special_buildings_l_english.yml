@@ -72,11 +72,11 @@
   building_wonder_helecthil_03: "Great Beacon of Helecthil"
   building_wonder_helecthil_03_desc: "[helecthil|e] now blazes like a star over the frozen wilderness. Its great beacon can be seen from afar, while the strong halls beneath it form a prosperous refuge whose warmth, faith, and ordered life stand in defiance of the killing cold."
 
-  # Evermist Falls
-  building_type_wonder_evermist_falls: "Evermist Falls"
+  # Lanthir Annauthad
+  building_type_wonder_evermist_falls: "Lanthir Annauthad"
   building_type_wonder_evermist_falls_desc: "$building_wonder_evermist_falls_desc$"
-  building_wonder_evermist_falls: "Evermist Falls"
-  building_wonder_evermist_falls_desc: "A broad silver cascade plunges from the misty heights near [evermist|e], filling the valley with cool spray and the constant murmur of falling water. The [elves|e] have preserved the surrounding pools and gardens with great care, and the serenity of the falls makes the site prized for rest, contemplation, and healing."
+  building_wonder_evermist_falls: "Lanthir Annauthad"
+  building_wonder_evermist_falls_desc: "The waters of the Mistmere descend through a wooded ravine in a succession of silver cascades. Along their banks grow holly trees raised from seeds rescued from Eregion before its fall, a living remembrance of the homeland lost by the Noldor of [evermist|e]. Enchantment veils the paths beside the falls, where the [elves|e] wander in peace and contemplation, hidden from the eyes of unwelcome visitors."
 
   # Boiling Lake
   building_type_wonder_boiling_lake: "Boiling Lake"
