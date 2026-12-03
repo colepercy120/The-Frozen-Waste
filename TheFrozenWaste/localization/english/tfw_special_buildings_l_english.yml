@@ -66,7 +66,7 @@
   building_type_wonder_helloth_01: "Helloth"
   building_type_wonder_helloth_01_desc: "Helloth is the city of the [lossidil|e] built beneath the light of [helecthil|e], where halls of ice shelter its people from the bitter cold."
   building_wonder_helloth_01: "Halls of Helloth"
-  building_wonder_helloth_01_desc: "Sheltered halls and winding paths of ice offer refuge from the fierce winds of the northern sea. The settlement stands beneath the radiance of Helecthil, a haven amid the frozen wastes."
+  building_wonder_helloth_01_desc: "Sheltered halls and winding paths of ice offer refuge from the fierce winds of the northern sea. The settlement stands beneath the radiance of [helecthil|e], a haven amid the frozen wastes."
   building_wonder_helloth_02: "City of Helloth"
   building_wonder_helloth_02_desc: "The halls of Helloth have grown into a thriving city of the [lossidil|e], with fortified walls, storehouses, and sheltered dwellings carved into the ice. Its people flourish beneath the light of their ancient beacon."
   building_wonder_helloth_03: "Great City of Helloth"
@@ -76,7 +76,7 @@
   building_type_wonder_helecthil: "Helecthil"
   building_type_wonder_helecthil_desc: "$building_wonder_helecthil_desc$"
   building_wonder_helecthil: "Helecthil"
-  building_wonder_helecthil_desc: "The great beacon of the [lossidil|e] blazes like a star above Helloth. Its radiant light guides travelers through the frozen darkness and sustains hope in the hearts of those who dwell beneath it, a source of spiritual refuge and solace amid the bitter northern winter."
+  building_wonder_helecthil_desc: "At the heart of Helloth rises an unhewn spire of gleaming ice, seven hundred feet high, bearing [helecthil|e], a surviving shard of Illuin, one of the [lampsofthevalar|e], raised from the depths by [ulmocharacter|e]. Its light paints the northern heavens in shifting colors and guides wanderers toward the uttermost North. Though its warmth cannot melt the surrounding ice, it tempers the bitter cold for leagues around, enabling the [lossidil|e] to dwell and cultivate gardens in the polar wastes. Creatures of evil recoil from its radiance, which guards the city more surely than any wall."
 
   # Lanthir Annauthad
   building_type_wonder_evermist_falls: "Lanthir Annauthad"

@@ -481,7 +481,7 @@ wonder_evermist_03 = {
 
 # Helloth - Level 1
 wonder_helloth_01 = {
-	type_icon = "icon_wonder_caras_galadhon_2.dds"
+	type_icon = "elven_hall_icon.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 	cost_prestige = 500
@@ -500,6 +500,8 @@ wonder_helloth_01 = {
 
 	province_modifier = {
 		travel_danger = -20
+		monthly_income = 1
+		fort_level = 5
 	}
 
 	next_building = wonder_helloth_02
@@ -513,40 +515,7 @@ wonder_helloth_01 = {
 
 # Helloth - Level 2
 wonder_helloth_02 = {
-	type_icon = "icon_wonder_caras_galadhon_2.dds"
-	construction_time = very_slow_construction_time
-	cost_gold = 500
-	cost_prestige = 500
-	cost_piety = 500
-	can_construct_potential = {
-
-	}
-
-	can_construct = {
-
-	}
-
-	is_enabled = {
-
-	}
-
-	province_modifier = {
-		monthly_income = 1
-		fort_level = 5
-	}
-
-	next_building = wonder_helloth_03
-	type = special
-
-	ai_value = {
-		base = 100
-	}
-}
-
-
-# Helloth - Level 3
-wonder_helloth_03 = {
-	type_icon = "icon_wonder_caras_galadhon_2.dds"
+	type_icon = "elven_hall_icon.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 	cost_prestige = 500
@@ -566,6 +535,39 @@ wonder_helloth_03 = {
 	province_modifier = {
 		monthly_income = 2
 		fort_level = 10
+	}
+
+	next_building = wonder_helloth_03
+	type = special
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+# Helloth - Level 3
+wonder_helloth_03 = {
+	type_icon = "elven_hall_icon.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+	cost_prestige = 500
+	cost_piety = 500
+	can_construct_potential = {
+
+	}
+
+	can_construct = {
+
+	}
+
+	is_enabled = {
+
+	}
+
+	province_modifier = {
+		monthly_income = 4
+		fort_level = 15
 	}
 
 	type = special
