@@ -479,9 +479,9 @@ wonder_evermist_03 = {
 }
 
 
-# Helecthil - Level 1
-wonder_helecthil_01 = {
-	type_icon = "helecthil_icon.dds"
+# Helloth - Level 1
+wonder_helloth_01 = {
+	type_icon = "icon_wonder_caras_galadhon_2.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 	cost_prestige = 500
@@ -498,21 +498,11 @@ wonder_helecthil_01 = {
 
 	}
 
-	character_modifier = {
-		monthly_piety = 1
-		stress_loss_mult = 0.25
-		arctic_development_growth = 0.1
-	}
-
 	province_modifier = {
 		travel_danger = -20
 	}
 
-	county_modifier = {
-
-	}
-
-	next_building = wonder_helecthil_02
+	next_building = wonder_helloth_02
 	type = special
 
 	ai_value = {
@@ -521,9 +511,9 @@ wonder_helecthil_01 = {
 }
 
 
-# Helecthil - Level 2
-wonder_helecthil_02 = {
-	type_icon = "helecthil_icon.dds"
+# Helloth - Level 2
+wonder_helloth_02 = {
+	type_icon = "icon_wonder_caras_galadhon_2.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 	cost_prestige = 500
@@ -538,12 +528,6 @@ wonder_helecthil_02 = {
 
 	is_enabled = {
 
-	}
-
-	character_modifier = {
-		monthly_piety = 2
-		stress_loss_mult = 0.5
-		arctic_development_growth = 0.25
 	}
 
 	province_modifier = {
@@ -551,11 +535,7 @@ wonder_helecthil_02 = {
 		fort_level = 5
 	}
 
-	county_modifier = {
-
-	}
-
-	next_building = wonder_helecthil_03
+	next_building = wonder_helloth_03
 	type = special
 
 	ai_value = {
@@ -564,9 +544,9 @@ wonder_helecthil_02 = {
 }
 
 
-# Helecthil - Level 3
-wonder_helecthil_03 = {
-	type_icon = "helecthil_icon.dds"
+# Helloth - Level 3
+wonder_helloth_03 = {
+	type_icon = "icon_wonder_caras_galadhon_2.dds"
 	construction_time = very_slow_construction_time
 	cost_gold = 500
 	cost_prestige = 500
@@ -581,6 +561,46 @@ wonder_helecthil_03 = {
 
 	is_enabled = {
 
+	}
+
+	province_modifier = {
+		monthly_income = 2
+		fort_level = 10
+	}
+
+	type = special
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+# Helecthil - Great Building
+wonder_helecthil = {
+	type_icon = "helecthil_icon.dds"
+
+	can_construct_potential = {
+		always = no
+	}
+
+	show_disabled = yes
+
+	rebuild_cost = {
+		gold = {
+			if = {
+				limit = { is_ai = yes }
+				value = ai_rebuild_value
+			}
+			else = { value = standard_rebuild_value }
+		}
+		piety = {
+			if = {
+				limit = { is_ai = yes }
+				value = ai_rebuild_value
+			}
+			else = { value = standard_rebuild_value }
+		}
 	}
 
 	character_modifier = {
@@ -589,20 +609,7 @@ wonder_helecthil_03 = {
 		arctic_development_growth = 0.5
 	}
 
-	province_modifier = {
-		monthly_income = 2
-		fort_level = 10
-	}
-
-	county_modifier = {
-
-	}
-
-	type = special
-
-	ai_value = {
-		base = 100
-	}
+	type = great_building
 }
 
 

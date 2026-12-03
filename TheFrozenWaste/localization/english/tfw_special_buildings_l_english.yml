@@ -62,15 +62,21 @@
   building_wonder_evermist_03: "Sanctuary of Evermist"
   building_wonder_evermist_03_desc: "At its height, [evermist|e] is both sanctuary and fortress, a place of learning, healing, contemplation, and unyielding defense. Its halls disappear into the mist and stone, while its gardens and waters seem untouched by the passing of years."
 
+  # Helloth
+  building_type_wonder_helloth_01: "Helloth"
+  building_type_wonder_helloth_01_desc: "Helloth is the city of the [lossidil|e] built beneath the light of [helecthil|e], where halls of ice shelter its people from the bitter cold."
+  building_wonder_helloth_01: "Halls of Helloth"
+  building_wonder_helloth_01_desc: "Sheltered halls and winding paths of ice offer refuge from the fierce winds of the northern sea. The settlement stands beneath the radiance of Helecthil, a haven amid the frozen wastes."
+  building_wonder_helloth_02: "City of Helloth"
+  building_wonder_helloth_02_desc: "The halls of Helloth have grown into a thriving city of the [lossidil|e], with fortified walls, storehouses, and sheltered dwellings carved into the ice. Its people flourish beneath the light of their ancient beacon."
+  building_wonder_helloth_03: "Great City of Helloth"
+  building_wonder_helloth_03_desc: "Magnificent halls, towers, and defenses of ice rise above the northern sea. The great city of Helloth stands as a testament to the ingenuity and endurance of the [lossidil|e], its streets and dwellings secure against the bitter cold."
+
   # Helecthil
-  building_type_wonder_helecthil_01: "Helecthil"
-  building_type_wonder_helecthil_01_desc: "A beacon and sanctuary of the [lossidil|e], [helecthil|e] shines across the frozen north as a place of guidance, endurance, and spiritual refuge."
-  building_wonder_helecthil_01: "Beacon of Helecthil"
-  building_wonder_helecthil_01_desc: "A bright beacon rises above the frozen landscape, guiding travelers through snow, darkness, and bitter wind. Around it stands a modest sanctuary where the weary may find warmth, rest, and a moment of peace beneath the northern sky."
-  building_wonder_helecthil_02: "Sanctuary of Helecthil"
-  building_wonder_helecthil_02_desc: "The beacon has become the heart of a flourishing sanctuary. Halls, storehouses, and sheltered dwellings cluster around its light, offering safety to travelers and sustaining settlement in lands that would otherwise resist habitation."
-  building_wonder_helecthil_03: "Great Beacon of Helecthil"
-  building_wonder_helecthil_03_desc: "[helecthil|e] now blazes like a star over the frozen wilderness. Its great beacon can be seen from afar, while the strong halls beneath it form a prosperous refuge whose warmth, faith, and ordered life stand in defiance of the killing cold."
+  building_type_wonder_helecthil: "Helecthil"
+  building_type_wonder_helecthil_desc: "$building_wonder_helecthil_desc$"
+  building_wonder_helecthil: "Helecthil"
+  building_wonder_helecthil_desc: "The great beacon of the [lossidil|e] blazes like a star above Helloth. Its radiant light guides travelers through the frozen darkness and sustains hope in the hearts of those who dwell beneath it, a source of spiritual refuge and solace amid the bitter northern winter."
 
   # Lanthir Annauthad
   building_type_wonder_evermist_falls: "Lanthir Annauthad"
