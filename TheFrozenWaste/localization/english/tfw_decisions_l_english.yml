@@ -150,3 +150,8 @@ l_english:
   decision_tfw_angmar_integrate_talath_uichel_desc: "With the northern tundra beyond the mountains of Angmar now wholly under our rule, the authority of the Iron Crown shall extend permanently over Talath Uichel. Let its lands be recognized as an integral part of Angmar."
   decision_tfw_angmar_integrate_talath_uichel_confirm: "Extend the rule of the Iron Crown"
   decision_tfw_angmar_integrate_talath_uichel_tooltip: "Make Talath Uichel a de jure kingdom of Angmar."
+
+  decision_tfw_angmar_integrate_emyn_nimbrith: "Integrate the Rubble Mountains"
+  decision_tfw_angmar_integrate_emyn_nimbrith_desc: "With the Rubble Mountains wholly under our rule, the authority of the Iron Crown shall extend across their peaks and passes. Let Emyn Nimbrith be recognized as an integral part of Angmar."
+  decision_tfw_angmar_integrate_emyn_nimbrith_confirm: "Extend the rule of the Iron Crown"
+  decision_tfw_angmar_integrate_emyn_nimbrith_tooltip: "Make the Rubble Mountains a de jure kingdom of Angmar."

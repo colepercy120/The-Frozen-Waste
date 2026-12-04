@@ -1100,6 +1100,7 @@ decision_tfw_angmar_integrate_everdalf = {
 
 	is_shown = {
 		has_title = title:e_angmar
+		NOT = { title:k_everdalf.empire = title:e_angmar }
 		NOT = {
 			is_target_in_global_variable_list = {
 				name = unavailable_unique_decisions
@@ -1110,6 +1111,7 @@ decision_tfw_angmar_integrate_everdalf = {
 
 	is_valid = {
 		completely_controls = title:k_everdalf
+		NOT = { title:k_everdalf.empire = title:e_angmar }
 	}
 
 	is_valid_showing_failures_only = {
@@ -1146,6 +1148,7 @@ decision_tfw_angmar_integrate_talath_uichel = {
 
 	is_shown = {
 		has_title = title:e_angmar
+		NOT = { title:k_talath_uichel.empire = title:e_angmar }
 		NOT = {
 			is_target_in_global_variable_list = {
 				name = unavailable_unique_decisions
@@ -1156,6 +1159,7 @@ decision_tfw_angmar_integrate_talath_uichel = {
 
 	is_valid = {
 		completely_controls = title:k_talath_uichel
+		NOT = { title:k_talath_uichel.empire = title:e_angmar }
 	}
 
 	is_valid_showing_failures_only = {
@@ -1171,6 +1175,54 @@ decision_tfw_angmar_integrate_talath_uichel = {
 		add_to_global_variable_list = {
 			name = unavailable_unique_decisions
 			target = flag:decision_tfw_angmar_integrate_talath_uichel
+		}
+	}
+}
+
+decision_tfw_angmar_integrate_emyn_nimbrith = {
+	title = decision_tfw_angmar_integrate_emyn_nimbrith
+	desc = decision_tfw_angmar_integrate_emyn_nimbrith_desc
+	confirm_text = decision_tfw_angmar_integrate_emyn_nimbrith_confirm
+	selection_tooltip = decision_tfw_angmar_integrate_emyn_nimbrith_tooltip
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_angmar_03.dds"
+	}
+
+	decision_group_type = realms_in_exile_major
+
+	ai_goal = yes
+	ai_potential = { always = yes }
+	ai_will_do = { base = 100 }
+
+	is_shown = {
+		has_title = title:e_angmar
+		NOT = { title:k_emyn_nimbrith.empire = title:e_angmar }
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:decision_tfw_angmar_integrate_emyn_nimbrith
+			}
+		}
+	}
+
+	is_valid = {
+		completely_controls = title:k_emyn_nimbrith
+		NOT = { title:k_emyn_nimbrith.empire = title:e_angmar }
+	}
+
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+		is_available_adult = yes
+		is_at_war = no
+	}
+
+	effect = {
+		title:k_emyn_nimbrith = {
+			set_de_jure_liege_title = title:e_angmar
+		}
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:decision_tfw_angmar_integrate_emyn_nimbrith
 		}
 	}
 }
