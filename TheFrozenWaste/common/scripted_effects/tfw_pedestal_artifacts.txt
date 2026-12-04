@@ -78,7 +78,7 @@ create_artifact_tfw_eye_of_utumno_effect = {
 
 create_artifact_tfw_unlight_gem_effect = {
 	$OWNER$ = { save_scope_as = owner }
-	set_artifact_rarity_famed = yes
+	set_artifact_rarity_illustrious = yes
 	create_artifact = {
 		owner = scope:owner
 		name = tfw_unlight_gem_name
@@ -99,7 +99,7 @@ create_artifact_tfw_unlight_gem_effect = {
 
 create_artifact_tfw_fragment_of_illuin_effect = {
 	$OWNER$ = { save_scope_as = owner }
-	set_artifact_rarity_famed = yes
+	set_artifact_rarity_illustrious = yes
 	create_artifact = {
 		owner = scope:owner
 		name = tfw_fragment_of_illuin_name
