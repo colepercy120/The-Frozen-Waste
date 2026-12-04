@@ -6444,7 +6444,7 @@ k_grey_foothills = {
 	}
 }
 e_frostwood = {
-	capital = c_frostwood_27
+	capital = c_frostwood_21
 	color={ 0 255 255 }
 	k_west_frostwood = {
 		capital = c_frostwood_6

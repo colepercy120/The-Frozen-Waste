@@ -411,7 +411,7 @@ tfw_special_building_start = {
 		add_special_building = wonder_puolihmisten_satama_01
 	}
 	province:8782 = {
-		add_special_building = wonder_hwenti_halls
+		add_special_building = wonder_hwenti_halls_02
 	}
 	province:8473 = {
 		add_special_building = wonder_carasthon_02

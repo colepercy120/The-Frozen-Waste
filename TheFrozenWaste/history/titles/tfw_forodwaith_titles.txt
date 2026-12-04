@@ -16505,7 +16505,7 @@ c_frostwood_21 = {
 	}
 
 	1.1.1 = {
-		change_development_level = 20
+		change_development_level = 25
 	}
 }
 

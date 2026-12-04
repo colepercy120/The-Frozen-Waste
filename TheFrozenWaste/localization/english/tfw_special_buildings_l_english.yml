@@ -277,8 +277,12 @@
   # Hwenti Halls
   building_type_wonder_hwenti_halls: "Thalas"
   building_type_wonder_hwenti_halls_desc: "$building_wonder_hwenti_halls_desc$"
-  building_wonder_hwenti_halls: "Thalas"
+  building_wonder_hwenti_halls: "Halls of Thalas"
   building_wonder_hwenti_halls_desc: "The halls of the Hwenti wind through sheltered woodland and living stone, serving at once as gathering place, archive, refuge, and seat of counsel. Knowledge is carefully preserved here, disputes are settled beneath ancient boughs, and travelers may pass through the surrounding lands under the protection of well-kept roads and watchful wardens."
+  building_wonder_hwenti_halls_02: "City of Thalas"
+  building_wonder_hwenti_halls_02_desc: "The ancient halls of the Hwenti have grown into a city beneath the boughs of Frostwood. Sheltered avenues join archives, workshops, and dwellings carved into living stone, while the wardens of the city protect its people and the remnants of Tareg's host."
+  building_wonder_hwenti_halls_03: "Great City of Thalas"
+  building_wonder_hwenti_halls_03_desc: "Thalas stands as the foremost city of Frostwood, where the ancient wisdom of the Hwenti endures in great archives and halls of counsel. Its fortified terraces and wooded avenues unite the traditions of the Avari with the legacy of Tareg's host, a seat worthy of the rulers of the forest."
 
   # Carasthon
   building_type_wonder_carasthon_01: "Carasthon"

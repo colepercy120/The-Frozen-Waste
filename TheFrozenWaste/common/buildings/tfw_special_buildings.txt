@@ -1966,6 +1966,8 @@ wonder_hwenti_halls = {
 	}
 
 	province_modifier = {
+		monthly_income = 1
+		fort_level = 2
 		travel_danger = -10
 		supply_limit_mult = 0.15
 	}
@@ -1974,6 +1976,104 @@ wonder_hwenti_halls = {
 		development_growth_factor = 0.10
 		county_opinion_add = 5
 		monthly_county_control_growth_add = 0.10
+	}
+
+	next_building = wonder_hwenti_halls_02
+	type = special
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+wonder_hwenti_halls_02 = {
+	type_icon = "icon_wonder_thranduil_hall.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+	cost_prestige = 500
+	cost_piety = 500
+	can_construct_potential = {
+
+	}
+
+	can_construct = {
+		building_requirement_elven = yes
+		culture = {
+			has_innovation = innovation_hoardings
+		}
+	}
+
+	is_enabled = {
+
+	}
+
+	character_modifier = {
+		learning = 2
+		diplomacy = 1
+		cultural_head_fascination_add = 0.10
+	}
+
+	province_modifier = {
+		monthly_income = 2
+		fort_level = 4
+		travel_danger = -15
+		supply_limit_mult = 0.20
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.20
+		county_opinion_add = 10
+		monthly_county_control_growth_add = 0.20
+	}
+
+	next_building = wonder_hwenti_halls_03
+	type = special
+
+	ai_value = {
+		base = 100
+	}
+}
+
+
+wonder_hwenti_halls_03 = {
+	type_icon = "icon_wonder_thranduil_hall.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+	cost_prestige = 500
+	cost_piety = 500
+	can_construct_potential = {
+
+	}
+
+	can_construct = {
+		building_requirement_elven = yes
+		culture = {
+			has_innovation = innovation_hoardings
+		}
+	}
+
+	is_enabled = {
+
+	}
+
+	character_modifier = {
+		learning = 3
+		diplomacy = 2
+		cultural_head_fascination_add = 0.15
+	}
+
+	province_modifier = {
+		monthly_income = 3
+		fort_level = 6
+		travel_danger = -20
+		supply_limit_mult = 0.25
+	}
+
+	county_modifier = {
+		development_growth_factor = 0.30
+		county_opinion_add = 15
+		monthly_county_control_growth_add = 0.30
 	}
 
 	type = special
