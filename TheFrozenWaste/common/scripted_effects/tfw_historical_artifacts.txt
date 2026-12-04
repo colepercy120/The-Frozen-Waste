@@ -782,6 +782,7 @@ tfw_grant_starting_regalia = {
 		title:k_aurora_isles.holder = {
 			create_artifact_tfw_k_aurora_isles_crown_effect = { OWNER = this }
 			create_artifact_tfw_k_aurora_isles_weapon_effect = { OWNER = this }
+			create_artifact_tfw_fragment_of_illuin_effect = { OWNER = this }
 			add_character_flag = tfw_received_starting_regalia
 		}
 	}
@@ -795,6 +796,7 @@ tfw_grant_starting_regalia = {
 		title:k_taurethon.holder = {
 			create_artifact_tfw_k_taurethon_crown_effect = { OWNER = this }
 			create_artifact_tfw_k_taurethon_weapon_effect = { OWNER = this }
+			create_artifact_tfw_fragment_of_illuin_effect = { OWNER = this }
 			add_character_flag = tfw_received_starting_regalia
 		}
 	}
