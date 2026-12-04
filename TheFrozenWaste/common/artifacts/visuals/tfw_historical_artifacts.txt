@@ -16,6 +16,8 @@ tfw_tear_of_yavanna = {
 
 tfw_broken_chain = {
 	icon = "tfw_broken_chain.dds"
+	pedestal = "short"
+	asset = ep1_western_chest_fancy_01_a_entity
 }
 
 tfw_grond = {
