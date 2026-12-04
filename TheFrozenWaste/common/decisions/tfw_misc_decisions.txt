@@ -1082,3 +1082,95 @@ tfw_expel_nixni_from_angband_decision = {
         }
     }
 }
+
+decision_tfw_angmar_integrate_everdalf = {
+	title = decision_tfw_angmar_integrate_everdalf
+	desc = decision_tfw_angmar_integrate_everdalf_desc
+	confirm_text = decision_tfw_angmar_integrate_everdalf_confirm
+	selection_tooltip = decision_tfw_angmar_integrate_everdalf_tooltip
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_angmar_03.dds"
+	}
+
+	decision_group_type = realms_in_exile_major
+
+	ai_goal = yes
+	ai_potential = { always = yes }
+	ai_will_do = { base = 100 }
+
+	is_shown = {
+		has_title = title:e_angmar
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:decision_tfw_angmar_integrate_everdalf
+			}
+		}
+	}
+
+	is_valid = {
+		completely_controls = title:k_everdalf
+	}
+
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+		is_available_adult = yes
+		is_at_war = no
+	}
+
+	effect = {
+		title:k_everdalf = {
+			set_de_jure_liege_title = title:e_angmar
+		}
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:decision_tfw_angmar_integrate_everdalf
+		}
+	}
+}
+
+decision_tfw_angmar_integrate_talath_uichel = {
+	title = decision_tfw_angmar_integrate_talath_uichel
+	desc = decision_tfw_angmar_integrate_talath_uichel_desc
+	confirm_text = decision_tfw_angmar_integrate_talath_uichel_confirm
+	selection_tooltip = decision_tfw_angmar_integrate_talath_uichel_tooltip
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_angmar_03.dds"
+	}
+
+	decision_group_type = realms_in_exile_major
+
+	ai_goal = yes
+	ai_potential = { always = yes }
+	ai_will_do = { base = 100 }
+
+	is_shown = {
+		has_title = title:e_angmar
+		NOT = {
+			is_target_in_global_variable_list = {
+				name = unavailable_unique_decisions
+				target = flag:decision_tfw_angmar_integrate_talath_uichel
+			}
+		}
+	}
+
+	is_valid = {
+		completely_controls = title:k_talath_uichel
+	}
+
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+		is_available_adult = yes
+		is_at_war = no
+	}
+
+	effect = {
+		title:k_talath_uichel = {
+			set_de_jure_liege_title = title:e_angmar
+		}
+		add_to_global_variable_list = {
+			name = unavailable_unique_decisions
+			target = flag:decision_tfw_angmar_integrate_talath_uichel
+		}
+	}
+}

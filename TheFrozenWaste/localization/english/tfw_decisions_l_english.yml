@@ -140,3 +140,13 @@ l_english:
   decision_tfw_restore_anghoth_desc: "The stronghold of Broadwold has passed into our hands. We shall reshape it as a citadel worthy of the heirs of Angmar."
   decision_tfw_restore_anghoth_confirm: "Raise the citadel"
   decision_tfw_restore_anghoth_tooltip: "Transform Bernastath into the Citadel of Anghoth."
+
+  decision_tfw_angmar_integrate_everdalf: "Integrate Everdalf"
+  decision_tfw_angmar_integrate_everdalf_desc: "With the Herd Tundra now wholly under our rule, the authority of the Iron Crown shall extend permanently over Everdalf. Let its lands be recognized as an integral part of Angmar."
+  decision_tfw_angmar_integrate_everdalf_confirm: "Extend the rule of the Iron Crown"
+  decision_tfw_angmar_integrate_everdalf_tooltip: "Make Everdalf a de jure kingdom of Angmar."
+
+  decision_tfw_angmar_integrate_talath_uichel: "Integrate Talath Uichel"
+  decision_tfw_angmar_integrate_talath_uichel_desc: "With the northern tundra beyond the mountains of Angmar now wholly under our rule, the authority of the Iron Crown shall extend permanently over Talath Uichel. Let its lands be recognized as an integral part of Angmar."
+  decision_tfw_angmar_integrate_talath_uichel_confirm: "Extend the rule of the Iron Crown"
+  decision_tfw_angmar_integrate_talath_uichel_tooltip: "Make Talath Uichel a de jure kingdom of Angmar."
