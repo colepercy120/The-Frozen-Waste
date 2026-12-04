@@ -1031,11 +1031,7 @@ tfw_frostwood_cleansing = {
 				custom_tooltip = heal_frostwood_decision_effect
 				set_global_variable = { name = tfw_frostwood_cleansed value = 1 }
 		
-				title:c_frostwood_14 = {
-					title_province = {
-						remove_building = wonder_taregs_corpse
-					}
-				}
+				# Preserve Tareg's memorial after his awakening.
 				tfw_awaken_tareg = yes
 				add_elven_hope_effect = { VALUE = 100 HOPE_EFFECT = effect_elven_hope_debug }
 		

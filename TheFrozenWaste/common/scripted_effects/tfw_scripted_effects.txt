@@ -402,7 +402,7 @@ tfw_special_building_start = {
 		add_special_building = wonder_boiling_lake
 	}
 	province:8762 = {
-		add_special_building = wonder_forges_of_the_winden
+		add_special_building = wonder_forges_of_the_winden_02
 	}
 	province:9124 = { # b_mosha_94 - Vasaran Ahjo
 		add_special_building = wonder_vasaran_ahjo_02
@@ -412,6 +412,15 @@ tfw_special_building_start = {
 	}
 	province:8782 = {
 		add_special_building = wonder_hwenti_halls_02
+	}
+	province:8799 = { # Eryn Rhiw - First Encampment
+		add_special_building = wonder_frostwood_first_encampment
+	}
+	province:8784 = { # Taur Lossen - Wardens' Fortress
+		add_special_building = wonder_frostwood_wardens_citadel_02
+	}
+	province:8731 = { # Taur Elen - Frozen Cascade
+		add_special_building = wonder_frostwood_cascade_01
 	}
 	province:8473 = {
 		add_special_building = wonder_carasthon_02

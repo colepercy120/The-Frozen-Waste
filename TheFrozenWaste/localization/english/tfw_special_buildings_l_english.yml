@@ -5,10 +5,10 @@
   # ============================================================
 
   # Tareg's Corpse
-  building_type_wonder_taregs_corpse: "Tareg's Corpse"
+  building_type_wonder_taregs_corpse: "Memorial of Tareg"
   building_type_wonder_taregs_corpse_desc: "$building_wonder_taregs_corpse_desc$"
-  building_wonder_taregs_corpse: "Tareg's Corpse"
-  building_wonder_taregs_corpse_desc: "Here the [avarin|e] king [tareg|e] fell at the hands of the Ice Queen. His perfectly preserved body stands upright and defiant within a meter-thick prison of ice. To the Avari who remained in [frostwood|e], this is both the site of their greatest defeat and a reminder of why they must remain vigilant."
+  building_wonder_taregs_corpse: "Memorial of Tareg"
+  building_wonder_taregs_corpse_desc: "Here the [avarin|e] king [tareg|e] fell at the hands of the Ice Queen during the Battle of Slashing Snow. The warriors of his host and their descendants honor his defiance at this site, a memorial to their fallen comrades and the resolve that united the Winden and Hwenti."
 
   # The Ribs of Ancalagon
   building_type_wonder_ribs_of_ancalagon: "The Ribs of Ancalagon"
@@ -252,9 +252,9 @@
 
   # Forges of the Winden
   building_type_wonder_forges_of_the_winden: "Forges of the Winden"
-  building_type_wonder_forges_of_the_winden_desc: "$building_wonder_forges_of_the_winden_desc$"
+  building_type_wonder_forges_of_the_winden_desc: "The field forges of Tareg's host have grown into a center of Winden industry."
   building_wonder_forges_of_the_winden: "Forges of the Winden"
-  building_wonder_forges_of_the_winden_desc: "The Winden have raised a great complex of furnaces, workshops, stone yards, and smithies where the wealth of the surrounding lands is shaped into tools, weapons, armor, and building materials. Their disciplined craftsmen support both war and peace, making the forges a center of industry and construction throughout the realm."
+  building_wonder_forges_of_the_winden_desc: "Raised to repair the weapons and armor of Tareg's marching host, these field forges became permanent workshops after the Battle of Slashing Snow. Their smiths now fashion tools for the settlements of Frostwood alongside arms for its defenders."
 
   # Vasaran Ahjo - Forge of the Hammer
   building_type_wonder_vasaran_ahjo_01: "Vasaran Ahjo"
@@ -278,11 +278,11 @@
   building_type_wonder_hwenti_halls: "Thalas"
   building_type_wonder_hwenti_halls_desc: "$building_wonder_hwenti_halls_desc$"
   building_wonder_hwenti_halls: "Halls of Thalas"
-  building_wonder_hwenti_halls_desc: "The halls of the Hwenti wind through sheltered woodland and living stone, serving at once as gathering place, archive, refuge, and seat of counsel. Knowledge is carefully preserved here, disputes are settled beneath ancient boughs, and travelers may pass through the surrounding lands under the protection of well-kept roads and watchful wardens."
+  building_wonder_hwenti_halls_desc: "First raised as a headquarters for Tareg's host, the halls of the Hwenti wind through sheltered woodland and living stone. As the host settled Frostwood, its halls became a refuge, archive, and seat of counsel."
   building_wonder_hwenti_halls_02: "City of Thalas"
-  building_wonder_hwenti_halls_02_desc: "The ancient halls of the Hwenti have grown into a city beneath the boughs of Frostwood. Sheltered avenues join archives, workshops, and dwellings carved into living stone, while the wardens of the city protect its people and the remnants of Tareg's host."
+  building_wonder_hwenti_halls_02_desc: "The headquarters of Tareg's host has grown into a city beneath the boughs of Frostwood. Sheltered avenues join archives, workshops, and dwellings carved into living stone, while the wardens protect the people of their adopted homeland."
   building_wonder_hwenti_halls_03: "Great City of Thalas"
-  building_wonder_hwenti_halls_03_desc: "Thalas stands as the foremost city of Frostwood, where the ancient wisdom of the Hwenti endures in great archives and halls of counsel. Its fortified terraces and wooded avenues unite the traditions of the Avari with the legacy of Tareg's host, a seat worthy of the rulers of the forest."
+  building_wonder_hwenti_halls_03_desc: "Thalas stands as the foremost city of Frostwood. From the headquarters of a marching host have risen great archives, halls of counsel, fortified terraces, and wooded avenues, a testament to the endurance of the Hwenti and a seat worthy of the rulers of the forest."
 
   # Carasthon
   building_type_wonder_carasthon_01: "Carasthon"
@@ -456,3 +456,27 @@
  building_type_dragon_lair_desc: "An ancient [dragon|e] has made its lair here, casting a shadow over the surrounding lands."
  building_dragon_lair: "Dragon's Lair"
  building_dragon_lair_desc: "$building_type_dragon_lair_desc$"
+
+  # Frostwood landmarks
+  building_type_wonder_frostwood_first_encampment: "The First Encampment"
+  building_type_wonder_frostwood_first_encampment_desc: "$building_wonder_frostwood_first_encampment_desc$"
+  building_type_wonder_frostwood_wardens_citadel_01: "Wardens' Citadel"
+  building_type_wonder_frostwood_wardens_citadel_01_desc: "$building_wonder_frostwood_wardens_citadel_01_desc$"
+  building_type_wonder_frostwood_cascade_01: "The Silver Cascade"
+  building_type_wonder_frostwood_cascade_01_desc: "$building_wonder_frostwood_cascade_01_desc$"
+  building_wonder_forges_of_the_winden_02: "Great Forges of the Winden"
+  building_wonder_forges_of_the_winden_02_desc: "Permanent furnaces and workshops supply both the defenders of Frostwood and the craftsmen who build its towns."
+  building_wonder_forges_of_the_winden_03: "Master Forges of the Winden"
+  building_wonder_forges_of_the_winden_03_desc: "The field forges of the host have grown into a great center of industry, where skilled smiths fashion fine weapons, armor, tools, and materials for the realm."
+  building_wonder_frostwood_first_encampment: "The First Encampment"
+  building_wonder_frostwood_first_encampment_desc: "Here Tareg's host first pitched its tents in Frostwood. Preserved earthworks and timber defenses recall the temporary refuge that became the foundation of a permanent realm."
+  building_wonder_frostwood_wardens_citadel_01: "Wardens' Watch"
+  building_wonder_frostwood_wardens_citadel_01_desc: "Raised after the Battle of Slashing Snow, this fortified watchpost shelters patrols guarding the forest roads."
+  building_wonder_frostwood_wardens_citadel_02: "Wardens' Fortress"
+  building_wonder_frostwood_wardens_citadel_02_desc: "Permanent barracks, fortified walls, and training grounds support the wardens who maintain the defenses of Frostwood."
+  building_wonder_frostwood_wardens_citadel_03: "Wardens' Citadel"
+  building_wonder_frostwood_wardens_citadel_03_desc: "A mighty citadel commands the approaches to Frostwood, preserving the martial traditions of Tareg's host and training new generations of its defenders."
+  building_wonder_frostwood_cascade_01: "The Frozen Cascade"
+  building_wonder_frostwood_cascade_01_desc: "A magnificent waterfall stands suspended in perpetual winter, its waters frozen into towering pillars of ice. The Elves of Frostwood gather here for contemplation, finding beauty even in the stillness of the frozen waters."
+  building_wonder_frostwood_cascade_02: "The Silver Cascade"
+  building_wonder_frostwood_cascade_02_desc: "Freed from its long imprisonment, the waters thunder over the woodland cliffs once more. Moss, ferns, and flowers flourish along the banks, and the Elves gather to celebrate the return of life to their adopted homeland."

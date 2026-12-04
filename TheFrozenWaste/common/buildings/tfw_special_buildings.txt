@@ -16,30 +16,23 @@ wonder_taregs_corpse = {
 	can_construct_potential = {
 		always = no
 	}
-
 	can_construct = {
 		always = no
 	}
-
-	is_enabled = {
-
-	}
-
+	is_enabled = { }
 	character_modifier = {
 		monthly_piety = 0.5
+		monthly_prestige = 0.5
 		same_culture_opinion = 5
 	}
-
 	province_modifier = {
 
 	}
-
 	county_modifier = {
-
+		county_opinion_add = 10
 	}
-
 	type = special
-
+	flag = travel_point_of_interest_religious
 	ai_value = {
 		base = 100
 	}
@@ -1698,37 +1691,97 @@ wonder_forges_of_the_winden = {
 	cost_gold = 500
 	cost_prestige = 500
 	cost_piety = 500
-	can_construct_potential = {
-
-	}
-
-	can_construct = {
-
-	}
-
-	is_enabled = {
-
-	}
-
+	can_construct_potential = {}
+	can_construct = {}
+	is_enabled = { }
 	character_modifier = {
 		stewardship = 1
 		monthly_prestige = 0.25
 	}
-
 	province_modifier = {
 		holding_build_speed = 0.15
-		build_gold_cost = -0.10
-		stationed_maa_damage_mult = 0.10
-		stationed_maa_toughness_mult = 0.10
+		build_gold_cost = -0.1
+		stationed_maa_damage_mult = 0.1
+		stationed_maa_toughness_mult = 0.1
+		stationed_maa_maintenance_mult = -0.05
 		tax_mult = 0.15
+		monthly_income = 1
 	}
-
 	county_modifier = {
-		development_growth_factor = 0.10
+		development_growth_factor = 0.1
 	}
-
+	next_building = wonder_forges_of_the_winden_02
 	type = special
+	flag = travel_point_of_interest_economic
+	ai_value = {
+		base = 100
+	}
+}
 
+wonder_forges_of_the_winden_02 = {
+	type_icon = "icon_building_blacksmiths.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+	cost_prestige = 500
+	cost_piety = 500
+	can_construct_potential = {}
+	can_construct = {
+		building_requirement_elven = yes
+	}
+	is_enabled = { }
+	character_modifier = {
+		stewardship = 2
+		monthly_prestige = 0.5
+	}
+	province_modifier = {
+		holding_build_speed = 0.2
+		build_gold_cost = -0.15
+		stationed_maa_damage_mult = 0.2
+		stationed_maa_toughness_mult = 0.2
+		stationed_maa_maintenance_mult = -0.1
+		tax_mult = 0.25
+		monthly_income = 2
+	}
+	county_modifier = {
+		development_growth_factor = 0.15
+	}
+	next_building = wonder_forges_of_the_winden_03
+	type = special
+	flag = travel_point_of_interest_economic
+	ai_value = {
+		base = 100
+	}
+}
+
+wonder_forges_of_the_winden_03 = {
+	type_icon = "icon_building_blacksmiths.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+	cost_prestige = 500
+	cost_piety = 500
+	can_construct_potential = {}
+	can_construct = {
+		building_requirement_elven = yes
+	}
+	is_enabled = { }
+	character_modifier = {
+		stewardship = 3
+		monthly_prestige = 0.75
+	}
+	province_modifier = {
+		holding_build_speed = 0.3
+		build_gold_cost = -0.2
+		stationed_maa_damage_mult = 0.3
+		stationed_maa_toughness_mult = 0.3
+		stationed_maa_maintenance_mult = -0.15
+		tax_mult = 0.35
+		monthly_income = 3
+	}
+	county_modifier = {
+		development_growth_factor = 0.2
+	}
+	type = special
+	flag = travel_point_of_interest_economic
 	ai_value = {
 		base = 100
 	}
@@ -4441,4 +4494,190 @@ wonder_durnost_05 = { # Durnost - Tier 5
 	great_project_type = angband_durnost_upgrade
 	flag = durnost_great_building
 	flag = durnost_tier_05
+}
+
+
+# Frostwood landmarks
+wonder_frostwood_first_encampment = {
+	type_icon = "icon_structure_newgrange.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+	cost_prestige = 500
+	cost_piety = 500
+	can_construct_potential = {
+		always = no
+	}
+	can_construct = {
+		always = no
+	}
+	is_enabled = { }
+	character_modifier = {
+		monthly_prestige = 0.5
+	}
+	province_modifier = {
+		supply_limit_mult = 0.25
+		stationed_maa_maintenance_mult = -0.1
+	}
+	county_modifier = {
+		county_opinion_add = 5
+	}
+	type = special
+	ai_value = {
+		base = 100
+	}
+}
+
+wonder_frostwood_wardens_citadel_01 = {
+	type_icon = "icon_wonder_thranduil_hall.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+	cost_prestige = 500
+	cost_piety = 500
+	can_construct_potential = {}
+	can_construct = {}
+	is_enabled = { }
+	character_modifier = {
+		monthly_prestige = 0.25
+	}
+	province_modifier = {
+		fort_level = 3
+		garrison_size = 0.15
+		stationed_maa_damage_mult = 0.1
+		stationed_maa_toughness_mult = 0.1
+		hostile_raid_time = 0.25
+	}
+	county_modifier = {
+		defender_holding_advantage = 3
+	}
+	next_building = wonder_frostwood_wardens_citadel_02
+	type = special
+	ai_value = {
+		base = 100
+	}
+}
+
+wonder_frostwood_wardens_citadel_02 = {
+	type_icon = "icon_wonder_thranduil_hall.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+	cost_prestige = 500
+	cost_piety = 500
+	can_construct_potential = {}
+	can_construct = {
+		building_requirement_elven = yes
+	}
+	is_enabled = { }
+	character_modifier = {
+		monthly_prestige = 0.5
+	}
+	province_modifier = {
+		fort_level = 6
+		garrison_size = 0.25
+		stationed_maa_damage_mult = 0.2
+		stationed_maa_toughness_mult = 0.2
+		hostile_raid_time = 0.5
+	}
+	county_modifier = {
+		defender_holding_advantage = 6
+	}
+	next_building = wonder_frostwood_wardens_citadel_03
+	type = special
+	ai_value = {
+		base = 100
+	}
+}
+
+wonder_frostwood_wardens_citadel_03 = {
+	type_icon = "icon_wonder_thranduil_hall.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+	cost_prestige = 500
+	cost_piety = 500
+	can_construct_potential = {}
+	can_construct = {
+		building_requirement_elven = yes
+	}
+	is_enabled = { }
+	character_modifier = {
+		monthly_prestige = 0.75
+	}
+	province_modifier = {
+		fort_level = 9
+		garrison_size = 0.4
+		stationed_maa_damage_mult = 0.3
+		stationed_maa_toughness_mult = 0.3
+		hostile_raid_time = 0.75
+	}
+	county_modifier = {
+		defender_holding_advantage = 9
+	}
+	type = special
+	ai_value = {
+		base = 100
+	}
+}
+
+wonder_frostwood_cascade_01 = {
+	type_icon = "icon_building_waterfall.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+	cost_prestige = 500
+	cost_piety = 500
+	can_construct_potential = {
+		always = no
+	}
+	can_construct = {
+		always = no
+	}
+	is_enabled = { }
+	character_modifier = {
+		health = 0.1
+		stress_gain_mult = -0.05
+		monthly_piety = 0.25
+		monthly_prestige = 0.25
+	}
+	province_modifier = {
+
+	}
+	county_modifier = {
+		development_growth_factor = 0.05
+		county_opinion_add = 5
+	}
+	next_building = wonder_frostwood_cascade_02
+	type = special
+	flag = travel_point_of_interest_natural_feature
+	ai_value = {
+		base = 100
+	}
+}
+
+wonder_frostwood_cascade_02 = {
+	type_icon = "icon_building_waterfall.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 250
+	cost_prestige = 500
+	cost_piety = 500
+	can_construct_potential = {}
+	can_construct = {
+		global_var:tfw_frostwood_cleansed = 1
+	}
+	is_enabled = { }
+	character_modifier = {
+		health = 0.3
+		stress_gain_mult = -0.15
+		monthly_piety = 0.75
+		monthly_prestige = 0.5
+	}
+	province_modifier = {
+		monthly_income = 0.5
+	}
+	county_modifier = {
+		development_growth_factor = 0.2
+		county_opinion_add = 10
+	}
+	type = special
+	flag = travel_point_of_interest_natural_feature
+	ai_value = {
+		base = 100
+	}
 }
