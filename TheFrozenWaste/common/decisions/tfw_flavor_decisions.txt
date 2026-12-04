@@ -61,3 +61,94 @@ decision_tfw_tol_ely = {
 		}
 	}
 }
+
+decision_tfw_restore_bernastath = {
+	title = decision_tfw_restore_bernastath
+	desc = decision_tfw_restore_bernastath_desc
+	confirm_text = decision_tfw_restore_bernastath_confirm
+	selection_tooltip = decision_tfw_restore_bernastath_tooltip
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_angmar_03.dds"
+	}
+	decision_group_type = realms_in_exile_minor
+	ai_check_interval_by_tier = {
+		county = 50
+		duchy = 50
+		kingdom = 50
+		empire = 50
+		hegemony = 50
+	}
+	ai_potential = { always = yes }
+	ai_will_do = { base = 100 }
+	is_shown = {
+		culture = culture:gauredain
+		has_title = title:c_talath_uichel_17
+		province:8701 = {
+			OR = {
+				has_building = wonder_bernastath_01
+				has_building = wonder_bernastath_anghoth
+			}
+		}
+	}
+	is_valid = {
+		completely_controls = title:b_talath_uichel_46
+		is_at_war = no
+	}
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+		is_lotr_adult = yes
+	}
+	cost = {
+		gold = 500
+		prestige = 500
+		piety = 500
+	}
+	effect = {
+		province:8701 = { add_special_building = wonder_bernastath_restored }
+	}
+}
+
+decision_tfw_restore_anghoth = {
+	title = decision_tfw_restore_anghoth
+	desc = decision_tfw_restore_anghoth_desc
+	confirm_text = decision_tfw_restore_anghoth_confirm
+	selection_tooltip = decision_tfw_restore_anghoth_tooltip
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_angmar_03.dds"
+	}
+	decision_group_type = realms_in_exile_minor
+	ai_check_interval_by_tier = {
+		county = 50
+		duchy = 50
+		kingdom = 50
+		empire = 50
+		hegemony = 50
+	}
+	ai_potential = { always = yes }
+	ai_will_do = { base = 100 }
+	is_shown = {
+		culture = culture:angmarrim
+		has_title = title:c_talath_uichel_17
+		province:8701 = {
+			OR = {
+				has_building = wonder_bernastath_restored
+			}
+		}
+	}
+	is_valid = {
+		completely_controls = title:b_talath_uichel_46
+		is_at_war = no
+	}
+	is_valid_showing_failures_only = {
+		is_imprisoned = no
+		is_lotr_adult = yes
+	}
+	cost = {
+		gold = 500
+		prestige = 500
+		piety = 500
+	}
+	effect = {
+		province:8701 = { add_special_building = wonder_bernastath_anghoth }
+	}
+}

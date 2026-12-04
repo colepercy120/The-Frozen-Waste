@@ -131,3 +131,12 @@ l_english:
  decision_tfw_tol_ely_tooltip: "Visit Tol Ely and seek a vision."
  decision_tfw_tol_ely_confirm: "Let me behold what may be."
  decision_tfw_tol_ely_tt: "Tol Ely must lie within your [realm|e] and its sanctuary must be present."
+
+  decision_tfw_restore_bernastath: "Restore Bernastath"
+  decision_tfw_restore_bernastath_desc: "The fortress of our ancestors stands once more within our grasp. We shall rebuild its halls and remember the courage of those who refused to bow to Angmar."
+  decision_tfw_restore_bernastath_confirm: "Reclaim our ancestral refuge"
+  decision_tfw_restore_bernastath_tooltip: "Restore Bernastath as a fortress of the Gauredain."
+  decision_tfw_restore_anghoth: "Rebuild the Citadel of Anghoth"
+  decision_tfw_restore_anghoth_desc: "The stronghold of Broadwold has passed into our hands. We shall reshape it as a citadel worthy of the heirs of Angmar."
+  decision_tfw_restore_anghoth_confirm: "Raise the citadel"
+  decision_tfw_restore_anghoth_tooltip: "Transform Bernastath into the Citadel of Anghoth."

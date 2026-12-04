@@ -480,3 +480,15 @@
   building_wonder_frostwood_cascade_01_desc: "A magnificent waterfall stands suspended in perpetual winter, its waters frozen into towering pillars of ice. The Elves of Frostwood gather here for contemplation, finding beauty even in the stillness of the frozen waters."
   building_wonder_frostwood_cascade_02: "The Silver Cascade"
   building_wonder_frostwood_cascade_02_desc: "Freed from its long imprisonment, the waters thunder over the woodland cliffs once more. Moss, ferns, and flowers flourish along the banks, and the Elves gather to celebrate the return of life to their adopted homeland."
+
+  # Bernastath
+  building_type_wonder_bernastath_01: "Bernastath"
+  building_type_wonder_bernastath_01_desc: "Once a refuge of the Northmen who fled the rise of Angmar, Bernastath was destroyed by the Witch-king in the Third Age. Its ruins stand above the upper Everhir, within the lands now held by the Angmarrim of Anghoth."
+  building_wonder_bernastath_01: "Ruins of Bernastath"
+  building_wonder_bernastath_01_desc: "Broken walls and weathered foundations mark the fortress where the ancestors of the Gauredain defied the Witch-king. The Angmarrim settled the surrounding lands in later years, and the ruins still offer some shelter and defense."
+  building_wonder_bernastath_anghoth: "Citadel of Anghoth"
+  building_wonder_bernastath_anghoth_desc: "The Angmarrim have raised a formidable stronghold over the remains of Bernastath. Its restored walls and garrison command the surrounding tundra, a monument to the enduring power of the heirs of Angmar."
+  building_type_wonder_bernastath_restored: "Restored Bernastath"
+  building_type_wonder_bernastath_restored_desc: "$building_wonder_bernastath_restored_desc$"
+  building_wonder_bernastath_restored: "Restored Bernastath"
+  building_wonder_bernastath_restored_desc: "The Gauredain have reclaimed the refuge of their ancestors. The renewed walls shelter travelers and hunters, while the halls preserve the memory of those who resisted the Witch-king and endured exile in the North."

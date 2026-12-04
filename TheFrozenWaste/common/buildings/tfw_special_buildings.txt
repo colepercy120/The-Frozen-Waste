@@ -4681,3 +4681,78 @@ wonder_frostwood_cascade_02 = {
 		base = 100
 	}
 }
+
+# Bernastath - former refuge of the northern skin-changers
+wonder_bernastath_01 = {
+	type_icon = "icon_structure_newgrange.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+	cost_prestige = 500
+	cost_piety = 500
+	can_construct_potential = {}
+	can_construct = {}
+	is_enabled = {}
+	province_modifier = {
+		fort_level = 1
+		garrison_size = 0.05
+	}
+	next_building = wonder_bernastath_anghoth
+	type = special
+	ai_value = { base = 100 }
+}
+
+wonder_bernastath_anghoth = {
+	type_icon = "durnost_icon.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+	cost_prestige = 500
+	cost_piety = 500
+	can_construct_potential = {}
+	can_construct = {
+		scope:holder ?= { culture = culture:angmarrim }
+	}
+	is_enabled = {}
+	province_modifier = {
+		fort_level = 4
+		garrison_size = 0.25
+		hostile_raid_time = 0.25
+		monthly_income = 1
+	}
+	county_modifier = {
+		defender_holding_advantage = 3
+	}
+	character_modifier = {
+		monthly_prestige = 0.5
+		dread_baseline_add = 5
+	}
+	type = special
+	ai_value = { base = 100 }
+}
+
+wonder_bernastath_restored = {
+	type_icon = "icon_wonder_pelargir.dds"
+	construction_time = very_slow_construction_time
+	cost_gold = 500
+	cost_prestige = 500
+	cost_piety = 500
+	can_construct_potential = { always = no }
+	can_construct = { always = no }
+	is_enabled = {}
+	province_modifier = {
+		fort_level = 4
+		garrison_size = 0.20
+		hostile_raid_time = 0.25
+		monthly_income = 1
+		supply_limit_mult = 0.15
+	}
+	county_modifier = {
+		defender_holding_advantage = 3
+		county_opinion_add = 5
+	}
+	character_modifier = {
+		monthly_prestige = 0.5
+		monthly_piety = 0.5
+	}
+	type = special
+	ai_value = { base = 100 }
+}

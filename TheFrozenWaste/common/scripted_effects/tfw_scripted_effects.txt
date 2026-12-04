@@ -302,6 +302,9 @@ tfw_age_fixing = {
 }
 
 tfw_special_building_start = {
+	province:8701 = { # b_talath_uichel_46 - Broadwold
+		add_special_building = wonder_bernastath_01
+	}
 	province:8768 = {
 		add_special_building = wonder_taregs_corpse
 	}
