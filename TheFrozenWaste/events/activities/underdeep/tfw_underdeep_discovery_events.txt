@@ -651,3 +651,51 @@ tfw_underdeep_discovery.0023 = {
 		underdeep_end_with = { ENDING = 7004 }
 	}
 }
+
+tfw_underdeep_discovery.0024 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0024.t
+	desc = tfw_underdeep_discovery.0024.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = { exists = involved_activity }
+	immediate = {
+		create_artifact_tfw_unlight_gem_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}
+
+tfw_underdeep_discovery.0025 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0025.t
+	desc = tfw_underdeep_discovery.0025.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = { exists = involved_activity }
+	immediate = {
+		create_artifact_tfw_fragment_of_illuin_effect = { OWNER = this }
+		scope:newly_created_artifact ?= {
+			save_scope_as = underdeep_discovered_artifact
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery_claim
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}

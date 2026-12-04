@@ -1,0 +1,26 @@
+tfw_keys_of_angband = {
+	icon = "tfw_broken_chain.dds"
+}
+
+tfw_oathstone_of_the_north = {
+	icon = "tfw_rimeglass.dds"
+}
+
+tfw_eye_of_utumno = {
+	icon = "tfw_rimeglass.dds"
+	pedestal = "tall_pillow"
+	asset = ep1_generic_diamond_massive_01_a_entity
+}
+
+tfw_unlight_gem = {
+	icon = "tfw_rimeglass.dds"
+	pedestal = "tall_pillow"
+	asset = ep1_generic_diamond_massive_01_a_entity
+}
+
+tfw_fragment_of_illuin = {
+	icon = "tfw_tear_of_yavanna.dds"
+	pedestal = "tall_pillow"
+	asset = ep1_generic_diamond_massive_01_a_entity
+}
+

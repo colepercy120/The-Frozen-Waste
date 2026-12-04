@@ -1,0 +1,120 @@
+create_artifact_tfw_keys_of_angband_effect = {
+	if = {
+		limit = { NOT = { has_global_variable = tfw_keys_of_angband_created } }
+		$OWNER$ = { save_scope_as = owner }
+		set_artifact_rarity_famed = yes
+		create_artifact = {
+			owner = scope:owner
+			name = tfw_keys_of_angband_name
+			description = tfw_keys_of_angband_description
+			type = pedestal
+			visuals = tfw_keys_of_angband
+			wealth = scope:wealth
+			quality = scope:quality
+			modifier = tfw_keys_of_angband_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact
+		}
+		scope:newly_created_artifact ?= {
+			set_variable = { name = historical_unique_artifact value = yes }
+			set_global_variable = { name = tfw_keys_of_angband_created value = yes }
+			set_variable = tfw_keys_of_angband
+			save_scope_as = epic
+		}
+	}
+}
+
+create_artifact_tfw_oathstone_of_the_north_effect = {
+	if = {
+		limit = { NOT = { has_global_variable = tfw_oathstone_of_the_north_created } }
+		$OWNER$ = { save_scope_as = owner }
+		set_artifact_rarity_famed = yes
+		create_artifact = {
+			owner = scope:owner
+			name = tfw_oathstone_of_the_north_name
+			description = tfw_oathstone_of_the_north_description
+			type = pedestal
+			visuals = tfw_oathstone_of_the_north
+			wealth = scope:wealth
+			quality = scope:quality
+			modifier = tfw_oathstone_of_the_north_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact
+		}
+		scope:newly_created_artifact ?= {
+			set_variable = { name = historical_unique_artifact value = yes }
+			set_global_variable = { name = tfw_oathstone_of_the_north_created value = yes }
+			set_variable = tfw_oathstone_of_the_north
+			save_scope_as = epic
+		}
+	}
+}
+
+create_artifact_tfw_eye_of_utumno_effect = {
+	if = {
+		limit = { NOT = { has_global_variable = tfw_eye_of_utumno_created } }
+		$OWNER$ = { save_scope_as = owner }
+		set_artifact_rarity_illustrious = yes
+		create_artifact = {
+			owner = scope:owner
+			name = tfw_eye_of_utumno_name
+			description = tfw_eye_of_utumno_description
+			type = pedestal
+			visuals = tfw_eye_of_utumno
+			wealth = scope:wealth
+			quality = scope:quality
+			modifier = tfw_eye_of_utumno_modifier
+			decaying = no
+			save_scope_as = newly_created_artifact
+		}
+		scope:newly_created_artifact ?= {
+			set_variable = { name = historical_unique_artifact value = yes }
+			set_global_variable = { name = tfw_eye_of_utumno_created value = yes }
+			set_variable = tfw_eye_of_utumno
+			save_scope_as = epic
+		}
+	}
+}
+
+create_artifact_tfw_unlight_gem_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_famed = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_unlight_gem_name
+		description = tfw_unlight_gem_description
+		type = pedestal
+		visuals = tfw_unlight_gem
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_unlight_gem_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = tfw_unlight_gem
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_fragment_of_illuin_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_famed = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_fragment_of_illuin_name
+		description = tfw_fragment_of_illuin_description
+		type = pedestal
+		visuals = tfw_fragment_of_illuin
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_fragment_of_illuin_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		set_variable = tfw_fragment_of_illuin
+		save_scope_as = epic
+	}
+}
+
