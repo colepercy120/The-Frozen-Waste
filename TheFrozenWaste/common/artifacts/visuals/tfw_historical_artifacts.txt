@@ -27,3 +27,7 @@ tfw_rimeglass = {
 	pedestal = "tall_pillow"
 	asset = ep1_generic_diamond_massive_01_a_entity
 }
+
+tfw_last_fountain_of_gondolin = {
+	icon = "tfw_last_fountain_of_gondolin.dds"
+}

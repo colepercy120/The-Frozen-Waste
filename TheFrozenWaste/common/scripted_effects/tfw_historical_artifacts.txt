@@ -701,6 +701,7 @@ create_artifact_tfw_last_fountain_of_gondolin_effect = {
 		description = tfw_last_fountain_of_gondolin_description
 		type = chest
 		template = general_unique_template
+		visuals = tfw_last_fountain_of_gondolin
 		wealth = scope:wealth
 		quality = scope:quality
 		modifier = tfw_last_fountain_of_gondolin_modifier
