@@ -557,7 +557,7 @@ create_artifact_tfw_broken_chain_effect = {
 	create_artifact = {
 		name = tfw_broken_chain_name
 		description = tfw_broken_chain_description
-		type = miscellaneous
+		type = pedestal
 		visuals = tfw_broken_chain
 		wealth = scope:wealth
 		quality = scope:quality
@@ -724,6 +724,7 @@ tfw_grant_starting_regalia = {
 				NOT = { this = character:tfw_lineofheorwulf_001 }
 			}
 			create_artifact_tfw_faron_skull_effect = { OWNER = this }
+			create_artifact_tfw_oathstone_of_the_north_effect = { OWNER = this }
 		}
 	}
 	if = {
@@ -737,6 +738,8 @@ tfw_grant_starting_regalia = {
 			create_artifact_tfw_e_winter_court_crown_effect = { OWNER = this }
 			create_artifact_tfw_e_winter_court_weapon_effect = { OWNER = this }
 			create_artifact_tfw_rimeglass_effect = { OWNER = this }
+			create_artifact_tfw_eye_of_utumno_effect = { OWNER = this }
+			create_artifact_tfw_unlight_gem_effect = { OWNER = this }
 			add_character_flag = tfw_received_starting_regalia
 		}
 	}
@@ -751,6 +754,7 @@ tfw_grant_starting_regalia = {
 			create_artifact_tfw_e_ered_rhivamar_crown_effect = { OWNER = this }
 			create_artifact_tfw_e_ered_rhivamar_weapon_effect = { OWNER = this }
 			create_artifact_tfw_broken_chain_effect = { OWNER = this }
+			create_artifact_tfw_keys_of_angband_effect = { OWNER = this }
 			create_artifact_tfw_last_fountain_of_gondolin_effect = { OWNER = this }
 			add_character_flag = tfw_received_starting_regalia
 		}

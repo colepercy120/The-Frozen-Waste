@@ -282,6 +282,7 @@ tfw_story.006 = {
 	option = {
 		name = tfw_story.006.a
 		create_artifact_tfw_faron_skull_effect = { OWNER = this }
+		create_artifact_tfw_oathstone_of_the_north_effect = { OWNER = this }
 
 		add_gold = 10000
 		province:8071 = {
