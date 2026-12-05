@@ -97,10 +97,16 @@ tfw_situation_flavor.0003 = {
 
 	option = {
 		name = tfw_situation_flavor.0003.a
+		trigger = { same_race = { TARGET = scope:found_child } }
 		adopt_effect = {
 			ADOPTER = root
 			CHILD = scope:found_child
 		}
+	}
+	option = {
+		name = tfw_situation_flavor.0003.d
+		trigger = { num_of_relation_ward < 2 }
+		set_relation_ward = scope:found_child
 	}
 	option = {
 		name = tfw_situation_flavor.0003.b
