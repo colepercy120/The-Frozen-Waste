@@ -1,0 +1,47 @@
+﻿tfw_flavor_can_start_lost_child = {
+	any_child = { tfw_flavor_missing_child_candidate = { PARENT = prev } }
+	any_independent_ruler = { tfw_flavor_finder_candidate = { PARENT = prev } }
+}
+
+tfw_flavor_can_start_hunt = {
+	any_sub_realm_county = { title_province = { geographical_region = middleearth_forodwaith } }
+}
+
+tfw_flavor_can_start_ensnare = {
+	character:tfw_lineofnixni_001 ?= { is_alive = yes is_landed = yes is_imprisoned = no }
+	any_courtier = {
+		is_adult = yes
+		is_imprisoned = no
+		location = prev.location
+	}
+}
+
+tfw_flavor_can_start_feud = {
+	any_courtier = {
+		count >= 2
+		is_adult = yes
+		is_imprisoned = no
+		location = prev.location
+		is_lowborn = no
+	}
+}
+
+tfw_flavor_missing_child_candidate = {
+	is_alive = yes
+	is_adult = no
+	age >= 4
+	is_imprisoned = no
+	employer = $PARENT$
+	location = $PARENT$.location
+}
+
+tfw_flavor_finder_candidate = {
+	is_landed = yes
+	is_adult = yes
+	is_imprisoned = no
+	is_wastelands = no
+	NOT = { this = character:tfw_lineofnixni_001 }
+	NOT = { this = $PARENT$ }
+	capital_province = { geographical_region = middleearth_forodwaith }
+	location = capital_province
+}

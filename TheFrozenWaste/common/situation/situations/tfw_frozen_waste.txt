@@ -48,7 +48,7 @@
 				is_imprisoned = no
 				NOT = { this = character:tfw_lineofnixni_001 }
 			}
-			trigger_event = { on_action = tfw_situation_flavor_yearly }
+			tfw_situation_flavor_yearly = yes
 		}
 	}
 

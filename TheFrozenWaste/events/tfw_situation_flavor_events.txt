@@ -37,29 +37,35 @@ tfw_situation_flavor.0002 = {
 	desc = tfw_situation_flavor.0002.desc
 	theme = realm
 	override_background = { reference = forodwaith }
-	trigger = {
-		any_child = {
-			is_adult = no
-			is_alive = yes
-			is_imprisoned = no
-			employer = root
-			location = root.location
-			age >= 4
-		}
-	}
+	trigger = { tfw_flavor_can_start_lost_child = yes }
 	immediate = {
 		random_child = {
-			limit = {
-				is_adult = no
-				is_alive = yes
-				is_imprisoned = no
-				employer = root
-				location = root.location
-				age >= 4
-			}
+			limit = { tfw_flavor_missing_child_candidate = { PARENT = root } }
 			save_scope_as = lost_child
 		}
-		trigger_event = { id = tfw_situation_flavor.0003 days = 1 }
+		random_independent_ruler = {
+			limit = { tfw_flavor_finder_candidate = { PARENT = root } }
+			save_scope_as = finder
+		}
+		scope:lost_child = { death = { death_reason = death_disappearance } }
+		scope:finder = {
+			create_character = {
+				age = scope:lost_child.age
+				gender = scope:lost_child
+				culture = scope:lost_child.culture
+				faith = scope:lost_child.faith
+				location = scope:finder.capital_province
+				random_traits = no
+				save_scope_as = found_child
+				after_creation = {
+					copy_inheritable_appearance_from = scope:lost_child
+					copy_traits = scope:lost_child
+					change_first_name = { template_character = scope:lost_child }
+				}
+			}
+			add_courtier = scope:found_child
+			trigger_event = { id = tfw_situation_flavor.0003 days = 1 }
+		}
 	}
 
 	option = {
@@ -80,22 +86,29 @@ tfw_situation_flavor.0003 = {
 	desc = tfw_situation_flavor.0003.desc
 	theme = realm
 	override_background = { reference = forodwaith }
-	right_portrait = { character = scope:lost_child }
+	right_portrait = {
+		character = scope:found_child
+		animation = shiver
+		triggered_outfit = { outfit_tags = { beggar_rags } }
+	}
 	trigger = {
-		scope:lost_child ?= { is_alive = yes }
+		scope:found_child ?= { is_alive = yes employer = root }
 	}
 
 	option = {
 		name = tfw_situation_flavor.0003.a
-		add_stress = 20
-		scope:lost_child = { add_stress = -20 }
+		trigger = { num_of_relation_ward < 2 }
+		set_relation_ward = scope:found_child
 	}
-
 	option = {
 		name = tfw_situation_flavor.0003.b
-		add_gold = -30
-		add_stress = -15
-		scope:lost_child = { add_stress = -10 }
+		add_gold = -15
+		scope:found_child = { add_stress = -20 }
+	}
+	option = {
+		name = tfw_situation_flavor.0003.c
+		add_gold = -5
+		scope:found_child = { move_to_pool_at = root.capital_province }
 	}
 }
 
@@ -105,9 +118,7 @@ tfw_situation_flavor.0004 = {
 	desc = tfw_situation_flavor.0004.desc
 	theme = realm
 	override_background = { reference = forodwaith }
-	trigger = {
-		any_sub_realm_county = { title_province = { geographical_region = middleearth_forodwaith } }
-	}
+	trigger = { tfw_flavor_can_start_hunt = yes }
 	immediate = {
 		random_sub_realm_county = {
 			limit = { title_province = { geographical_region = middleearth_forodwaith } }
@@ -136,14 +147,7 @@ tfw_situation_flavor.0005 = {
 	override_background = { reference = forodwaith }
 	left_portrait = { character = character:tfw_lineofnixni_001 }
 	right_portrait = { character = scope:marked_courtier }
-	trigger = {
-		character:tfw_lineofnixni_001 ?= { is_alive = yes is_landed = yes is_imprisoned = no }
-		any_courtier = {
-			is_adult = yes
-			is_imprisoned = no
-			location = root.location
-		}
-	}
+	trigger = { tfw_flavor_can_start_ensnare = yes }
 	immediate = {
 		random_courtier = {
 			limit = {
@@ -194,15 +198,7 @@ tfw_situation_flavor.0006 = {
 	override_background = { reference = forodwaith }
 	left_portrait = { character = scope:first_noble }
 	right_portrait = { character = scope:second_noble }
-	trigger = {
-		any_courtier = {
-			count >= 2
-			is_adult = yes
-			is_imprisoned = no
-			location = root.location
-			is_lowborn = no
-		}
-	}
+	trigger = { tfw_flavor_can_start_feud = yes }
 	immediate = {
 		random_courtier = {
 			limit = {

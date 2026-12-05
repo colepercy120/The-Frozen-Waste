@@ -1,0 +1,26 @@
+﻿tfw_situation_flavor_yearly = {
+	random = {
+		chance = 20
+		random_list = {
+			100 = {
+				trigger_event = tfw_situation_flavor.0001
+			}
+			10 = {
+				trigger = { tfw_flavor_can_start_lost_child = yes }
+				trigger_event = tfw_situation_flavor.0002
+			}
+			100 = {
+				trigger = { tfw_flavor_can_start_hunt = yes }
+				trigger_event = tfw_situation_flavor.0004
+			}
+			100 = {
+				trigger = { tfw_flavor_can_start_ensnare = yes }
+				trigger_event = tfw_situation_flavor.0005
+			}
+			100 = {
+				trigger = { tfw_flavor_can_start_feud = yes }
+				trigger_event = tfw_situation_flavor.0006
+			}
+		}
+	}
+}
