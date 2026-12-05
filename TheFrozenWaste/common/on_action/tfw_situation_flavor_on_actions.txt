@@ -1,0 +1,10 @@
+﻿tfw_situation_flavor_yearly = {
+	random_events = {
+		chance_to_happen = 20
+		100 = tfw_situation_flavor.0001 # The frozen dead
+		100 = tfw_situation_flavor.0002 # Missing child; .0003 follows the next morning
+		100 = tfw_situation_flavor.0004 # The Wild Hunt
+		100 = tfw_situation_flavor.0005 # Nixni's invitation
+		100 = tfw_situation_flavor.0006 # Blood feud
+	}
+}

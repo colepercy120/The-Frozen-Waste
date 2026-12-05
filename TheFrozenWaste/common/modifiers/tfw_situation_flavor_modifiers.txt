@@ -1,0 +1,6 @@
+﻿tfw_wild_hunt_devastation = {
+	icon = county_modifier_development_negative
+	tax_mult = -0.15
+	levy_size = -0.15
+	development_growth_factor = -0.25
+}

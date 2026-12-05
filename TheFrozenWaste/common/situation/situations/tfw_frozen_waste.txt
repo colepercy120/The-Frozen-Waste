@@ -41,6 +41,17 @@
 		tfw_frozen_waste_monthly_tick = yes
 	}
 
+	on_yearly = {
+		every_situation_participant = {
+			limit = {
+				is_adult = yes
+				is_imprisoned = no
+				NOT = { this = character:tfw_lineofnixni_001 }
+			}
+			trigger_event = { on_action = tfw_situation_flavor_yearly }
+		}
+	}
+
 	on_leave = {
 
 	}

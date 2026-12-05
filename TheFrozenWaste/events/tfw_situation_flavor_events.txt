@@ -1,0 +1,259 @@
+﻿namespace = tfw_situation_flavor
+
+tfw_situation_flavor.0001 = {
+	type = character_event
+	title = tfw_situation_flavor.0001.t
+	desc = tfw_situation_flavor.0001.desc
+	theme = war
+	override_background = { reference = forodwaith }
+
+	option = {
+		name = tfw_situation_flavor.0001.a
+		duel = {
+			skills = { martial }
+			value = 14
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 2 }
+				add_prestige = 100
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -2 }
+				add_trait = wounded_1
+				add_stress = 30
+			}
+		}
+	}
+
+	option = {
+		name = tfw_situation_flavor.0001.b
+		add_gold = -45
+		add_prestige = -30
+	}
+}
+
+tfw_situation_flavor.0002 = {
+	type = character_event
+	title = tfw_situation_flavor.0002.t
+	desc = tfw_situation_flavor.0002.desc
+	theme = realm
+	override_background = { reference = forodwaith }
+	trigger = {
+		any_child = {
+			is_adult = no
+			is_alive = yes
+			is_imprisoned = no
+			employer = root
+			location = root.location
+			age >= 4
+		}
+	}
+	immediate = {
+		random_child = {
+			limit = {
+				is_adult = no
+				is_alive = yes
+				is_imprisoned = no
+				employer = root
+				location = root.location
+				age >= 4
+			}
+			save_scope_as = lost_child
+		}
+		trigger_event = { id = tfw_situation_flavor.0003 days = 1 }
+	}
+
+	option = {
+		name = tfw_situation_flavor.0002.a
+		add_stress = 35
+	}
+
+	option = {
+		name = tfw_situation_flavor.0002.b
+		add_gold = -35
+		add_stress = 10
+	}
+}
+
+tfw_situation_flavor.0003 = {
+	type = character_event
+	title = tfw_situation_flavor.0003.t
+	desc = tfw_situation_flavor.0003.desc
+	theme = realm
+	override_background = { reference = forodwaith }
+	right_portrait = { character = scope:lost_child }
+	trigger = {
+		scope:lost_child ?= { is_alive = yes }
+	}
+
+	option = {
+		name = tfw_situation_flavor.0003.a
+		add_stress = 20
+		scope:lost_child = { add_stress = -20 }
+	}
+
+	option = {
+		name = tfw_situation_flavor.0003.b
+		add_gold = -30
+		add_stress = -15
+		scope:lost_child = { add_stress = -10 }
+	}
+}
+
+tfw_situation_flavor.0004 = {
+	type = character_event
+	title = tfw_situation_flavor.0004.t
+	desc = tfw_situation_flavor.0004.desc
+	theme = realm
+	override_background = { reference = forodwaith }
+	trigger = {
+		any_sub_realm_county = { title_province = { geographical_region = middleearth_forodwaith } }
+	}
+	immediate = {
+		random_sub_realm_county = {
+			limit = { title_province = { geographical_region = middleearth_forodwaith } }
+			save_scope_as = hunt_county
+		}
+	}
+
+	option = {
+		name = tfw_situation_flavor.0004.a
+		add_gold = -75
+		scope:hunt_county = { add_county_modifier = { modifier = tfw_wild_hunt_devastation years = 2 } }
+	}
+
+	option = {
+		name = tfw_situation_flavor.0004.b
+		add_prestige = -50
+		scope:hunt_county = { add_county_modifier = { modifier = tfw_wild_hunt_devastation years = 5 } }
+	}
+}
+
+tfw_situation_flavor.0005 = {
+	type = character_event
+	title = tfw_situation_flavor.0005.t
+	desc = tfw_situation_flavor.0005.desc
+	theme = realm
+	override_background = { reference = forodwaith }
+	left_portrait = { character = character:tfw_lineofnixni_001 }
+	right_portrait = { character = scope:marked_courtier }
+	trigger = {
+		character:tfw_lineofnixni_001 ?= { is_alive = yes is_landed = yes is_imprisoned = no }
+		any_courtier = {
+			is_adult = yes
+			is_imprisoned = no
+			location = root.location
+		}
+	}
+	immediate = {
+		random_courtier = {
+			limit = {
+				is_adult = yes
+				is_imprisoned = no
+				location = root.location
+			}
+			save_scope_as = marked_courtier
+		}
+	}
+
+	option = {
+		name = tfw_situation_flavor.0005.a
+		duel = {
+			skills = { diplomacy }
+			value = 22
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 2 }
+				add_prestige = 150
+				add_stress = 30
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -2 }
+				character:tfw_lineofnixni_001 = { imprison = { target = scope:marked_courtier type = dungeon } }
+				add_stress = 55
+			}
+		}
+	}
+
+	option = {
+		name = tfw_situation_flavor.0005.b
+		add_trait = wounded_1
+		add_stress = 65
+	}
+
+	option = {
+		name = tfw_situation_flavor.0005.c
+		character:tfw_lineofnixni_001 = { imprison = { target = scope:marked_courtier type = dungeon } }
+		add_prestige = -120
+	}
+}
+
+tfw_situation_flavor.0006 = {
+	type = character_event
+	title = tfw_situation_flavor.0006.t
+	desc = tfw_situation_flavor.0006.desc
+	theme = realm
+	override_background = { reference = forodwaith }
+	left_portrait = { character = scope:first_noble }
+	right_portrait = { character = scope:second_noble }
+	trigger = {
+		any_courtier = {
+			count >= 2
+			is_adult = yes
+			is_imprisoned = no
+			location = root.location
+			is_lowborn = no
+		}
+	}
+	immediate = {
+		random_courtier = {
+			limit = {
+				is_adult = yes
+				is_imprisoned = no
+				location = root.location
+				is_lowborn = no
+			}
+			save_scope_as = first_noble
+		}
+		random_courtier = {
+			limit = {
+				is_adult = yes
+				is_imprisoned = no
+				location = root.location
+				is_lowborn = no
+				NOT = { this = scope:first_noble }
+			}
+			save_scope_as = second_noble
+		}
+	}
+
+	option = {
+		name = tfw_situation_flavor.0006.a
+		duel = {
+			skills = { diplomacy }
+			value = 15
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 2 }
+				add_prestige = 90
+				scope:first_noble = { add_stress = -15 }
+				scope:second_noble = { add_stress = -15 }
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -2 }
+				add_prestige = -60
+				scope:second_noble = { add_trait = wounded_1 }
+			}
+		}
+	}
+
+	option = {
+		name = tfw_situation_flavor.0006.b
+		add_gold = -60
+		add_prestige = 25
+	}
+
+	option = {
+		name = tfw_situation_flavor.0006.c
+		imprison = { target = scope:first_noble type = house_arrest }
+		imprison = { target = scope:second_noble type = house_arrest }
+		add_prestige = -45
+	}
+}
