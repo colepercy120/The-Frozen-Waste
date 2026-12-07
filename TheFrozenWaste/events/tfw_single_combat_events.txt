@@ -5868,10 +5868,11 @@ tfw_single_combat.0001 = {
 			scripted_animation = duel_wield_weapon
 		}
 	}
-	right_portrait = {
-		character = scope:my_foe
-		scripted_animation = duel_wield_weapon
-	}
+	# Restore when opponent models are available.
+	# right_portrait = {
+	# 	character = scope:my_foe
+	# 	scripted_animation = duel_wield_weapon
+	# }
 	artifact = {
 		target = scope:myself.var:signature_weapon_scope
 		position = lower_left_portrait
@@ -9588,10 +9589,11 @@ tfw_single_combat.0031 = {
 		}
 		animation = pain
 	}
-	right_portrait = {
-		character = scope:sc_victor
-		scripted_animation = duel_celebrate
-	}
+	# Restore when opponent models are available.
+	# right_portrait = {
+	# 	character = scope:sc_victor
+	# 	scripted_animation = duel_celebrate
+	# }
 	# Background Logic
 	override_background = {
 		trigger = { scope:locale = flag:terrain_scope }
@@ -11217,14 +11219,15 @@ tfw_single_combat.0041 = {
 		character = scope:sc_victor
 		scripted_animation = duel_celebrate
 	}
-	right_portrait = {
-		character = scope:sc_loser
-		triggered_animation = {
-			trigger = { is_alive = no }
-			animation = loss_1
-		}
-		animation = sword_yield_start
-	}
+	# Restore when opponent models are available.
+	# right_portrait = {
+	# 	character = scope:sc_loser
+	# 	triggered_animation = {
+	# 		trigger = { is_alive = no }
+	# 		animation = loss_1
+	# 	}
+	# 	animation = sword_yield_start
+	# }
 	# Background Logic
 	override_background = {
 		trigger = { scope:locale = flag:terrain_scope }
@@ -11721,10 +11724,11 @@ tfw_single_combat.1004 = {
 		character = scope:actor
 		animation = anger
 	}
-	right_portrait = {
-		character = scope:recipient
-		animation = fear
-	}
+	# Restore when opponent models are available.
+	# right_portrait = {
+	# 	character = scope:recipient
+	# 	animation = fear
+	# }
 	theme = skull
 
 	# You are the attacker, default
