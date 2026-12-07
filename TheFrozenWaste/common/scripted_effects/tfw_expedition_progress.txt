@@ -1,0 +1,36 @@
+# Apply from an expedition event in character scope.
+add_major_progress = {
+	hidden_effect = {
+		involved_activity = {
+			change_variable = { name = tfw_expidition_progress add = 2 }
+		}
+	}
+	custom_tooltip = tfw_add_major_progress_tooltip
+}
+
+add_minor_progress = {
+	hidden_effect = {
+		involved_activity = {
+			change_variable = { name = tfw_expidition_progress add = 1 }
+		}
+	}
+	custom_tooltip = tfw_add_minor_progress_tooltip
+}
+
+sub_major_progress = {
+	hidden_effect = {
+		involved_activity = {
+			change_variable = { name = tfw_expidition_progress add = -2 }
+		}
+	}
+	custom_tooltip = tfw_sub_major_progress_tooltip
+}
+
+sub_minor_progress = {
+	hidden_effect = {
+		involved_activity = {
+			change_variable = { name = tfw_expidition_progress add = -1 }
+		}
+	}
+	custom_tooltip = tfw_sub_minor_progress_tooltip
+}

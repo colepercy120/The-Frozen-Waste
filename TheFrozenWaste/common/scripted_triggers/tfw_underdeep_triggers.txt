@@ -1,0 +1,48 @@
+﻿underdeep_not_seen = {
+	NOT = {
+		involved_activity = {
+			is_target_in_variable_list = { name = underdeep_seen target = flag:ud_$ID$ }
+		}
+	}
+}
+
+# Root is the province, scope:host is the character planning the delve.
+underdeep_entrance_in_reach = {
+	OR = {
+		county.holder ?= {
+			OR = {
+				this = scope:host
+				top_liege = scope:host
+			}
+		}
+		"scope:host.location.squared_distance(root)" <= squared_distance_massive
+	}
+}
+
+underdeep_pair_has_secret = {
+	OR = {
+		scope:delver = { any_secret = { NOT = { is_known_by = root } } }
+		scope:delver_two = { any_secret = { NOT = { is_known_by = root } } }
+	}
+}
+
+# Minds the dark beneath the North cannot break. Their bodies can still be hurt.
+underdeep_mind_warded = {
+	is_maiar = yes
+}
+
+# True if this room was met on an earlier delve. Such rooms come up far less often.
+underdeep_seen_before = {
+	has_variable_list = underdeep_seen_ever
+	is_target_in_variable_list = { name = underdeep_seen_ever target = flag:ud_$ID$ }
+}
+
+underdeep_tear_reward_is_rare = {
+	OR = {
+		NOT = { any_situation = { situation_type = frozen_waste } }
+		any_artifact = {
+			count >= 2
+			has_variable = tfw_tear_of_yavanna
+		}
+	}
+}

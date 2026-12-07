@@ -1,0 +1,5 @@
+﻿l_english:
+ tfw_add_major_peril_tooltip: "Expedition peril will increase by #negative_value 2 #!"
+ tfw_add_minor_peril_tooltip: "Expedition peril will increase by #negative_value 1 #!"
+ tfw_sub_major_peril_tooltip: "Expedition peril will decrease by #positive_value 2 #!"
+ tfw_sub_minor_peril_tooltip: "Expedition peril will decrease by #positive_value 1 #!"

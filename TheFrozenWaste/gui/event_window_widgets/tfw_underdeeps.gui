@@ -1,0 +1,59 @@
+vbox = {
+	name = "tfw_underdeeps"
+	datacontext = "[EventWindowWidget.GetScope.GetRootScope.Char]"
+	datacontext = "[Character.GetInvolvedActivity]"
+	layoutpolicy_horizontal = expanding
+	spacing = 5
+
+	# Progress fills toward the 10-point boss encounter threshold.
+	hbox = {
+		layoutpolicy_horizontal = expanding
+		spacing = 8
+
+		progressbar_standard = {
+			name = "expedition_progress"
+			layoutpolicy_horizontal = expanding
+			size = { 240 16 }
+			min = 0
+			max = 10
+			value = "[Activity.MakeScope.Var('tfw_expidition_progress').GetValue]"
+			direction = horizontal
+			progresstexture = "gfx/interface/progressbars/progress_green.dds"
+			noprogresstexture = "gfx/interface/progressbars/progress_black.dds"
+		}
+
+		text_single = {
+			name = "expedition_progress_value"
+			size = { 105 20 }
+			text = "tfw_underdeep_widget_progress"
+			align = right|nobaseline
+			autoresize = no
+		}
+	}
+
+	# Peril can continue to grow beyond ten; the label keeps the true value.
+	hbox = {
+		layoutpolicy_horizontal = expanding
+		spacing = 8
+
+		progressbar_standard = {
+			name = "expedition_peril"
+			layoutpolicy_horizontal = expanding
+			size = { 240 16 }
+			min = 0
+			max = 10
+			value = "[Activity.MakeScope.Var('tfw_expidition_peril').GetValue]"
+			direction = horizontal
+			progresstexture = "gfx/interface/progressbars/progress_red.dds"
+			noprogresstexture = "gfx/interface/progressbars/progress_black.dds"
+		}
+
+		text_single = {
+			name = "expedition_peril_value"
+			size = { 105 20 }
+			text = "tfw_underdeep_widget_peril"
+			align = right|nobaseline
+			autoresize = no
+		}
+	}
+}

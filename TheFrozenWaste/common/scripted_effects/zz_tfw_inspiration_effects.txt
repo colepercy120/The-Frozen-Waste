@@ -2936,6 +2936,7 @@ inspiration_adventure_create_artifact_effect = {
 							1 = { # Grond
 								trigger = {
 									scope:location ?= { geographical_region = middleearth_forodwaith }
+									NOT = { has_global_variable = tfw_grond_discovered }
 									NOT = { any_artifact = { has_variable = tfw_grond } }
 								}
 								create_artifact_tfw_grond_effect = { OWNER = root }
