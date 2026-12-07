@@ -119,10 +119,5 @@ nidavellir = {
 
 underdeep = {
 	parent = conceptplace
-	alias = { underdeeps }
-}
-
-underdark = {
-	parent = conceptplace
-	alias = { underdarks }
+	alias = { underdeeps underdark underdarks }
 }
