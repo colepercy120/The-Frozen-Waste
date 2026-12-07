@@ -6796,6 +6796,26 @@ tfw_single_combat.0001 = {
 		name = tfw_beast_dodge
 		trigger = { scope:sc_defender = { has_character_flag = tfw_monster } NOT = { scope:sc_defender = { has_variable = tfw_bound } } }
 		custom_tooltip = tfw_beast_dodge_tt
+		if = {
+			limit = { OR = { scope:sc_defender_last_move = flag:tfw_pounce scope:sc_defender_last_move = flag:tfw_descend_from_above scope:sc_defender_last_move = flag:tfw_lightning_assault scope:sc_defender_last_move = flag:tfw_rise_from_the_depths scope:sc_defender_last_move = flag:tfw_crushing_blow scope:sc_defender_last_move = flag:tfw_sword_of_flame } }
+			if = {
+						limit = { scope:sc_defender = { OR = { has_character_flag = tfw_boss_balrog has_character_flag = tfw_boss_ungoliant } } }
+						custom_tooltip = tfw_beast_escape_high
+					}
+					else = {
+						custom_tooltip = tfw_single_combat.0001.duel_success.high
+					}
+		}
+		else = {
+			if = {
+						limit = { scope:sc_defender = { OR = { has_character_flag = tfw_boss_balrog has_character_flag = tfw_boss_ungoliant } } }
+						custom_tooltip = tfw_beast_escape_low
+					}
+					else = {
+						custom_tooltip = tfw_single_combat.0001.duel_success.low
+					}
+		}
+		custom_tooltip = tfw_beast_risk_reduced
 		hidden_effect = { tfw_beast_dodge_effect = yes }
 		ai_chance = { base = 40 }
 	}
@@ -6804,6 +6824,18 @@ tfw_single_combat.0001 = {
 		name = tfw_beast_seek_cover
 		trigger = { scope:sc_defender = { has_character_flag = tfw_monster } OR = { scope:sc_defender = { has_variable = tfw_breath } scope:sc_defender = { has_variable = tfw_flames } scope:sc_defender = { has_variable = tfw_submerged } scope:sc_defender = { has_variable = tfw_ambush } } }
 		custom_tooltip = tfw_beast_seek_cover_tt
+		if = {
+			limit = { scope:sc_defender = { OR = { has_character_flag = tfw_boss_balrog has_character_flag = tfw_boss_ungoliant } } }
+			custom_tooltip = tfw_beast_escape_low
+		}
+		else = {
+			custom_tooltip = tfw_single_combat.0001.duel_success.low
+		}
+		custom_tooltip = tfw_beast_risk_reduced
+		if = {
+			limit = { scope:sc_defender = { OR = { has_variable = tfw_breath } } }
+			custom_tooltip = tfw_beast_cover_bonus
+		}
 		hidden_effect = { tfw_beast_seek_cover_effect = yes }
 		ai_chance = { base = 180 }
 	}
@@ -6812,6 +6844,14 @@ tfw_single_combat.0001 = {
 		name = tfw_beast_break_free
 		trigger = { scope:sc_defender = { has_character_flag = tfw_monster } scope:sc_defender = { has_variable = tfw_bound } }
 		custom_tooltip = tfw_beast_break_free_tt
+		if = {
+			limit = { scope:sc_defender = { OR = { has_character_flag = tfw_boss_balrog has_character_flag = tfw_boss_ungoliant } } }
+			custom_tooltip = tfw_beast_escape_medium
+		}
+		else = {
+			custom_tooltip = tfw_single_combat.0001.duel_success.medium
+		}
+		custom_tooltip = tfw_single_combat.0001.injury.low
 		hidden_effect = { tfw_beast_break_free_effect = yes }
 		ai_chance = { base = 240 }
 	}
@@ -6820,6 +6860,22 @@ tfw_single_combat.0001 = {
 		name = tfw_beast_exploit_weakness
 		trigger = { scope:sc_defender = { has_character_flag = tfw_monster } NOT = { OR = { scope:sc_defender = { has_character_flag = tfw_boss_balrog } scope:sc_defender = { has_character_flag = tfw_boss_ungoliant } } } NOT = { scope:sc_defender = { has_variable = tfw_bound } } NOT = { scope:sc_defender = { has_variable = tfw_dark } } NOT = { scope:sc_defender = { has_variable = tfw_dazed } } NOT = { scope:sc_defender = { has_variable = tfw_armor } } OR = { scope:sc_defender = { has_variable = tfw_breath } scope:sc_defender = { has_variable = tfw_ambush } scope:sc_defender = { has_variable = tfw_submerged } scope:sc_defender.var:current_round > 1 } }
 		custom_tooltip = tfw_beast_exploit_weakness_tt
+		if = {
+			limit = { scope:sc_defender = { OR = { has_variable = tfw_breath has_variable = tfw_ambush has_variable = tfw_submerged } } }
+			custom_tooltip = tfw_single_combat.0001.duel_success.very_high
+			custom_tooltip = tfw_beast_interrupt
+		}
+		else = {
+			custom_tooltip = tfw_single_combat.0001.duel_success.high
+		}
+		if = {
+			limit = { scope:sc_defender = { OR = { has_variable = tfw_hot } } }
+			custom_tooltip = tfw_single_combat.0001.injury.very_high
+			custom_tooltip = tfw_beast_scald
+		}
+		else = {
+			custom_tooltip = tfw_single_combat.0001.injury.medium
+		}
 		hidden_effect = { tfw_beast_exploit_weakness_effect = yes }
 		ai_chance = { base = 40 }
 	}
@@ -6828,6 +6884,34 @@ tfw_single_combat.0001 = {
 		name = tfw_beast_distract
 		trigger = { scope:sc_defender = { has_character_flag = tfw_monster } NOT = { scope:sc_defender = { has_variable = tfw_dark } } NOT = { scope:sc_defender = { has_variable = tfw_dazed } } NOT = { scope:sc_defender = { has_variable = tfw_unlight } } }
 		custom_tooltip = tfw_beast_distract_tt
+		if = {
+			limit = { scope:sc_defender = { OR = { has_variable = tfw_brood has_variable = tfw_frenzy } } }
+			if = {
+						limit = { scope:sc_defender = { OR = { has_character_flag = tfw_boss_balrog has_character_flag = tfw_boss_ungoliant } } }
+						custom_tooltip = tfw_beast_escape_high
+					}
+					else = {
+						custom_tooltip = tfw_single_combat.0001.duel_success.high
+					}
+		}
+		else = {
+			if = {
+						limit = { scope:sc_defender = { OR = { has_character_flag = tfw_boss_balrog has_character_flag = tfw_boss_ungoliant } } }
+						custom_tooltip = tfw_beast_escape_medium
+					}
+					else = {
+						custom_tooltip = tfw_single_combat.0001.duel_success.medium
+					}
+		}
+		custom_tooltip = tfw_single_combat.0001.injury.low
+		if = {
+			limit = { scope:sc_defender = { OR = { has_variable = tfw_brood } } }
+			custom_tooltip = tfw_beast_scatter
+		}
+		if = {
+			limit = { scope:sc_defender = { OR = { has_variable = tfw_frenzy } } }
+			custom_tooltip = tfw_beast_calm
+		}
 		hidden_effect = { tfw_beast_distract_effect = yes }
 		ai_chance = { base = 40 }
 	}
@@ -6836,6 +6920,28 @@ tfw_single_combat.0001 = {
 		name = tfw_beast_retreat
 		trigger = { scope:sc_defender = { has_character_flag = tfw_monster }  }
 		custom_tooltip = tfw_beast_retreat_tt
+		if = {
+			limit = { scope:sc_defender = { OR = { has_character_flag = tfw_boss_balrog has_character_flag = tfw_boss_ungoliant } } }
+			if = {
+						limit = { scope:sc_defender = { OR = { has_variable = tfw_bound has_variable = tfw_blocked } } }
+						custom_tooltip = tfw_beast_escape_low
+						custom_tooltip = tfw_beast_hindered
+					}
+					else = {
+						custom_tooltip = tfw_beast_escape_medium
+					}
+			custom_tooltip = tfw_single_combat.0001.injury.low
+		}
+		else = {
+			if = {
+						limit = { scope:sc_defender = { OR = { has_variable = tfw_bound } } }
+						custom_tooltip = tfw_beast_setback
+					}
+					else = {
+						custom_tooltip = tfw_single_combat.0001.duel_success.low
+					}
+			custom_tooltip = tfw_beast_risk_reduced
+		}
 		hidden_effect = { tfw_beast_retreat_effect = yes }
 		ai_chance = { base = 65 }
 	}
@@ -6844,6 +6950,19 @@ tfw_single_combat.0001 = {
 		name = tfw_beast_sacrifice
 		trigger = { scope:sc_defender = { has_character_flag = tfw_monster } scope:sc_defender = { has_character_flag = tfw_boss_ungoliant } exists = scope:tfw_offering any_equipped_character_artifact = { this = scope:tfw_offering } }
 		custom_tooltip = tfw_beast_sacrifice_tt
+		custom_tooltip = tfw_beast_destroy
+		if = {
+			limit = { scope:tfw_offering = { OR = { rarity = masterwork rarity = famed rarity = illustrious } } }
+			custom_tooltip = tfw_beast_escape_very_high
+		}
+		else = {
+			custom_tooltip = tfw_beast_escape_high
+		}
+		custom_tooltip = tfw_single_combat.0001.injury.none
+		if = {
+			limit = { scope:sc_defender = { OR = { has_variable = tfw_brood } } }
+			custom_tooltip = tfw_beast_scatter
+		}
 		hidden_effect = { tfw_beast_sacrifice_effect = yes }
 		ai_chance = { base = 0 }
 	}
