@@ -2132,16 +2132,16 @@
 
  ### Activity, phase, party options and the Delver trait ###
 
- underdeep_entrance_modifier: "[underdeep|E] Entrance"
+ underdeep_entrance_modifier: "Underdeep Entrance"
  underdeep_entrance_modifier_desc: "A passage here leads into the [underdeeps|E]. A company can enter the buried halls of [utumno|E] from this province."
 
- activity_underdeep_delve: "[underdeep|E] Expidition"
+ activity_underdeep_delve: "Underdeep Expidition"
  activity_underdeep_delve_name: "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] [underdeep|E] Expidition"
  activity_underdeep_delve_host_an_a: "an"
- activity_underdeep_delve_desc: "Far beneath the northern ice lie the broken halls of [utumno|E], waiting for a company to gather its torches and see what the dark has kept."
+ activity_underdeep_delve_desc: "Beneath the ruins of the north lies the [underdeeps|e], an interconnected labrynth of tunnels delved by [morgothcharacter|e] in the [elderdays|e]. over the ages many a strange and valuable thing has fallen into the depths, just waiting for a company to retreive them"
  activity_underdeep_delve_selection_tooltip: "Lead a company down into the ruins beneath the north\n\nAnticipated Rewards:\n$activity_underdeep_delve_host_desc$"
  activity_underdeep_delve_destination_selection: "Choose an entrance within reach."
- activity_underdeep_delve_host_desc: "$BULLET_WITH_TAB$@gold_icon![gold|E] from the treasure you find\n$BULLET_WITH_TAB$[prestige_i|E][prestige|E] for coming back\n$BULLET_WITH_TAB$Experience toward the [GetTrait('delver').GetName( GetNullCharacter )] [trait|E]"
+ activity_underdeep_delve_host_desc: "$BULLET_WITH_TAB$@gold_icon![gold|E] from the treasure you find\n$BULLET_WITH_TAB$[prestige_i|E][prestige|E] for coming back\n$BULLET_WITH_TAB$Experience toward the [GetTrait('delver').GetName( GetNullCharacter )] [trait|E] \n$BULLET_WITH_TAB$Unique [artifacts|e] from the deep."
  activity_underdeep_delve_guest_desc: "$BULLET_WITH_TAB$Go down with the company and share in what happens there"
  activity_underdeep_delve_conclusion_floor_1: "#bold The Upper Galleries#!\nThe company went no deeper than the Upper Galleries before coming back up into the daylight."
  activity_underdeep_delve_conclusion_tale: "\n\n#bold The Tale of the Descent#!"
