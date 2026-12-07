@@ -26,6 +26,7 @@ tfw_spawn_giant_spider_effect = {
 		trait = patient
 		save_scope_as = ud_boss
 	}
+	scope:ud_boss = { add_character_flag = tfw_boss_giant_spider add_character_flag = tfw_monster }
 }
 
 tfw_create_watcher_boss_effect = {
@@ -47,6 +48,7 @@ tfw_create_watcher_boss_effect = {
 		trait = callous
 		save_scope_as = ud_boss
 	}
+	scope:ud_boss = { add_character_flag = tfw_boss_watcher add_character_flag = tfw_monster }
 }
 
 tfw_create_cold_drake_boss_effect = {
@@ -68,6 +70,7 @@ tfw_create_cold_drake_boss_effect = {
 		trait = patient
 		save_scope_as = ud_boss
 	}
+	scope:ud_boss = { add_character_flag = tfw_boss_cold_drake add_character_flag = tfw_monster }
 }
 
 tfw_create_fire_drake_boss_effect = {
@@ -89,6 +92,7 @@ tfw_create_fire_drake_boss_effect = {
 		trait = wrathful
 		save_scope_as = ud_boss
 	}
+	scope:ud_boss = { add_character_flag = tfw_boss_fire_drake add_character_flag = tfw_monster }
 }
 
 # Durin’s Bane in WED has 20 base prowess and +50 from WED’s balrog trait.
@@ -121,6 +125,7 @@ tfw_create_balrog_boss_effect = {
 		trait = lifestyle_mage
 		save_scope_as = ud_boss
 	}
+	scope:ud_boss = { add_character_flag = tfw_boss_balrog add_character_flag = tfw_monster }
 }
 
 tfw_create_ungoliant_boss_effect = {
@@ -143,4 +148,5 @@ tfw_create_ungoliant_boss_effect = {
 		trait = ambitious
 		save_scope_as = ud_boss
 	}
+	scope:ud_boss = { add_character_flag = tfw_boss_ungoliant add_character_flag = tfw_monster }
 }

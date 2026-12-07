@@ -173,7 +173,7 @@ tfw_configure_start_single_combat_effect = {
 			set_signature_weapon_effect = yes
 		}
 		# Finally, send the first event.
-		scope:sc_defender = { trigger_event = tfw_single_combat.0001 }
+		scope:sc_defender = { tfw_beast_dispatch_effect = yes }
 	}
 	# Otherwise, invalidate the duel immediately.
 	else = {
@@ -498,5 +498,22 @@ tfw_single_combat_have_slain_kin_effect = {
 		$ATTACKER$ = {
 			add_kinslayer_trait_or_nothing_effect = { VICTIM = $DEFENDER$ }
 		}
+	}
+}
+
+# From the expedition leader, after creating a dummy in scope:ud_boss.
+# WIN and LOSS are caller-supplied event IDs. WIN means escape for the two horrors.
+tfw_start_monster_encounter_effect = {
+	save_scope_value_as = { name = tfw_monster_win value = event_id:$WIN$ }
+	save_scope_value_as = { name = tfw_monster_loss value = event_id:$LOSS$ }
+	tfw_configure_start_single_combat_effect = {
+		SC_INITIATOR = root
+		SC_ATTACKER = root
+		SC_DEFENDER = scope:ud_boss
+		FATALITY = no
+		FIXED = no
+		LOCALE = dungeon
+		OUTPUT_EVENT = tfw_single_combat.0050
+		INVALIDATION_EVENT = tfw_single_combat.0051
 	}
 }

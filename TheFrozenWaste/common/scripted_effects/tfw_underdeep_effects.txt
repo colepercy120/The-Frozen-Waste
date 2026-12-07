@@ -944,6 +944,7 @@ underdeep_boss_duelist_6002_effect = {
 		trait = wrathful
 		save_scope_as = ud_boss
 	}
+	scope:ud_boss = { add_character_flag = tfw_boss_troll add_character_flag = tfw_monster }
 }
 
 # The shapes in the ice follow the host home as Special Soldiers.
@@ -1060,6 +1061,7 @@ underdeep_boss_duelist_6004_effect = {
 		trait = wrathful
 		save_scope_as = ud_boss
 	}
+	scope:ud_boss = { add_character_flag = tfw_boss_werewolf add_character_flag = tfw_monster }
 }
 
 underdeep_boss_duelist_6005_effect = {
@@ -1076,4 +1078,5 @@ underdeep_boss_duelist_6005_effect = {
 		trait = deceitful
 		save_scope_as = ud_boss
 	}
+	scope:ud_boss = { add_character_flag = tfw_boss_vampire add_character_flag = tfw_monster }
 }

@@ -4814,6 +4814,10 @@ scripted_effect tfw_may_damage_artifact_effect = {
 ##################################################
 
 #	Standard combat event.
+scripted_trigger tfw_beast_can_use_duel_move_trigger = {
+	OR = { NOT = { scope:sc_defender = { has_character_flag = tfw_monster } } AND = { NOT = { OR = { scope:sc_defender = { has_character_flag = tfw_boss_balrog } scope:sc_defender = { has_character_flag = tfw_boss_ungoliant } } } NOT = { scope:sc_defender = { has_variable = tfw_dark } } NOT = { scope:sc_defender = { has_variable = tfw_dazed } } NOT = { scope:sc_defender = { has_variable = tfw_bound } } } }
+}
+
 tfw_single_combat.0001 = {
 	type = character_event
 	window = duel_event
@@ -4831,6 +4835,78 @@ tfw_single_combat.0001 = {
 	}
 	desc = {
 		first_valid = {
+
+			triggered_desc = {
+				trigger = { scope:sc_defender = { has_character_flag = tfw_monster } }
+				desc = {
+					desc = tfw_beast_intro
+					first_valid = {
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_cast_web } desc = tfw_beast_cast_web }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_venomous_bite } desc = tfw_beast_venomous_bite }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_descend_from_above } desc = tfw_beast_descend_from_above }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_cocoon } desc = tfw_beast_cocoon }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_scuttle_into_darkness } desc = tfw_beast_scuttle_into_darkness }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_lashing_tentacles } desc = tfw_beast_lashing_tentacles }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_seize_limb } desc = tfw_beast_seize_limb }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_drag_beneath } desc = tfw_beast_drag_beneath }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_constrict } desc = tfw_beast_constrict }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_submerge } desc = tfw_beast_submerge }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_rise_from_the_depths } desc = tfw_beast_rise_from_the_depths }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_crushing_jaws } desc = tfw_beast_crushing_jaws }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_sweeping_tail } desc = tfw_beast_sweeping_tail }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_armored_scales } desc = tfw_beast_armored_scales }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_dragon_sickness } desc = tfw_beast_dragon_sickness }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_dragons_gaze } desc = tfw_beast_dragons_gaze }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_coiling_assault } desc = tfw_beast_coiling_assault }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_draw_breath } desc = tfw_beast_draw_breath }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_dragonfire } desc = tfw_beast_dragonfire }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_sea_of_flame } desc = tfw_beast_sea_of_flame }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_scorching_hide } desc = tfw_beast_scorching_hide }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_flame_of_udun } desc = tfw_beast_flame_of_udun }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_whip_of_fire } desc = tfw_beast_whip_of_fire }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_shadow_and_flame } desc = tfw_beast_shadow_and_flame }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_sword_of_flame } desc = tfw_beast_sword_of_flame }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_shatter_the_stone } desc = tfw_beast_shatter_the_stone }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_terror_of_the_ancient_world } desc = tfw_beast_terror_of_the_ancient_world }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_into_the_abyss } desc = tfw_beast_into_the_abyss }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_devour_the_light } desc = tfw_beast_devour_the_light }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_unlight } desc = tfw_beast_unlight }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_webs_of_night } desc = tfw_beast_webs_of_night }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_insatiable_hunger } desc = tfw_beast_insatiable_hunger }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_drink_the_living_blood } desc = tfw_beast_drink_the_living_blood }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_consume_the_precious } desc = tfw_beast_consume_the_precious }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_the_great_darkness } desc = tfw_beast_the_great_darkness }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_mother_of_spiders } desc = tfw_beast_mother_of_spiders }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_hunger_without_end } desc = tfw_beast_hunger_without_end }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_regeneration } desc = tfw_beast_regeneration }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_crushing_blow } desc = tfw_beast_crushing_blow }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_savage_bite } desc = tfw_beast_savage_bite }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_blood_frenzy } desc = tfw_beast_blood_frenzy }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_pounce } desc = tfw_beast_pounce }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_mesmerize } desc = tfw_beast_mesmerize }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_drain_blood } desc = tfw_beast_drain_blood }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_vanish_into_shadow } desc = tfw_beast_vanish_into_shadow }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_probing_attack } desc = tfw_beast_probing_attack }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_lightning_assault } desc = tfw_beast_lightning_assault }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_strict_guard } desc = tfw_beast_strict_guard }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_onslaught } desc = tfw_beast_onslaught }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_tire_opponent } desc = tfw_beast_tire_opponent }
+						triggered_desc = { trigger = { scope:sc_defender_last_move = flag:tfw_confident_attack } desc = tfw_beast_confident_attack }
+					}
+					triggered_desc = { trigger = { OR = { scope:sc_defender = { has_character_flag = tfw_boss_balrog } scope:sc_defender = { has_character_flag = tfw_boss_ungoliant } } } desc = tfw_beast_status_escape }
+					triggered_desc = { trigger = { scope:sc_defender = { has_variable = tfw_bound } } desc = tfw_beast_status_bound }
+					triggered_desc = { trigger = { scope:sc_defender = { has_variable = tfw_venom } } desc = tfw_beast_status_venom }
+					triggered_desc = { trigger = { scope:sc_defender = { has_variable = tfw_flames } } desc = tfw_beast_status_flames }
+					triggered_desc = { trigger = { scope:sc_defender = { has_variable = tfw_hunger } } desc = tfw_beast_status_hunger }
+					triggered_desc = { trigger = { scope:sc_defender = { has_variable = tfw_brood } } desc = tfw_beast_status_brood }
+					triggered_desc = { trigger = { scope:sc_defender = { has_variable = tfw_dark } } desc = tfw_beast_status_dark }
+					triggered_desc = { trigger = { scope:sc_defender = { has_variable = tfw_blocked } } desc = tfw_beast_status_blocked }
+					triggered_desc = { trigger = { scope:sc_defender = { has_variable = tfw_frenzy } } desc = tfw_beast_status_frenzy }
+					triggered_desc = { trigger = { scope:sc_defender = { has_variable = tfw_dazed } } desc = tfw_beast_status_dazed }
+					triggered_desc = { trigger = { var:sc_attacker_duel_success_score > scope:sc_defender.var:sc_defender_duel_success_score } desc = tfw_beast_status_lead }
+					triggered_desc = { trigger = { var:sc_attacker_duel_success_score < scope:sc_defender.var:sc_defender_duel_success_score } desc = tfw_beast_status_behind }
+				}
+			}
 			#If we're scope:sc_defender, give us defensive descs.
 			triggered_desc = {
 				trigger = { this = scope:sc_defender }
@@ -6658,12 +6734,69 @@ tfw_single_combat.0001 = {
 		}
 	}
 
+
+	option = {
+		name = tfw_beast_dodge
+		trigger = { scope:sc_defender = { has_character_flag = tfw_monster } NOT = { scope:sc_defender = { has_variable = tfw_bound } } }
+		custom_tooltip = tfw_beast_dodge_tt
+		hidden_effect = { tfw_beast_dodge_effect = yes }
+		ai_chance = { base = 40 }
+	}
+
+	option = {
+		name = tfw_beast_seek_cover
+		trigger = { scope:sc_defender = { has_character_flag = tfw_monster } OR = { scope:sc_defender = { has_variable = tfw_breath } scope:sc_defender = { has_variable = tfw_flames } scope:sc_defender = { has_variable = tfw_submerged } scope:sc_defender = { has_variable = tfw_ambush } } }
+		custom_tooltip = tfw_beast_seek_cover_tt
+		hidden_effect = { tfw_beast_seek_cover_effect = yes }
+		ai_chance = { base = 180 }
+	}
+
+	option = {
+		name = tfw_beast_break_free
+		trigger = { scope:sc_defender = { has_character_flag = tfw_monster } scope:sc_defender = { has_variable = tfw_bound } }
+		custom_tooltip = tfw_beast_break_free_tt
+		hidden_effect = { tfw_beast_break_free_effect = yes }
+		ai_chance = { base = 240 }
+	}
+
+	option = {
+		name = tfw_beast_exploit_weakness
+		trigger = { scope:sc_defender = { has_character_flag = tfw_monster } NOT = { OR = { scope:sc_defender = { has_character_flag = tfw_boss_balrog } scope:sc_defender = { has_character_flag = tfw_boss_ungoliant } } } NOT = { scope:sc_defender = { has_variable = tfw_bound } } NOT = { scope:sc_defender = { has_variable = tfw_dark } } NOT = { scope:sc_defender = { has_variable = tfw_dazed } } NOT = { scope:sc_defender = { has_variable = tfw_armor } } OR = { scope:sc_defender = { has_variable = tfw_breath } scope:sc_defender = { has_variable = tfw_ambush } scope:sc_defender = { has_variable = tfw_submerged } scope:sc_defender.var:current_round > 1 } }
+		custom_tooltip = tfw_beast_exploit_weakness_tt
+		hidden_effect = { tfw_beast_exploit_weakness_effect = yes }
+		ai_chance = { base = 40 }
+	}
+
+	option = {
+		name = tfw_beast_distract
+		trigger = { scope:sc_defender = { has_character_flag = tfw_monster } NOT = { scope:sc_defender = { has_variable = tfw_dark } } NOT = { scope:sc_defender = { has_variable = tfw_dazed } } NOT = { scope:sc_defender = { has_variable = tfw_unlight } } }
+		custom_tooltip = tfw_beast_distract_tt
+		hidden_effect = { tfw_beast_distract_effect = yes }
+		ai_chance = { base = 40 }
+	}
+
+	option = {
+		name = tfw_beast_retreat
+		trigger = { scope:sc_defender = { has_character_flag = tfw_monster }  }
+		custom_tooltip = tfw_beast_retreat_tt
+		hidden_effect = { tfw_beast_retreat_effect = yes }
+		ai_chance = { base = 65 }
+	}
+
+	option = {
+		name = tfw_beast_sacrifice
+		trigger = { scope:sc_defender = { has_character_flag = tfw_monster } scope:sc_defender = { has_character_flag = tfw_boss_ungoliant } exists = scope:tfw_offering any_equipped_character_artifact = { this = scope:tfw_offering } }
+		custom_tooltip = tfw_beast_sacrifice_tt
+		hidden_effect = { tfw_beast_sacrifice_effect = yes }
+		ai_chance = { base = 0 }
+	}
+
 	# Stress_impact in the options is deliberately left out of the ai_chance weightings. It's not a huge amount for anyone (typically miniscule for standard moves, minor for special ones), since many of these options can repeat within one combat, and it's no bad thing to have characters come out of duels increasingly stressed.
 
 	#Wait and Hope
 	option = {
 		name = tfw_single_combat.0001.wait_and_hope
-		trigger = { exists = local_var:combat_move_wait_and_hope_flag }
+		trigger = { exists = local_var:combat_move_wait_and_hope_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.wait_and_hope
@@ -6701,7 +6834,7 @@ tfw_single_combat.0001 = {
 			trigger = { scope:fatality = flag:no }
 			text = tfw_single_combat.0001.unsure_attack_non_fatal
 		}
-		trigger = { exists = local_var:combat_move_unsure_attack_flag }
+		trigger = { exists = local_var:combat_move_unsure_attack_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.unsure_attack
@@ -6748,7 +6881,7 @@ tfw_single_combat.0001 = {
 			}
 			text = tfw_single_combat.0001.enthusiastic_onslaught.motto
 		}
-		trigger = { exists = local_var:combat_move_enthusiastic_onslaught_flag }
+		trigger = { exists = local_var:combat_move_enthusiastic_onslaught_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.enthusiastic_onslaught
@@ -6779,7 +6912,7 @@ tfw_single_combat.0001 = {
 	#Hail Mary
 	option = {
 		name = tfw_single_combat.0001.hail_mary
-		trigger = { exists = local_var:combat_move_hail_mary_flag }
+		trigger = { exists = local_var:combat_move_hail_mary_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.hail_mary
@@ -6810,7 +6943,7 @@ tfw_single_combat.0001 = {
 	#Pocket Sand
 	option = {
 		name = tfw_single_combat.0001.pocket_sand
-		trigger = { exists = local_var:combat_move_pocket_sand_flag }
+		trigger = { exists = local_var:combat_move_pocket_sand_flag NOT = { scope:sc_defender = { has_character_flag = tfw_monster } } }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.pocket_sand
@@ -6841,7 +6974,7 @@ tfw_single_combat.0001 = {
 	#Nut 'em
 	option = {
 		name = tfw_single_combat.0001.nut_em
-		trigger = { exists = local_var:combat_move_nut_em_flag }
+		trigger = { exists = local_var:combat_move_nut_em_flag NOT = { scope:sc_defender = { has_character_flag = tfw_monster } } }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.nut_em
@@ -6872,7 +7005,7 @@ tfw_single_combat.0001 = {
 	#Guard
 	option = {
 		name = tfw_single_combat.0001.guard
-		trigger = { exists = local_var:combat_move_guard_flag }
+		trigger = { exists = local_var:combat_move_guard_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.guard
@@ -6903,7 +7036,7 @@ tfw_single_combat.0001 = {
 	#Probing Attack
 	option = {
 		name = tfw_single_combat.0001.probing_attack
-		trigger = { exists = local_var:combat_move_probing_attack_flag }
+		trigger = { exists = local_var:combat_move_probing_attack_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.probing_attack
@@ -6929,7 +7062,7 @@ tfw_single_combat.0001 = {
 	#Onslaught
 	option = {
 		name = tfw_single_combat.0001.onslaught
-		trigger = { exists = local_var:combat_move_onslaught_flag }
+		trigger = { exists = local_var:combat_move_onslaught_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.onslaught
@@ -6960,7 +7093,7 @@ tfw_single_combat.0001 = {
 	#Surprise Attack
 	option = {
 		name = tfw_single_combat.0001.surprise_attack
-		trigger = { exists = local_var:combat_move_surprise_attack_flag }
+		trigger = { exists = local_var:combat_move_surprise_attack_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.surprise_attack
@@ -6986,7 +7119,7 @@ tfw_single_combat.0001 = {
 	#Taunt
 	option = {
 		name = tfw_single_combat.0001.taunt
-		trigger = { exists = local_var:combat_move_taunt_flag }
+		trigger = { exists = local_var:combat_move_taunt_flag NOT = { scope:sc_defender = { has_character_flag = tfw_monster } } }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.taunt
@@ -7016,7 +7149,7 @@ tfw_single_combat.0001 = {
 	#Put the Boot In
 	option = {
 		name = tfw_single_combat.0001.put_the_boot_in
-		trigger = { exists = local_var:combat_move_put_the_boot_in_flag }
+		trigger = { exists = local_var:combat_move_put_the_boot_in_flag NOT = { scope:sc_defender = { has_character_flag = tfw_monster } } }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.put_the_boot_in
@@ -7047,7 +7180,7 @@ tfw_single_combat.0001 = {
 	#Strict Guard
 	option = {
 		name = tfw_single_combat.0001.strict_guard
-		trigger = { exists = local_var:combat_move_strict_guard_flag }
+		trigger = { exists = local_var:combat_move_strict_guard_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.strict_guard
@@ -7078,7 +7211,7 @@ tfw_single_combat.0001 = {
 	#Confident Attack
 	option = {
 		name = tfw_single_combat.0001.confident_attack
-		trigger = { exists = local_var:combat_move_confident_attack_flag }
+		trigger = { exists = local_var:combat_move_confident_attack_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.confident_attack
@@ -7104,7 +7237,7 @@ tfw_single_combat.0001 = {
 	#Expert Onslaught
 	option = {
 		name = tfw_single_combat.0001.expert_onslaught
-		trigger = { exists = local_var:combat_move_expert_onslaught_flag }
+		trigger = { exists = local_var:combat_move_expert_onslaught_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.expert_onslaught
@@ -7135,7 +7268,7 @@ tfw_single_combat.0001 = {
 	#Attempt Disarm
 	option = {
 		name = tfw_single_combat.0001.attempt_disarm
-		trigger = { exists = local_var:combat_move_attempt_disarm_flag }
+		trigger = { exists = local_var:combat_move_attempt_disarm_flag NOT = { scope:sc_defender = { has_character_flag = tfw_monster } } }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.attempt_disarm
@@ -7166,7 +7299,7 @@ tfw_single_combat.0001 = {
 	#Lightning Assault
 	option = {
 		name = tfw_single_combat.0001.lightning_assault
-		trigger = { exists = local_var:combat_move_lightning_assault_flag }
+		trigger = { exists = local_var:combat_move_lightning_assault_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.lightning_assault
@@ -7197,7 +7330,7 @@ tfw_single_combat.0001 = {
 	#Tire Opponent
 	option = {
 		name = tfw_single_combat.0001.tire_opponent
-		trigger = { exists = local_var:combat_move_tire_opponent_flag }
+		trigger = { exists = local_var:combat_move_tire_opponent_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.tire_opponent
@@ -7228,7 +7361,7 @@ tfw_single_combat.0001 = {
 	#Reason You Suck Speech
 	option = {
 		name = tfw_single_combat.0001.reason_you_suck_speech
-		trigger = { exists = local_var:combat_move_reason_you_suck_speech_flag }
+		trigger = { exists = local_var:combat_move_reason_you_suck_speech_flag NOT = { scope:sc_defender = { has_character_flag = tfw_monster } } }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.reason_you_suck_speech
@@ -7263,7 +7396,7 @@ tfw_single_combat.0001 = {
 	#Technique from Legend
 	option = {
 		name = tfw_single_combat.0001.technique_from_legend
-		trigger = { exists = local_var:combat_move_technique_from_legend_flag }
+		trigger = { exists = local_var:combat_move_technique_from_legend_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.technique_from_legend
@@ -7307,7 +7440,7 @@ tfw_single_combat.0001 = {
 	#Like a Viper
 	option = {
 		name = tfw_single_combat.0001.like_a_viper
-		trigger = { exists = local_var:combat_move_like_a_viper_flag }
+		trigger = { exists = local_var:combat_move_like_a_viper_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.like_a_viper
@@ -7351,7 +7484,7 @@ tfw_single_combat.0001 = {
 	#Pocket Silver
 	option = {
 		name = tfw_single_combat.0001.pocket_silver
-		trigger = { exists = local_var:combat_move_pocket_silver_flag }
+		trigger = { exists = local_var:combat_move_pocket_silver_flag NOT = { scope:sc_defender = { has_character_flag = tfw_monster } } }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.pocket_silver
@@ -7392,7 +7525,7 @@ tfw_single_combat.0001 = {
 	#Martial Voice
 	option = {
 		name = tfw_single_combat.0001.martial_voice
-		trigger = { exists = local_var:combat_move_martial_voice_flag }
+		trigger = { exists = local_var:combat_move_martial_voice_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.martial_voice
@@ -7432,7 +7565,7 @@ tfw_single_combat.0001 = {
 	#Mocking Boast
 	option = {
 		name = tfw_single_combat.0001.mocking_boast
-		trigger = { exists = local_var:combat_move_mocking_boast_flag }
+		trigger = { exists = local_var:combat_move_mocking_boast_flag NOT = { scope:sc_defender = { has_character_flag = tfw_monster } } }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.mocking_boast
@@ -7464,7 +7597,7 @@ tfw_single_combat.0001 = {
 	#Is that a Crocodile?!
 	option = {
 		name = tfw_single_combat.0001.is_that_a_crocodile
-		trigger = { exists = local_var:combat_move_is_that_a_crocodile_flag }
+		trigger = { exists = local_var:combat_move_is_that_a_crocodile_flag NOT = { scope:sc_defender = { has_character_flag = tfw_monster } } }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.is_that_a_crocodile
@@ -7490,7 +7623,7 @@ tfw_single_combat.0001 = {
 	#Desert Warrior
 	option = {
 		name = tfw_single_combat.0001.desert_warrior
-		trigger = { exists = local_var:combat_move_desert_warrior_flag }
+		trigger = { exists = local_var:combat_move_desert_warrior_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.desert_warrior
@@ -7524,7 +7657,7 @@ tfw_single_combat.0001 = {
 	#Jungle Stalker
 	option = {
 		name = tfw_single_combat.0001.jungle_stalker
-		trigger = { exists = local_var:combat_move_jungle_stalker_flag }
+		trigger = { exists = local_var:combat_move_jungle_stalker_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.jungle_stalker
@@ -7558,7 +7691,7 @@ tfw_single_combat.0001 = {
 	#Open Terrain Expert
 	option = {
 		name = tfw_single_combat.0001.open_terrain_expert
-		trigger = { exists = local_var:combat_move_open_terrain_expert_flag }
+		trigger = { exists = local_var:combat_move_open_terrain_expert_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.open_terrain_expert
@@ -7592,7 +7725,7 @@ tfw_single_combat.0001 = {
 	#Rough Terrain Expert
 	option = {
 		name = tfw_single_combat.0001.rough_terrain_expert
-		trigger = { exists = local_var:combat_move_rough_terrain_expert_flag }
+		trigger = { exists = local_var:combat_move_rough_terrain_expert_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.rough_terrain_expert
@@ -7626,7 +7759,7 @@ tfw_single_combat.0001 = {
 	#Forest Fighter
 	option = {
 		name = tfw_single_combat.0001.forest_fighter
-		trigger = { exists = local_var:combat_move_forest_fighter_flag }
+		trigger = { exists = local_var:combat_move_forest_fighter_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.forest_fighter
@@ -7660,7 +7793,7 @@ tfw_single_combat.0001 = {
 	#RAAARGH!
 	option = {
 		name = tfw_single_combat.0001.raaargh
-		trigger = { exists = local_var:combat_move_raaargh_flag }
+		trigger = { exists = local_var:combat_move_raaargh_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.raaargh
@@ -7689,7 +7822,7 @@ tfw_single_combat.0001 = {
 	#Hard Grit
 	option = {
 		name = tfw_single_combat.0001.hard_grit
-		trigger = { exists = local_var:combat_move_hard_grit_flag }
+		trigger = { exists = local_var:combat_move_hard_grit_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.hard_grit
@@ -7718,7 +7851,7 @@ tfw_single_combat.0001 = {
 	#Feint & Stab
 	option = {
 		name = tfw_single_combat.0001.feint_and_stab
-		trigger = { exists = local_var:combat_move_feint_and_stab_flag }
+		trigger = { exists = local_var:combat_move_feint_and_stab_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.feint_and_stab
@@ -7752,7 +7885,7 @@ tfw_single_combat.0001 = {
 	#Butchery
 	option = {
 		name = tfw_single_combat.0001.butchery
-		trigger = { exists = local_var:combat_move_butchery_flag }
+		trigger = { exists = local_var:combat_move_butchery_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.butchery
@@ -7798,7 +7931,7 @@ tfw_single_combat.0001 = {
 			}
 			text = tfw_single_combat.0001.stoic_veteran.other_varangian
 		}
-		trigger = { exists = local_var:combat_move_stoic_veteran_flag }
+		trigger = { exists = local_var:combat_move_stoic_veteran_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.stoic_veteran
@@ -7834,7 +7967,7 @@ tfw_single_combat.0001 = {
 			text = tfw_single_combat.0001.blade_dance_unlanded
 			trigger = { is_landed = no }
 		}
-		trigger = { exists = local_var:combat_move_blade_dance_flag }
+		trigger = { exists = local_var:combat_move_blade_dance_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.blade_dance
@@ -7863,7 +7996,7 @@ tfw_single_combat.0001 = {
 	#Wrath of [HighGod]
 	option = {
 		name = tfw_single_combat.0001.wrath_of_highgod
-		trigger = { exists = local_var:combat_move_wrath_of_highgod_flag }
+		trigger = { exists = local_var:combat_move_wrath_of_highgod_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.wrath_of_highgod
@@ -7896,7 +8029,7 @@ tfw_single_combat.0001 = {
 	#Hurt Me Better
 	option = {
 		name = tfw_single_combat.0001.hurt_me_better
-		trigger = { exists = local_var:combat_move_hurt_me_better_flag }
+		trigger = { exists = local_var:combat_move_hurt_me_better_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.hurt_me_better
@@ -7925,7 +8058,7 @@ tfw_single_combat.0001 = {
 	#Special Fallback: kick 'em in the shin
 	option = {
 		name = tfw_single_combat.0001.special_fallback
-		trigger = { exists = local_var:combat_move_special_fallback_flag }
+		trigger = { exists = local_var:combat_move_special_fallback_flag tfw_beast_can_use_duel_move_trigger = yes }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.special_fallback
@@ -7951,7 +8084,7 @@ tfw_single_combat.0001 = {
 	#Something to Hide
 	option = {
 		name = tfw_single_combat.0001.something_to_hide
-		trigger = { exists = local_var:combat_move_something_to_hide_flag }
+		trigger = { exists = local_var:combat_move_something_to_hide_flag NOT = { scope:sc_defender = { has_character_flag = tfw_monster } } }
 
 		#Move clarification
 		custom_tooltip = tfw_single_combat.0001.tt.something_to_hide
@@ -8013,8 +8146,7 @@ tfw_single_combat.0001 = {
 			}
 			# Finally, fire the invalidation cleanup event.
 			scope:sc_attacker = {
-				#trigger_event = { saved_event_id = scope:invalidation_event }
-				trigger_event = tfw_single_combat.1006
+				trigger_event = { saved_event_id = scope:invalidation_event }
 			}
 		}
 		# Otherwise, we can go through the usual flow.
@@ -8034,6 +8166,7 @@ tfw_single_combat.0001 = {
 					remove_character_flag = sce_needs_forced_recalc_flag
 				}
 			}
+			if = { limit = { scope:sc_defender = { has_character_flag = tfw_monster } this = scope:sc_attacker } tfw_beast_respond_effect = yes }
 			#Calculate injury risks for descs.
 			tfw_calculate_injury_risks_effect = yes
 			#And success chances.
@@ -8044,6 +8177,7 @@ tfw_single_combat.0001 = {
 				scope:sc_attacker = { trigger_event = tfw_single_combat.0001 }
 			}
 			#Otherwise we're scope:sc_attacker, so end the round.
+			else_if = { limit = { OR = { scope:sc_defender = { has_character_flag = tfw_boss_balrog } scope:sc_defender = { has_character_flag = tfw_boss_ungoliant } } } tfw_beast_escape_round_effect = yes }
 			else = { trigger_event = tfw_single_combat.0021 }
 		}
 	}
@@ -8215,7 +8349,7 @@ tfw_single_combat.0021 = {
 		# If we now have a victor, work out the cleanup.
 		if = {
 			limit = { exists = scope:sc_finished }
-			tfw_finalise_combat_results_effect = yes
+			if = { limit = { scope:sc_defender = { has_character_flag = tfw_monster } } tfw_beast_finish_effect = yes } else = { tfw_finalise_combat_results_effect = yes }
 		}
 		# If we don't, and this round is at or over the tfw_round_cap_limit, enter into sudden death.
 		else_if = {
@@ -8309,7 +8443,7 @@ tfw_single_combat.0021 = {
 				}
 			}
 			#Sort the end of combat.
-			tfw_finalise_combat_results_effect = yes
+			if = { limit = { scope:sc_defender = { has_character_flag = tfw_monster } } tfw_beast_finish_effect = yes } else = { tfw_finalise_combat_results_effect = yes }
 		}
 		# If we don't, and we've not yet hit the tfw_round_cap_limit, increment the round_number & fire off the next round.
 		else = {
@@ -8319,7 +8453,7 @@ tfw_single_combat.0021 = {
 					name = current_round
 					add = 1
 				}
-				trigger_event = tfw_single_combat.0001
+				tfw_beast_dispatch_effect = yes
 			}
 		}
 	}
@@ -11843,4 +11977,46 @@ tfw_single_combat.1004 = {
 #	Hidden empty event for testing purposes.
 tfw_single_combat.1006 = {
 	hidden = yes
+}
+
+# Result for standalone monster encounters. No character death for a successful escape.
+tfw_single_combat.0050 = {
+	type = character_event
+	title = tfw_beast_result
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = worry }
+	desc = {
+		first_valid = {
+			triggered_desc = { trigger = { scope:sc_victor = root OR = { scope:sc_defender = { has_character_flag = tfw_boss_balrog } scope:sc_defender = { has_character_flag = tfw_boss_ungoliant } } } desc = tfw_beast_escaped }
+			triggered_desc = { trigger = { scope:sc_victor = root } desc = tfw_beast_won }
+			desc = tfw_beast_lost
+		}
+	}
+	option = {
+		name = tfw_beast_leave
+		hidden_effect = {
+			if = {
+				limit = { scope:sc_victor = root }
+				if = {
+					limit = { OR = { scope:sc_defender = { has_character_flag = tfw_boss_balrog } scope:sc_defender = { has_character_flag = tfw_boss_ungoliant } } }
+					scope:ud_boss = { silent_disappearance_effect = yes }
+				}
+				else = { scope:ud_boss = { death = { death_reason = death_duel killer = root } } }
+				trigger_event = { saved_event_id = scope:tfw_monster_win }
+			}
+			else = {
+				scope:ud_boss ?= { silent_disappearance_effect = yes }
+				trigger_event = { saved_event_id = scope:tfw_monster_loss }
+			}
+		}
+	}
+}
+
+tfw_single_combat.0051 = {
+	hidden = yes
+	immediate = {
+		scope:ud_boss ?= { silent_disappearance_effect = yes }
+		trigger_event = { saved_event_id = scope:tfw_monster_loss }
+	}
 }

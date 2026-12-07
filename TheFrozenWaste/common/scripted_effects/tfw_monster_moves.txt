@@ -1,0 +1,1303 @@
+﻿# The expedition leader is the attacker. Keep temporary conditions on the dummy defender.
+tfw_beast_cast_web_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_cast_web }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 30 }
+		change_variable = { name = sc_defender_injury_risk_score add = 10 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_bound value = 1 } }
+	change_variable = { name = sc_attacker_injury_risk_score add = 15 }
+}
+
+tfw_beast_venomous_bite_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_venomous_bite }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 50 }
+		change_variable = { name = sc_defender_injury_risk_score add = 40 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_venom value = 1 } }
+}
+
+tfw_beast_descend_from_above_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_descend_from_above }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 85 }
+		change_variable = { name = sc_defender_injury_risk_score add = 65 }
+	}
+
+}
+
+tfw_beast_cocoon_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_cocoon }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 105 }
+		change_variable = { name = sc_defender_injury_risk_score add = 25 }
+	}
+	change_variable = { name = sc_attacker_injury_risk_score add = 30 }
+}
+
+tfw_beast_scuttle_into_darkness_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_scuttle_into_darkness }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 20 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_ambush value = 1 } }
+}
+
+tfw_beast_lashing_tentacles_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_lashing_tentacles }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 45 }
+		change_variable = { name = sc_defender_injury_risk_score add = 35 }
+	}
+	random = { chance = 50 scope:sc_defender = { set_variable = { name = tfw_bound value = 1 } } }
+}
+
+tfw_beast_seize_limb_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_seize_limb }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 35 }
+		change_variable = { name = sc_defender_injury_risk_score add = 15 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_bound value = 1 } }
+	scope:sc_defender = { set_variable = { name = tfw_weak value = 1 } }
+}
+
+tfw_beast_drag_beneath_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_drag_beneath }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 100 }
+		change_variable = { name = sc_defender_injury_risk_score add = 35 }
+	}
+	change_variable = { name = sc_attacker_injury_risk_score add = 30 }
+}
+
+tfw_beast_constrict_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_constrict }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 60 }
+		change_variable = { name = sc_defender_injury_risk_score add = 20 }
+	}
+	change_variable = { name = sc_attacker_injury_risk_score add = 25 }
+	scope:sc_defender = { set_variable = { name = tfw_crushed value = 1 } }
+}
+
+tfw_beast_submerge_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_submerge }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 20 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_submerged value = 1 } }
+}
+
+tfw_beast_rise_from_the_depths_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_rise_from_the_depths }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 95 }
+		change_variable = { name = sc_defender_injury_risk_score add = 45 }
+	}
+	scope:sc_defender = { remove_variable = tfw_submerged }
+}
+
+tfw_beast_crushing_jaws_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_crushing_jaws }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 85 }
+		change_variable = { name = sc_defender_injury_risk_score add = 55 }
+	}
+
+}
+
+tfw_beast_sweeping_tail_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_sweeping_tail }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 45 }
+		change_variable = { name = sc_defender_injury_risk_score add = 25 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_weak value = 1 } }
+}
+
+tfw_beast_armored_scales_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_armored_scales }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 30 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_armor value = 1 } }
+}
+
+tfw_beast_dragon_sickness_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_dragon_sickness }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 45 }
+		change_variable = { name = sc_defender_injury_risk_score add = 10 }
+	}
+	if = {
+		limit = { OR = { has_trait = greedy has_trait = ambitious } }
+		scope:sc_defender = { change_variable = { name = sc_defender_duel_success_score add = 35 } }
+		add_stress = 15
+	}
+}
+
+tfw_beast_dragons_gaze_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_dragons_gaze }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 40 }
+		change_variable = { name = sc_defender_injury_risk_score add = 25 }
+	}
+	if = { limit = { learning < 18 } scope:sc_defender = { set_variable = { name = tfw_dazed value = 1 } } }
+	else = { add_stress = 5 }
+}
+
+tfw_beast_coiling_assault_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_coiling_assault }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 60 }
+		change_variable = { name = sc_defender_injury_risk_score add = 30 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_bound value = 1 } }
+}
+
+tfw_beast_draw_breath_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_draw_breath }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 15 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_breath value = 1 } }
+}
+
+tfw_beast_dragonfire_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_dragonfire }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 45 }
+		change_variable = { name = sc_defender_injury_risk_score add = 35 }
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_covered } }
+		change_variable = { name = sc_attacker_duel_success_score add = 30 }
+	}
+	else = {
+		change_variable = { name = sc_attacker_injury_risk_score add = 85 }
+		scope:sc_defender = { change_variable = { name = sc_defender_duel_success_score add = 55 } }
+	}
+	scope:sc_defender = { remove_variable = tfw_breath }
+	scope:sc_defender = { remove_variable = tfw_covered }
+}
+
+tfw_beast_sea_of_flame_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_sea_of_flame }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 45 }
+		change_variable = { name = sc_defender_injury_risk_score add = 20 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_flames value = 1 } }
+}
+
+tfw_beast_scorching_hide_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_scorching_hide }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 40 }
+		change_variable = { name = sc_defender_injury_risk_score add = 10 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_hot value = 1 } }
+}
+
+tfw_beast_flame_of_udun_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_flame_of_udun }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 30 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_flames value = 1 } }
+}
+
+tfw_beast_whip_of_fire_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_whip_of_fire }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 35 }
+		change_variable = { name = sc_defender_injury_risk_score add = 5 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_bound value = 1 } }
+	change_variable = { name = sc_attacker_duel_success_score add = -20 }
+}
+
+tfw_beast_shadow_and_flame_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_shadow_and_flame }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 40 }
+		change_variable = { name = sc_defender_injury_risk_score add = 5 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_weak value = 1 } } add_stress = 15
+}
+
+tfw_beast_sword_of_flame_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_sword_of_flame }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 70 }
+		change_variable = { name = sc_defender_injury_risk_score add = 20 }
+	}
+	change_variable = { name = sc_attacker_injury_risk_score add = 25 }
+}
+
+tfw_beast_shatter_the_stone_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_shatter_the_stone }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 40 }
+		change_variable = { name = sc_defender_injury_risk_score add = 10 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_blocked value = 1 } }
+}
+
+tfw_beast_terror_of_the_ancient_world_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_terror_of_the_ancient_world }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 35 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+	add_stress = 35 scope:sc_defender = { set_variable = { name = tfw_dazed value = 1 } }
+}
+
+tfw_beast_into_the_abyss_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_into_the_abyss }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 100 }
+		change_variable = { name = sc_defender_injury_risk_score add = 25 }
+	}
+	change_variable = { name = sc_attacker_injury_risk_score add = 50 }
+}
+
+tfw_beast_devour_the_light_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_devour_the_light }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 35 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_dark value = 1 } }
+}
+
+tfw_beast_unlight_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_unlight }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 45 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_unlight value = 1 } }
+	change_variable = { name = sc_attacker_duel_success_score add = -15 }
+}
+
+tfw_beast_webs_of_night_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_webs_of_night }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 40 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_bound value = 1 } }
+}
+
+tfw_beast_insatiable_hunger_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_insatiable_hunger }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 25 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_hunger value = 1 } }
+}
+
+tfw_beast_drink_the_living_blood_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_drink_the_living_blood }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 60 }
+		change_variable = { name = sc_defender_injury_risk_score add = 10 }
+	}
+	change_variable = { name = sc_attacker_injury_risk_score add = 35 }
+	scope:sc_defender = { change_variable = { name = sc_defender_injury_risk_score add = -25 } }
+	change_variable = { name = sc_attacker_duel_success_score add = -15 }
+}
+
+tfw_beast_consume_the_precious_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_consume_the_precious }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 40 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+	random_equipped_character_artifact = { add_durability = -15 }
+}
+
+tfw_beast_the_great_darkness_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_the_great_darkness }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 45 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+	add_stress = 40 scope:sc_defender = { set_variable = { name = tfw_dazed value = 1 } }
+}
+
+tfw_beast_mother_of_spiders_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_mother_of_spiders }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 45 }
+		change_variable = { name = sc_defender_injury_risk_score add = 5 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_brood value = 1 } }
+}
+
+tfw_beast_hunger_without_end_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_hunger_without_end }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 105 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+	change_variable = { name = sc_attacker_injury_risk_score add = 55 }
+}
+
+tfw_beast_regeneration_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_regeneration }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 30 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+	scope:sc_defender = { change_variable = { name = sc_defender_injury_risk_score add = -60 } }
+	change_variable = { name = sc_attacker_duel_success_score add = -20 }
+}
+
+tfw_beast_crushing_blow_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_crushing_blow }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 95 }
+		change_variable = { name = sc_defender_injury_risk_score add = 75 }
+	}
+	change_variable = { name = sc_attacker_injury_risk_score add = 20 }
+}
+
+tfw_beast_savage_bite_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_savage_bite }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 65 }
+		change_variable = { name = sc_defender_injury_risk_score add = 40 }
+	}
+	change_variable = { name = sc_attacker_injury_risk_score add = 20 }
+}
+
+tfw_beast_blood_frenzy_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_blood_frenzy }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 45 }
+		change_variable = { name = sc_defender_injury_risk_score add = 35 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_frenzy value = 1 } }
+}
+
+tfw_beast_pounce_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_pounce }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 85 }
+		change_variable = { name = sc_defender_injury_risk_score add = 65 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_weak value = 1 } }
+}
+
+tfw_beast_mesmerize_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_mesmerize }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 40 }
+		change_variable = { name = sc_defender_injury_risk_score add = 10 }
+	}
+	if = { limit = { learning < 18 } scope:sc_defender = { set_variable = { name = tfw_dazed value = 1 } } }
+	else = { change_variable = { name = sc_attacker_duel_success_score add = 15 } }
+}
+
+tfw_beast_drain_blood_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_drain_blood }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 65 }
+		change_variable = { name = sc_defender_injury_risk_score add = 35 }
+	}
+	scope:sc_defender = { change_variable = { name = sc_defender_injury_risk_score add = -35 } }
+	change_variable = { name = sc_attacker_injury_risk_score add = 25 }
+}
+
+tfw_beast_vanish_into_shadow_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_vanish_into_shadow }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 25 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+	scope:sc_defender = { set_variable = { name = tfw_ambush value = 1 } }
+}
+
+tfw_beast_probing_attack_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_probing_attack }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 50 }
+		change_variable = { name = sc_defender_injury_risk_score add = 50 }
+	}
+
+}
+
+tfw_beast_lightning_assault_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_lightning_assault }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 100 }
+		change_variable = { name = sc_defender_injury_risk_score add = 75 }
+	}
+
+}
+
+tfw_beast_strict_guard_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_strict_guard }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 25 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+
+}
+
+tfw_beast_onslaught_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_onslaught }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 75 }
+		change_variable = { name = sc_defender_injury_risk_score add = 75 }
+	}
+
+}
+
+tfw_beast_tire_opponent_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_tire_opponent }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 25 }
+		change_variable = { name = sc_defender_injury_risk_score add = 0 }
+	}
+
+}
+
+tfw_beast_confident_attack_effect = {
+	save_scope_value_as = { name = sc_defender_last_move value = flag:tfw_confident_attack }
+	scope:sc_defender = {
+		change_variable = { name = sc_defender_duel_success_score add = 50 }
+		change_variable = { name = sc_defender_injury_risk_score add = 25 }
+	}
+
+}
+
+tfw_beast_draw_effect = {
+	if = { limit = { scope:sc_defender = { has_variable = tfw_breath } } tfw_beast_dragonfire_effect = yes }
+	else_if = {
+		limit = { scope:sc_defender = { has_variable = tfw_submerged } } tfw_beast_rise_from_the_depths_effect = yes
+	}
+	else = {
+		if = {
+			limit = { scope:sc_defender = { has_character_flag = tfw_boss_giant_spider } }
+			random_list = {
+				24 = {
+					trigger = { NOT = { scope:sc_defender = { has_variable = tfw_bound } } }
+					modifier = { factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_cast_web }
+					tfw_beast_cast_web_effect = yes
+				}
+				18 = {
+					trigger = { NOT = { scope:sc_defender = { has_variable = tfw_venom } } }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_venomous_bite
+					}
+					tfw_beast_venomous_bite_effect = yes
+				}
+				12 = {
+					trigger = { NOT = { scope:sc_defender = { has_variable = tfw_bound } } }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_descend_from_above
+					}
+					tfw_beast_descend_from_above_effect = yes
+				}
+				80 = {
+					trigger = { scope:sc_defender = { has_variable = tfw_bound } }
+					modifier = { factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_cocoon }
+					tfw_beast_cocoon_effect = yes
+				}
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_scuttle_into_darkness
+					}
+					tfw_beast_scuttle_into_darkness_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_probing_attack
+					}
+					tfw_beast_probing_attack_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_lightning_assault
+					}
+					tfw_beast_lightning_assault_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_strict_guard
+					}
+					tfw_beast_strict_guard_effect = yes
+				}
+				6 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_tire_opponent
+					}
+					tfw_beast_tire_opponent_effect = yes
+				}
+			}
+		}
+		else_if = {
+			limit = { scope:sc_defender = { has_character_flag = tfw_boss_watcher } }
+			random_list = {
+				22 = {
+					trigger = { NOT = { scope:sc_defender = { has_variable = tfw_bound } } }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_lashing_tentacles
+					}
+					tfw_beast_lashing_tentacles_effect = yes
+				}
+				22 = {
+					trigger = { NOT = { scope:sc_defender = { has_variable = tfw_bound } } }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_seize_limb
+					}
+					tfw_beast_seize_limb_effect = yes
+				}
+				45 = {
+					trigger = { scope:sc_defender = { has_variable = tfw_bound } }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_drag_beneath
+					}
+					tfw_beast_drag_beneath_effect = yes
+				}
+				35 = {
+					trigger = { scope:sc_defender = { has_variable = tfw_bound } }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_constrict
+					}
+					tfw_beast_constrict_effect = yes
+				}
+				12 = {
+					trigger = { NOT = { scope:sc_defender = { has_variable = tfw_bound } } }
+					modifier = { factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_submerge }
+					tfw_beast_submerge_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_probing_attack
+					}
+					tfw_beast_probing_attack_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_lightning_assault
+					}
+					tfw_beast_lightning_assault_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_strict_guard
+					}
+					tfw_beast_strict_guard_effect = yes
+				}
+				6 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_tire_opponent
+					}
+					tfw_beast_tire_opponent_effect = yes
+				}
+			}
+		}
+		else_if = {
+			limit = { scope:sc_defender = { has_character_flag = tfw_boss_cold_drake } }
+			random_list = {
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_crushing_jaws
+					}
+					tfw_beast_crushing_jaws_effect = yes
+				}
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_sweeping_tail
+					}
+					tfw_beast_sweeping_tail_effect = yes
+				}
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_armored_scales
+					}
+					tfw_beast_armored_scales_effect = yes
+				}
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_dragon_sickness
+					}
+					tfw_beast_dragon_sickness_effect = yes
+				}
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_dragons_gaze
+					}
+					tfw_beast_dragons_gaze_effect = yes
+				}
+				24 = {
+					trigger = { NOT = { scope:sc_defender = { has_variable = tfw_bound } } }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_coiling_assault
+					}
+					tfw_beast_coiling_assault_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_probing_attack
+					}
+					tfw_beast_probing_attack_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_strict_guard
+					}
+					tfw_beast_strict_guard_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_onslaught
+					}
+					tfw_beast_onslaught_effect = yes
+				}
+				8 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_confident_attack
+					}
+					tfw_beast_confident_attack_effect = yes
+				}
+			}
+		}
+		else_if = {
+			limit = { scope:sc_defender = { has_character_flag = tfw_boss_fire_drake } }
+			random_list = {
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_crushing_jaws
+					}
+					tfw_beast_crushing_jaws_effect = yes
+				}
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_sweeping_tail
+					}
+					tfw_beast_sweeping_tail_effect = yes
+				}
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_armored_scales
+					}
+					tfw_beast_armored_scales_effect = yes
+				}
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_dragon_sickness
+					}
+					tfw_beast_dragon_sickness_effect = yes
+				}
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_dragons_gaze
+					}
+					tfw_beast_dragons_gaze_effect = yes
+				}
+				32 = {
+					trigger = { scope:sc_defender.var:current_round < 4 }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_draw_breath
+					}
+					tfw_beast_draw_breath_effect = yes
+				}
+				12 = {
+					trigger = { NOT = { scope:sc_defender = { has_variable = tfw_flames } } }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_sea_of_flame
+					}
+					tfw_beast_sea_of_flame_effect = yes
+				}
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_scorching_hide
+					}
+					tfw_beast_scorching_hide_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_probing_attack
+					}
+					tfw_beast_probing_attack_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_strict_guard
+					}
+					tfw_beast_strict_guard_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_onslaught
+					}
+					tfw_beast_onslaught_effect = yes
+				}
+				8 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_confident_attack
+					}
+					tfw_beast_confident_attack_effect = yes
+				}
+			}
+		}
+		else_if = {
+			limit = { scope:sc_defender = { has_character_flag = tfw_boss_balrog } }
+			random_list = {
+				20 = {
+					trigger = { NOT = { scope:sc_defender = { has_variable = tfw_flames } } }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_flame_of_udun
+					}
+					tfw_beast_flame_of_udun_effect = yes
+				}
+				12 = {
+					trigger = { NOT = { scope:sc_defender = { has_variable = tfw_bound } } }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_whip_of_fire
+					}
+					tfw_beast_whip_of_fire_effect = yes
+				}
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_shadow_and_flame
+					}
+					tfw_beast_shadow_and_flame_effect = yes
+				}
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_sword_of_flame
+					}
+					tfw_beast_sword_of_flame_effect = yes
+				}
+				12 = {
+					trigger = { NOT = { scope:sc_defender = { has_variable = tfw_blocked } } }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_shatter_the_stone
+					}
+					tfw_beast_shatter_the_stone_effect = yes
+				}
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_terror_of_the_ancient_world
+					}
+					tfw_beast_terror_of_the_ancient_world_effect = yes
+				}
+				65 = {
+					trigger = {
+						scope:sc_defender.var:current_round >= 3 OR = {
+							scope:sc_defender = { has_variable = tfw_bound }
+							var:sc_attacker_duel_success_score < scope:sc_defender.var:sc_defender_duel_success_score
+						}
+					}
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_into_the_abyss
+					}
+					tfw_beast_into_the_abyss_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_probing_attack
+					}
+					tfw_beast_probing_attack_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_onslaught
+					}
+					tfw_beast_onslaught_effect = yes
+				}
+				8 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_confident_attack
+					}
+					tfw_beast_confident_attack_effect = yes
+				}
+			}
+		}
+		else_if = {
+			limit = { scope:sc_defender = { has_character_flag = tfw_boss_ungoliant } }
+			random_list = {
+				23 = {
+					trigger = { NOT = { scope:sc_defender = { has_variable = tfw_dark } } }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_devour_the_light
+					}
+					tfw_beast_devour_the_light_effect = yes
+				}
+				12 = {
+					modifier = { factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_unlight }
+					tfw_beast_unlight_effect = yes
+				}
+				21 = {
+					trigger = { NOT = { scope:sc_defender = { has_variable = tfw_bound } } }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_webs_of_night
+					}
+					tfw_beast_webs_of_night_effect = yes
+				}
+				22 = {
+					trigger = {
+						NOT = { scope:sc_defender = { has_variable = tfw_hunger } } scope:sc_defender.var:current_round < 4
+					}
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_insatiable_hunger
+					}
+					tfw_beast_insatiable_hunger_effect = yes
+				}
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_drink_the_living_blood
+					}
+					tfw_beast_drink_the_living_blood_effect = yes
+				}
+				12 = {
+					trigger = { any_equipped_character_artifact = { always = yes } }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_consume_the_precious
+					}
+					tfw_beast_consume_the_precious_effect = yes
+				}
+				12 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_the_great_darkness
+					}
+					tfw_beast_the_great_darkness_effect = yes
+				}
+				12 = {
+					trigger = { NOT = { scope:sc_defender = { has_variable = tfw_brood } } }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_mother_of_spiders
+					}
+					tfw_beast_mother_of_spiders_effect = yes
+				}
+				85 = {
+					trigger = { scope:sc_defender.var:current_round >= 4 }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_hunger_without_end
+					}
+					tfw_beast_hunger_without_end_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_probing_attack
+					}
+					tfw_beast_probing_attack_effect = yes
+				}
+				6 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_tire_opponent
+					}
+					tfw_beast_tire_opponent_effect = yes
+				}
+			}
+		}
+		else_if = {
+			limit = { scope:sc_defender = { has_character_flag = tfw_boss_troll } }
+			random_list = {
+				20 = {
+					trigger = { scope:sc_defender.var:current_round > 1 }
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_regeneration
+					}
+					tfw_beast_regeneration_effect = yes
+				}
+				25 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_crushing_blow
+					}
+					tfw_beast_crushing_blow_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_probing_attack
+					}
+					tfw_beast_probing_attack_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_strict_guard
+					}
+					tfw_beast_strict_guard_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_onslaught
+					}
+					tfw_beast_onslaught_effect = yes
+				}
+			}
+		}
+		else_if = {
+			limit = { scope:sc_defender = { has_character_flag = tfw_boss_werewolf } }
+			random_list = {
+				22 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_savage_bite
+					}
+					tfw_beast_savage_bite_effect = yes
+				}
+				24 = {
+					trigger = {
+						NOT = { scope:sc_defender = { has_variable = tfw_frenzy } } var:sc_attacker_injury_risk_score > 0
+					}
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_blood_frenzy
+					}
+					tfw_beast_blood_frenzy_effect = yes
+				}
+				20 = {
+					modifier = { factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_pounce }
+					tfw_beast_pounce_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_probing_attack
+					}
+					tfw_beast_probing_attack_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_lightning_assault
+					}
+					tfw_beast_lightning_assault_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_onslaught
+					}
+					tfw_beast_onslaught_effect = yes
+				}
+			}
+		}
+		else_if = {
+			limit = { scope:sc_defender = { has_character_flag = tfw_boss_vampire } }
+			random_list = {
+				22 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_mesmerize
+					}
+					tfw_beast_mesmerize_effect = yes
+				}
+				20 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_drain_blood
+					}
+					tfw_beast_drain_blood_effect = yes
+				}
+				22 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_vanish_into_shadow
+					}
+					tfw_beast_vanish_into_shadow_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_probing_attack
+					}
+					tfw_beast_probing_attack_effect = yes
+				}
+				7 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_lightning_assault
+					}
+					tfw_beast_lightning_assault_effect = yes
+				}
+				6 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_tire_opponent
+					}
+					tfw_beast_tire_opponent_effect = yes
+				}
+				8 = {
+					modifier = {
+						factor = 0 exists = scope:sc_defender_last_move scope:sc_defender_last_move = flag:tfw_confident_attack
+					}
+					tfw_beast_confident_attack_effect = yes
+				}
+			}
+		}
+	}
+}
+
+tfw_beast_open_round_effect = {
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_ambush } }
+		scope:sc_defender = { change_variable = { name = sc_defender_duel_success_score add = 35 } }
+		scope:sc_defender = { remove_variable = tfw_ambush }
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_frenzy } }
+		scope:sc_defender = { change_variable = { name = sc_defender_duel_success_score add = 25 } }
+		scope:sc_defender = { change_variable = { name = sc_defender_injury_risk_score add = 30 } }
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_hunger } }
+		scope:sc_defender = {
+			change_variable = {
+				name = sc_defender_duel_success_score add = { value = scope:sc_defender.var:current_round multiply = 8 }
+			}
+		}
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_venom } }
+		change_variable = { name = sc_attacker_injury_risk_score add = 15 }
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_flames } }
+		change_variable = { name = sc_attacker_injury_risk_score add = 15 }
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_brood } }
+		scope:sc_defender = { change_variable = { name = sc_defender_duel_success_score add = 15 } }
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_bound } }
+		scope:sc_defender = { change_variable = { name = sc_defender_duel_success_score add = 15 } }
+		if = {
+			limit = { scope:sc_defender = { has_character_flag = tfw_boss_watcher } }
+			change_variable = { name = sc_attacker_injury_risk_score add = 15 }
+		}
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_crushed } }
+		change_variable = { name = sc_attacker_injury_risk_score add = 20 }
+	}
+	tfw_beast_draw_effect = yes
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_weak } }
+		change_variable = { name = sc_attacker_duel_success_score add = -20 }
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_armor } }
+		scope:sc_defender = { change_variable = { name = sc_defender_duel_success_score add = 20 } }
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_unlight } }
+		scope:sc_defender = { change_variable = { name = sc_defender_duel_success_score add = 15 } }
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_dazed } }
+		change_variable = { name = sc_attacker_duel_success_score add = -15 }
+	}
+	if = {
+		limit = {
+			scope:sc_defender = { has_character_flag = tfw_boss_ungoliant } any_equipped_character_artifact = { always = yes }
+		}
+		random_equipped_character_artifact = { save_scope_as = tfw_offering }
+	}
+}
+
+tfw_beast_dispatch_effect = {
+	if = {
+		limit = { has_character_flag = tfw_monster }
+		scope:sc_attacker = { tfw_beast_open_round_effect = yes trigger_event = tfw_single_combat.0001 }
+	}
+	else = { trigger_event = tfw_single_combat.0001 }
+}
+
+tfw_beast_finish_effect = {
+	if = { limit = { scope:sc_loser = scope:sc_attacker } increase_wounds_no_death_effect = { REASON = duel } }
+	else = {
+		if = {
+			limit = {
+				OR = {
+					scope:sc_defender = { has_character_flag = tfw_boss_balrog }
+					scope:sc_defender = { has_character_flag = tfw_boss_ungoliant }
+				}
+				var:sc_attacker_injury_risk_score >= 120
+			}
+			increase_wounds_no_death_effect = { REASON = duel }
+		}
+	}
+	tfw_remove_single_combat_info_effect = yes
+	remove_variable = engaged_in_single_combat
+	scope:sc_defender = { remove_variable = engaged_in_single_combat }
+	scope:sc_initiator = { trigger_event = { saved_event_id = scope:follow_up_event } }
+}
+
+tfw_beast_escape_round_effect = {
+	if = {
+		limit = {
+			OR = {
+				scope:sc_defender.var:current_round >= 4 var:sc_attacker_success_check >= 110 scope:sc_defender.var:sc_defender_success_check >= 125
+			}
+		}
+		if = {
+			limit = { var:sc_attacker_success_check >= 0 }
+			save_scope_as = sc_victor scope:sc_defender = { save_scope_as = sc_loser }
+		}
+		else = { save_scope_as = sc_loser scope:sc_defender = { save_scope_as = sc_victor } }
+		tfw_beast_finish_effect = yes
+	}
+	else = {
+		scope:sc_defender = { change_variable = { name = current_round add = 1 } tfw_beast_dispatch_effect = yes }
+	}
+}
+
+tfw_beast_respond_effect = {
+	if = {
+		limit = {
+			scope:sc_defender = { has_variable = tfw_hot }
+			OR = {
+				scope:sc_attacker_last_move = flag:onslaught scope:sc_attacker_last_move = flag:expert_onslaught scope:sc_attacker_last_move = flag:enthusiastic_onslaught scope:sc_attacker_last_move = flag:lightning_assault scope:sc_attacker_last_move = flag:tfw_exploit_weakness scope:sc_attacker_last_move = flag:confident_attack scope:sc_attacker_last_move = flag:probing_attack scope:sc_attacker_last_move = flag:like_a_viper scope:sc_attacker_last_move = flag:feint_and_stab scope:sc_attacker_last_move = flag:blade_dance
+			}
+		}
+		change_variable = { name = sc_attacker_injury_risk_score add = 35 }
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_blocked } scope:sc_attacker_last_move = flag:tfw_retreat }
+		change_variable = { name = sc_attacker_duel_success_score add = -25 }
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_bound } scope:sc_attacker_last_move = flag:tfw_retreat }
+		change_variable = { name = sc_attacker_duel_success_score add = -30 }
+	}
+	if = { limit = { scope:sc_defender = { has_variable = tfw_hot } } scope:sc_defender = { remove_variable = tfw_hot } }
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_weak } } scope:sc_defender = { remove_variable = tfw_weak }
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_armor } } scope:sc_defender = { remove_variable = tfw_armor }
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_unlight } } scope:sc_defender = { remove_variable = tfw_unlight }
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_dazed } } scope:sc_defender = { remove_variable = tfw_dazed }
+	}
+}
+
+tfw_beast_dodge_effect = {
+	save_scope_value_as = { name = sc_attacker_last_move value = flag:tfw_dodge }
+	change_variable = { name = sc_attacker_duel_success_score add = 35 }
+	change_variable = { name = sc_attacker_injury_risk_score add = -15 }
+	if = {
+		limit = {
+			OR = {
+				scope:sc_defender_last_move = flag:tfw_pounce scope:sc_defender_last_move = flag:tfw_descend_from_above scope:sc_defender_last_move = flag:tfw_lightning_assault scope:sc_defender_last_move = flag:tfw_rise_from_the_depths scope:sc_defender_last_move = flag:tfw_crushing_blow scope:sc_defender_last_move = flag:tfw_sword_of_flame
+			}
+		}
+		change_variable = { name = sc_attacker_duel_success_score add = 40 }
+	}
+}
+
+tfw_beast_seek_cover_effect = {
+	save_scope_value_as = { name = sc_attacker_last_move value = flag:tfw_seek_cover }
+	change_variable = { name = sc_attacker_duel_success_score add = 35 }
+	change_variable = { name = sc_attacker_injury_risk_score add = -20 }
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_breath } }
+		scope:sc_defender = { set_variable = { name = tfw_covered value = 1 } }
+	}
+}
+
+tfw_beast_break_free_effect = {
+	save_scope_value_as = { name = sc_attacker_last_move value = flag:tfw_break_free }
+	change_variable = { name = sc_attacker_duel_success_score add = 55 }
+	change_variable = { name = sc_attacker_injury_risk_score add = 15 }
+	scope:sc_defender = { remove_variable = tfw_bound }
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_crushed } } scope:sc_defender = { remove_variable = tfw_crushed }
+	}
+}
+
+tfw_beast_exploit_weakness_effect = {
+	save_scope_value_as = { name = sc_attacker_last_move value = flag:tfw_exploit_weakness }
+	change_variable = { name = sc_attacker_duel_success_score add = 85 }
+	change_variable = { name = sc_attacker_injury_risk_score add = 55 }
+	if = {
+		limit = {
+			OR = {
+				scope:sc_defender = { has_variable = tfw_breath }
+				scope:sc_defender = { has_variable = tfw_ambush }
+				scope:sc_defender = { has_variable = tfw_submerged }
+			}
+		}
+		change_variable = { name = sc_attacker_duel_success_score add = 25 }
+		if = {
+			limit = { scope:sc_defender = { has_variable = tfw_breath } } scope:sc_defender = { remove_variable = tfw_breath }
+		}
+		if = {
+			limit = { scope:sc_defender = { has_variable = tfw_ambush } } scope:sc_defender = { remove_variable = tfw_ambush }
+		}
+		if = {
+			limit = { scope:sc_defender = { has_variable = tfw_submerged } }
+			scope:sc_defender = { remove_variable = tfw_submerged }
+		}
+	}
+}
+
+tfw_beast_distract_effect = {
+	save_scope_value_as = { name = sc_attacker_last_move value = flag:tfw_distract }
+	change_variable = { name = sc_attacker_duel_success_score add = 45 }
+	change_variable = { name = sc_attacker_injury_risk_score add = 10 }
+	if = {
+		limit = {
+			OR = { scope:sc_defender = { has_variable = tfw_brood } scope:sc_defender = { has_variable = tfw_frenzy } }
+		}
+		change_variable = { name = sc_attacker_duel_success_score add = 35 }
+		if = {
+			limit = { scope:sc_defender = { has_variable = tfw_brood } } scope:sc_defender = { remove_variable = tfw_brood }
+		}
+		if = {
+			limit = { scope:sc_defender = { has_variable = tfw_frenzy } } scope:sc_defender = { remove_variable = tfw_frenzy }
+		}
+	}
+}
+
+tfw_beast_retreat_effect = {
+	save_scope_value_as = { name = sc_attacker_last_move value = flag:tfw_retreat }
+	change_variable = { name = sc_attacker_duel_success_score add = 60 }
+	change_variable = { name = sc_attacker_injury_risk_score add = 20 }
+	if = {
+		limit = {
+			NOT = {
+				OR = {
+					scope:sc_defender = { has_character_flag = tfw_boss_balrog }
+					scope:sc_defender = { has_character_flag = tfw_boss_ungoliant }
+				}
+			}
+		}
+		change_variable = { name = sc_attacker_duel_success_score add = -35 }
+		change_variable = { name = sc_attacker_injury_risk_score add = -45 }
+	}
+}
+
+tfw_beast_sacrifice_effect = {
+	save_scope_value_as = { name = sc_attacker_last_move value = flag:tfw_sacrifice }
+	change_variable = { name = sc_attacker_duel_success_score add = 70 }
+	change_variable = { name = sc_attacker_injury_risk_score add = 0 }
+	scope:tfw_offering = {
+		if = {
+			limit = { rarity = illustrious }
+			scope:sc_attacker = { change_variable = { name = sc_attacker_duel_success_score add = 80 } }
+		}
+		else_if = {
+			limit = { rarity = famed }
+			scope:sc_attacker = { change_variable = { name = sc_attacker_duel_success_score add = 45 } }
+		}
+		else_if = {
+			limit = { rarity = masterwork }
+			scope:sc_attacker = { change_variable = { name = sc_attacker_duel_success_score add = 20 } }
+		}
+		destroy_artifact = this
+	}
+	if = {
+		limit = { scope:sc_defender = { has_variable = tfw_brood } } scope:sc_defender = { remove_variable = tfw_brood }
+	}
+}
+
