@@ -5931,7 +5931,12 @@ tfw_single_combat.0001 = {
 	}
 	theme = martial
 	left_portrait = {
-		character = scope:myself
+		# The current combatant receives the event, including the first monster round.
+		character = root
+		triggered_animation = {
+			trigger = { scope:sc_defender = { has_character_flag = tfw_monster } }
+			animation = anger
+		}
 		triggered_animation = {
 			trigger = {
 				portrait_should_wield_sword_trigger = yes
