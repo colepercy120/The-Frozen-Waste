@@ -5995,7 +5995,23 @@ tfw_single_combat.0001 = {
 		reference = courtyard
 	}
 	override_background = {
-		trigger = { scope:locale = flag:dungeon }
+		trigger = { scope:locale = flag:dungeon scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_giant_spider has_character_flag = tfw_boss_ungoliant } } }
+		reference = spider
+	}
+	override_background = {
+		trigger = { scope:locale = flag:dungeon scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_cold_drake has_character_flag = tfw_boss_fire_drake } } }
+		reference = dragon
+	}
+	override_background = {
+		trigger = { scope:locale = flag:dungeon scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_watcher } } }
+		reference = monster
+	}
+	override_background = {
+		trigger = { scope:locale = flag:dungeon scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_balrog } } }
+		reference = durins_bane
+	}
+	override_background = {
+		trigger = { scope:locale = flag:dungeon NOT = { scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_giant_spider has_character_flag = tfw_boss_ungoliant has_character_flag = tfw_boss_cold_drake has_character_flag = tfw_boss_fire_drake has_character_flag = tfw_boss_watcher has_character_flag = tfw_boss_balrog } } } }
 		reference = dungeon
 	}
 	override_background = {
@@ -9762,7 +9778,23 @@ tfw_single_combat.0031 = {
 		reference = courtyard
 	}
 	override_background = {
-		trigger = { scope:locale = flag:dungeon }
+		trigger = { scope:locale = flag:dungeon scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_giant_spider has_character_flag = tfw_boss_ungoliant } } }
+		reference = spider
+	}
+	override_background = {
+		trigger = { scope:locale = flag:dungeon scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_cold_drake has_character_flag = tfw_boss_fire_drake } } }
+		reference = dragon
+	}
+	override_background = {
+		trigger = { scope:locale = flag:dungeon scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_watcher } } }
+		reference = monster
+	}
+	override_background = {
+		trigger = { scope:locale = flag:dungeon scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_balrog } } }
+		reference = durins_bane
+	}
+	override_background = {
+		trigger = { scope:locale = flag:dungeon NOT = { scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_giant_spider has_character_flag = tfw_boss_ungoliant has_character_flag = tfw_boss_cold_drake has_character_flag = tfw_boss_fire_drake has_character_flag = tfw_boss_watcher has_character_flag = tfw_boss_balrog } } } }
 		reference = dungeon
 	}
 	override_background = {
@@ -11396,7 +11428,23 @@ tfw_single_combat.0041 = {
 		reference = courtyard
 	}
 	override_background = {
-		trigger = { scope:locale = flag:dungeon }
+		trigger = { scope:locale = flag:dungeon scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_giant_spider has_character_flag = tfw_boss_ungoliant } } }
+		reference = spider
+	}
+	override_background = {
+		trigger = { scope:locale = flag:dungeon scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_cold_drake has_character_flag = tfw_boss_fire_drake } } }
+		reference = dragon
+	}
+	override_background = {
+		trigger = { scope:locale = flag:dungeon scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_watcher } } }
+		reference = monster
+	}
+	override_background = {
+		trigger = { scope:locale = flag:dungeon scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_balrog } } }
+		reference = durins_bane
+	}
+	override_background = {
+		trigger = { scope:locale = flag:dungeon NOT = { scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_giant_spider has_character_flag = tfw_boss_ungoliant has_character_flag = tfw_boss_cold_drake has_character_flag = tfw_boss_fire_drake has_character_flag = tfw_boss_watcher has_character_flag = tfw_boss_balrog } } } }
 		reference = dungeon
 	}
 	override_background = {
@@ -11984,7 +12032,26 @@ tfw_single_combat.0050 = {
 	type = character_event
 	title = tfw_beast_result
 	theme = dread
-	override_background = { reference = fp3_cave }
+	override_background = {
+		trigger = { scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_giant_spider has_character_flag = tfw_boss_ungoliant } } }
+		reference = spider
+	}
+	override_background = {
+		trigger = { scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_cold_drake has_character_flag = tfw_boss_fire_drake } } }
+		reference = dragon
+	}
+	override_background = {
+		trigger = { scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_watcher } } }
+		reference = monster
+	}
+	override_background = {
+		trigger = { scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_balrog } } }
+		reference = durins_bane
+	}
+	override_background = {
+		trigger = { NOT = { scope:sc_defender ?= { OR = { has_character_flag = tfw_boss_giant_spider has_character_flag = tfw_boss_ungoliant has_character_flag = tfw_boss_cold_drake has_character_flag = tfw_boss_fire_drake has_character_flag = tfw_boss_watcher has_character_flag = tfw_boss_balrog } } } }
+		reference = fp3_cave
+	}
 	left_portrait = { character = root animation = worry }
 	desc = {
 		first_valid = {
