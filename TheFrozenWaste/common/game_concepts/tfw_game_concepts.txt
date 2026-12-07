@@ -116,3 +116,13 @@ durnost = {
 nidavellir = {
 	parent = conceptplace
 }
+
+underdeep = {
+	parent = conceptplace
+	alias = { underdeeps }
+}
+
+underdark = {
+	parent = conceptplace
+	alias = { underdarks }
+}

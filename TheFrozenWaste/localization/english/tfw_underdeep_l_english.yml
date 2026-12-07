@@ -581,7 +581,7 @@
 
 
 
- # Every Dungeon Delving event, in event id order. Each block holds the title, the description,
+ # Every Underdeep Expidition event, in event id order. Each block holds the title, the description,
  # then each option: its text, its flavor line and the lines for a passed or failed check.
 
  ### Junctions: doors, tunnels and the pit ###
@@ -2132,9 +2132,12 @@
 
  ### Activity, phase, party options and the Delver trait ###
 
- activity_underdeep_delve: "Dungeon Delving"
- activity_underdeep_delve_name: "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] Dungeon Delving"
- activity_underdeep_delve_host_an_a: "a"
+ underdeep_entrance_modifier: "[underdeep|E] Entrance"
+ underdeep_entrance_modifier_desc: "A passage here leads into the [underdeeps|E]. A company can enter the buried halls of [utumno|E] from this province."
+
+ activity_underdeep_delve: "[underdeep|E] Expidition"
+ activity_underdeep_delve_name: "[ACTIVITY.GetOwner.GetNamePossessiveOrMy|U] [underdeep|E] Expidition"
+ activity_underdeep_delve_host_an_a: "an"
  activity_underdeep_delve_desc: "Far beneath the northern ice lie the broken halls of [utumno|E], waiting for a company to gather its torches and see what the dark has kept."
  activity_underdeep_delve_selection_tooltip: "Lead a company down into the ruins beneath the north\n\nAnticipated Rewards:\n$activity_underdeep_delve_host_desc$"
  activity_underdeep_delve_destination_selection: "Choose an entrance within reach."
@@ -2158,8 +2161,8 @@
  activity_underdeep_delve_province_desc: "An entrance to the ruins of [utumno|E]."
  activity_underdeep_delve_location_busy: "Another company is already below"
  activity_underdeep_delve_location_far: "This entrance is too far away"
- activity_underdeep_delve_existing_chasm: "Has an Entrance to the Underdeeps
- underdeep_no_entrances: "You don't have an entrance to the Underdeeps"
+ activity_underdeep_delve_existing_chasm: "Has an Entrance to the [underdeeps|E]"
+ underdeep_no_entrances: "You don't have an entrance to the [underdeeps|E]"
  activity_underdeep_delve_guest_help_text: "[activity_guests|E] go down with the company and may find themselves in the story."
  underdeep_phase: "Descent"
  underdeep_phase_desc: "The company goes down through the ruins, floor by floor, for as long as the torches and their nerve will last."

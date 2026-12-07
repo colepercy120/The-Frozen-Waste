@@ -226,13 +226,13 @@
   building_type_wonder_pendrath_na_udun: "Pendrath na-Udûn"
   building_type_wonder_pendrath_na_udun_desc: "$building_wonder_pendrath_na_udun_desc$"
   building_wonder_pendrath_na_udun: "Pendrath na-Udûn"
-  building_wonder_pendrath_na_udun_desc: "Carved into the slopes of Naur Firnen in the days of [morgothcharacter|e], the Stairs to Hell ascend toward the cavern mouth known as Doom's Door. Once guarded by a Balrog, this ancient entrance leads into a network of passages descending toward subterranean fires and the Underdeeps. Its forbidding stonework survives as a reminder of the power once wielded in the northern mountains."
+  building_wonder_pendrath_na_udun_desc: "Carved into the slopes of Naur Firnen in the days of [morgothcharacter|e], the Stairs to Hell ascend toward the cavern mouth known as Doom's Door. Once guarded by a Balrog, this ancient entrance leads into a network of passages descending toward subterranean fires and the [underdeeps|E]. Its forbidding stonework survives as a reminder of the power once wielded in the northern mountains."
 
   # Cirith-i-Nudevyn - Rifts of the Underdeeps
   building_type_wonder_cirith_i_nudevyn: "Cirith-i-Nudevyn"
   building_type_wonder_cirith_i_nudevyn_desc: "$building_wonder_cirith_i_nudevyn_desc$"
   building_wonder_cirith_i_nudevyn: "Cirith-i-Nudevyn"
-  building_wonder_cirith_i_nudevyn_desc: "Two immense rifts scar the mountains near [durnost|e], where the subterranean passages of Morgoth collapsed in the upheavals at the end of the [elderdays|e]. Broken galleries and dark openings remain visible in their sides, and the depths are said to connect to the ancient Underdeeps. The ravines form a formidable natural barrier, though their treacherous paths are dangerous to travelers."
+  building_wonder_cirith_i_nudevyn_desc: "Two immense rifts scar the mountains near [durnost|e], where the subterranean passages of Morgoth collapsed in the upheavals at the end of the [elderdays|e]. Broken galleries and dark openings remain visible in their sides, and the depths are said to connect to the ancient [underdeeps|E]. The ravines form a formidable natural barrier, though their treacherous paths are dangerous to travelers."
 
   # Torogmar - Troll Warrens
   building_type_wonder_torogmar_01: "Torogmar"
