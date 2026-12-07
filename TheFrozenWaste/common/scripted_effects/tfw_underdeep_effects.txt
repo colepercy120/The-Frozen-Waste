@@ -1041,3 +1041,51 @@ underdeep_roll_artifact_reward_effect = {
 		}
 	}
 }
+
+underdeep_boss_duelist_6003_effect = {
+	create_character = {
+		name = "The Giant Spider"
+		age = 45
+		gender_female_chance = 100
+		culture = culture:angband_orcs
+		faith = faith:dark_worship
+		dynasty = none
+		location = root.location
+		prowess = 0
+		martial = 6
+		trait = patient
+		save_scope_as = ud_boss
+	}
+}
+
+underdeep_boss_duelist_6004_effect = {
+	create_character = {
+		name = "The Werewolf"
+		age = 45
+		gender_female_chance = 0
+		culture = culture:angband_orcs
+		faith = faith:dark_worship
+		dynasty = none
+		location = root.location
+		prowess = 0
+		martial = 6
+		trait = wrathful
+		save_scope_as = ud_boss
+	}
+}
+
+underdeep_boss_duelist_6005_effect = {
+	create_character = {
+		name = "The Vampire"
+		age = 45
+		gender_female_chance = 100
+		culture = culture:angband_orcs
+		faith = faith:dark_worship
+		dynasty = none
+		location = root.location
+		prowess = 0
+		martial = 6
+		trait = deceitful
+		save_scope_as = ud_boss
+	}
+}

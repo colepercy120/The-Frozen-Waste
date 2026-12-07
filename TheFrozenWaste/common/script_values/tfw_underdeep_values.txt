@@ -257,3 +257,24 @@ underdeep_duel_value_6002 = {
 	subtract = underdeep_duel_ease
 	subtract = underdeep_duel_trick
 }
+
+# The Giant Spider
+underdeep_duel_value_6003 = {
+	value = 24
+	subtract = underdeep_duel_ease
+	subtract = underdeep_duel_trick
+}
+
+# The Werewolf
+underdeep_duel_value_6004 = {
+	value = 32
+	subtract = underdeep_duel_ease
+	subtract = underdeep_duel_trick
+}
+
+# The Vampire
+underdeep_duel_value_6005 = {
+	value = 36
+	subtract = underdeep_duel_ease
+	subtract = underdeep_duel_trick
+}
