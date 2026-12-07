@@ -1043,19 +1043,7 @@ underdeep_roll_artifact_reward_effect = {
 }
 
 underdeep_boss_duelist_6003_effect = {
-	create_character = {
-		name = "The Giant Spider"
-		age = 45
-		gender_female_chance = 100
-		culture = culture:angband_orcs
-		faith = faith:dark_worship
-		dynasty = none
-		location = root.location
-		prowess = 0
-		martial = 6
-		trait = patient
-		save_scope_as = ud_boss
-	}
+	tfw_spawn_giant_spider_effect = { PROWESS = 0 }
 }
 
 underdeep_boss_duelist_6004_effect = {

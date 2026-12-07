@@ -259,8 +259,9 @@ underdeep_duel_value_6002 = {
 }
 
 # The Giant Spider
+tfw_giant_spider_base_prowess = 45
 underdeep_duel_value_6003 = {
-	value = 24
+	value = tfw_giant_spider_base_prowess
 	subtract = underdeep_duel_ease
 	subtract = underdeep_duel_trick
 }

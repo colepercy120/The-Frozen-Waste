@@ -1,0 +1,146 @@
+﻿# Temporary opponents for TFW monster encounters. Call from the expedition leader.
+# Each effect returns scope:ud_boss. Use the existing disappearance cleanup on exit.
+# These effects include starting prowess. Do not add the numbered duel bonus again.
+# Resolve Balrog and Ungoliant encounters as escapes in the calling event.
+
+tfw_create_giant_spider_boss_effect = {
+	tfw_spawn_giant_spider_effect = { PROWESS = tfw_giant_spider_base_prowess }
+}
+
+# The numbered encounter applies its adjusted prowess after creation.
+tfw_spawn_giant_spider_effect = {
+	create_character = {
+		name = "The Giant Spider"
+		age = 45
+		gender_female_chance = 100
+		culture = culture:angband_orcs
+		faith = faith:dark_worship
+		dynasty = none
+		location = root.location
+		prowess = $PROWESS$
+		diplomacy = 4
+		martial = 20
+		stewardship = 5
+		intrigue = 30
+		learning = 10
+		trait = patient
+		save_scope_as = ud_boss
+	}
+}
+
+tfw_create_watcher_boss_effect = {
+	create_character = {
+		name = "The Watcher of the Deep"
+		age = 45
+		gender_female_chance = 0
+		culture = culture:angband_orcs
+		faith = faith:dark_worship
+		dynasty = none
+		location = root.location
+		prowess = 50
+		diplomacy = 2
+		martial = 24
+		stewardship = 4
+		intrigue = 28
+		learning = 12
+		trait = patient
+		trait = callous
+		save_scope_as = ud_boss
+	}
+}
+
+tfw_create_cold_drake_boss_effect = {
+	create_character = {
+		name = "The Cold Drake"
+		age = 45
+		gender_female_chance = 0
+		culture = culture:angband_orcs
+		faith = faith:dark_worship
+		dynasty = none
+		location = root.location
+		prowess = 55
+		diplomacy = 12
+		martial = 30
+		stewardship = 16
+		intrigue = 24
+		learning = 20
+		trait = arrogant
+		trait = patient
+		save_scope_as = ud_boss
+	}
+}
+
+tfw_create_fire_drake_boss_effect = {
+	create_character = {
+		name = "The Fire Drake"
+		age = 45
+		gender_female_chance = 0
+		culture = culture:angband_orcs
+		faith = faith:dark_worship
+		dynasty = none
+		location = root.location
+		prowess = 60
+		diplomacy = 18
+		martial = 34
+		stewardship = 20
+		intrigue = 26
+		learning = 25
+		trait = arrogant
+		trait = wrathful
+		save_scope_as = ud_boss
+	}
+}
+
+# Durin’s Bane in WED has 20 base prowess and +50 from WED’s balrog trait.
+# Fold that bonus into base prowess and retain the shared maiar trait.
+tfw_create_balrog_boss_effect = {
+	create_character = {
+		name = "The Balrog"
+		age = 45
+		gender_female_chance = 0
+		culture = culture:maiar_fallen
+		faith = faith:dark_worship
+		dynasty = none
+		location = root.location
+		prowess = 70
+		diplomacy = 2
+		martial = 15
+		stewardship = 2
+		intrigue = 5
+		learning = 10
+		trait = maiar
+		trait = education_martial_5
+		trait = arrogant
+		trait = wrathful
+		trait = sadistic
+		trait = callous
+		trait = beauty_bad_3
+		trait = reclusive
+		trait = cavern_commander
+		trait = aggressive_attacker
+		trait = lifestyle_mage
+		save_scope_as = ud_boss
+	}
+}
+
+tfw_create_ungoliant_boss_effect = {
+	create_character = {
+		name = "Ungoliant"
+		age = 45
+		gender_female_chance = 100
+		culture = culture:angband_orcs
+		faith = faith:dark_worship
+		dynasty = none
+		location = root.location
+		prowess = 150
+		diplomacy = 95
+		martial = 99
+		stewardship = 96
+		intrigue = 99
+		learning = 98
+		trait = callous
+		trait = gluttonous
+		trait = ambitious
+		save_scope_as = ud_boss
+	}
+}
