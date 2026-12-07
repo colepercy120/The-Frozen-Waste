@@ -4824,6 +4824,42 @@ tfw_single_combat.0001 = {
 	title = {
 		first_valid = {
 			triggered_desc = {
+				trigger = { scope:sc_defender = { has_character_flag = tfw_boss_troll } }
+				desc = tfw_beast_title_troll
+			}
+			triggered_desc = {
+				trigger = { scope:sc_defender = { has_character_flag = tfw_boss_giant_spider } }
+				desc = tfw_beast_title_giant_spider
+			}
+			triggered_desc = {
+				trigger = { scope:sc_defender = { has_character_flag = tfw_boss_werewolf } }
+				desc = tfw_beast_title_werewolf
+			}
+			triggered_desc = {
+				trigger = { scope:sc_defender = { has_character_flag = tfw_boss_vampire } }
+				desc = tfw_beast_title_vampire
+			}
+			triggered_desc = {
+				trigger = { scope:sc_defender = { has_character_flag = tfw_boss_watcher } }
+				desc = tfw_beast_title_watcher
+			}
+			triggered_desc = {
+				trigger = { scope:sc_defender = { has_character_flag = tfw_boss_cold_drake } }
+				desc = tfw_beast_title_cold_drake
+			}
+			triggered_desc = {
+				trigger = { scope:sc_defender = { has_character_flag = tfw_boss_fire_drake } }
+				desc = tfw_beast_title_fire_drake
+			}
+			triggered_desc = {
+				trigger = { scope:sc_defender = { has_character_flag = tfw_boss_balrog } }
+				desc = tfw_beast_title_balrog
+			}
+			triggered_desc = {
+				trigger = { scope:sc_defender = { has_character_flag = tfw_boss_ungoliant } }
+				desc = tfw_beast_title_ungoliant
+			}
+			triggered_desc = {
 				trigger = { this = scope:sc_defender }
 				desc = tfw_single_combat.0001.t
 			}
