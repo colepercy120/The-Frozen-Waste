@@ -30,6 +30,10 @@ tfw_spawn_giant_spider_effect = {
 }
 
 tfw_create_watcher_boss_effect = {
+	tfw_spawn_watcher_effect = { PROWESS = tfw_ud_base_6006 }
+}
+
+tfw_spawn_watcher_effect = {
 	create_character = {
 		name = "The Watcher of the Deep"
 		age = 45
@@ -38,7 +42,7 @@ tfw_create_watcher_boss_effect = {
 		faith = faith:dark_worship
 		dynasty = none
 		location = root.location
-		prowess = 50
+		prowess = $PROWESS$
 		diplomacy = 2
 		martial = 24
 		stewardship = 4
@@ -52,6 +56,10 @@ tfw_create_watcher_boss_effect = {
 }
 
 tfw_create_cold_drake_boss_effect = {
+	tfw_spawn_cold_drake_effect = { PROWESS = tfw_ud_base_6007 }
+}
+
+tfw_spawn_cold_drake_effect = {
 	create_character = {
 		name = "The Cold Drake"
 		age = 45
@@ -60,7 +68,7 @@ tfw_create_cold_drake_boss_effect = {
 		faith = faith:dark_worship
 		dynasty = none
 		location = root.location
-		prowess = 55
+		prowess = $PROWESS$
 		diplomacy = 12
 		martial = 30
 		stewardship = 16
@@ -74,6 +82,10 @@ tfw_create_cold_drake_boss_effect = {
 }
 
 tfw_create_fire_drake_boss_effect = {
+	tfw_spawn_fire_drake_effect = { PROWESS = tfw_ud_base_6008 }
+}
+
+tfw_spawn_fire_drake_effect = {
 	create_character = {
 		name = "The Fire Drake"
 		age = 45
@@ -82,7 +94,7 @@ tfw_create_fire_drake_boss_effect = {
 		faith = faith:dark_worship
 		dynasty = none
 		location = root.location
-		prowess = 60
+		prowess = $PROWESS$
 		diplomacy = 18
 		martial = 34
 		stewardship = 20
@@ -98,6 +110,10 @@ tfw_create_fire_drake_boss_effect = {
 # Durin’s Bane in WED has 20 base prowess and +50 from WED’s balrog trait.
 # Fold that bonus into base prowess and retain the shared maiar trait.
 tfw_create_balrog_boss_effect = {
+	tfw_spawn_balrog_effect = { PROWESS = tfw_ud_base_6009 }
+}
+
+tfw_spawn_balrog_effect = {
 	create_character = {
 		name = "The Balrog"
 		age = 45
@@ -106,7 +122,7 @@ tfw_create_balrog_boss_effect = {
 		faith = faith:dark_worship
 		dynasty = none
 		location = root.location
-		prowess = 70
+		prowess = $PROWESS$
 		diplomacy = 2
 		martial = 15
 		stewardship = 2
@@ -129,6 +145,10 @@ tfw_create_balrog_boss_effect = {
 }
 
 tfw_create_ungoliant_boss_effect = {
+	tfw_spawn_ungoliant_effect = { PROWESS = tfw_ud_base_6010 }
+}
+
+tfw_spawn_ungoliant_effect = {
 	create_character = {
 		name = "Ungoliant"
 		age = 45
@@ -137,7 +157,7 @@ tfw_create_ungoliant_boss_effect = {
 		faith = faith:dark_worship
 		dynasty = none
 		location = root.location
-		prowess = 150
+		prowess = $PROWESS$
 		diplomacy = 95
 		martial = 99
 		stewardship = 96
@@ -149,4 +169,37 @@ tfw_create_ungoliant_boss_effect = {
 		save_scope_as = ud_boss
 	}
 	scope:ud_boss = { add_character_flag = tfw_boss_ungoliant add_character_flag = tfw_monster }
+}
+
+# Each named spawner takes its final base prowess once. Never add it again in the company check.
+tfw_ud_begin_effect = {
+	custom_tooltip = underdeep_tt_single_combat_$BOSS$
+	hidden_effect = {
+		save_scope_value_as = { name = tfw_ud_opening value = tfw_ud_opening_value }
+		tfw_spawn_$KIND$_effect = { PROWESS = underdeep_duel_value_$BOSS$ }
+		trigger_event = underdeep.$START$
+	}
+}
+
+# Only ordinary guardians can fall to a trick before the duel.
+tfw_ud_trick_effect = {
+	random_list = {
+		3 = {
+			desc = underdeep_trick_kill
+			hidden_effect = { trigger_event = { id = underdeep.$WIN$ days = 1 } }
+		}
+		97 = {
+			desc = ud_beast_advantage
+			custom_tooltip = ud_beast_reduced
+			hidden_effect = { involved_activity = { set_variable = { name = underdeep_trick_bonus value = 4 } } }
+			tfw_ud_begin_effect = { KIND = $KIND$ BOSS = $BOSS$ START = $START$ }
+		}
+	}
+}
+
+# No kill roll and no reduction of a horror's base attributes.
+tfw_ud_escape_head_start_effect = {
+	custom_tooltip = ud_escape_advantage
+	hidden_effect = { involved_activity = { set_variable = { name = underdeep_trick_bonus value = 4 } } }
+	tfw_ud_begin_effect = { KIND = $KIND$ BOSS = $BOSS$ START = $START$ }
 }

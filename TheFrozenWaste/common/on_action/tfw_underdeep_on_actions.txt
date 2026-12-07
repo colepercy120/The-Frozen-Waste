@@ -5,6 +5,11 @@
 		100 = underdeep.6003
 		100 = underdeep.6004
 		100 = underdeep.6005
+		65 = underdeep.6006 # The Watcher of the Deep
+		45 = underdeep.6007 # The Cold Drake
+		30 = underdeep.6008 # The Fire Drake
+		8 = underdeep.6009 # A Shadow of the First Age
+		2 = underdeep.6010 # Ungoliant, Mother of Spiders
 	}
 }
 

@@ -279,3 +279,71 @@ underdeep_duel_value_6005 = {
 	subtract = underdeep_duel_ease
 	subtract = underdeep_duel_trick
 }
+
+# Preparation is worth two points per step. Successful plans add another twenty.
+tfw_ud_opening_value = {
+	value = underdeep_duel_ease
+	multiply = 2
+	add = { value = underdeep_duel_trick multiply = 5 }
+}
+
+# The Watcher of the Deep
+tfw_ud_base_6006 = 50
+underdeep_duel_value_6006 = {
+	value = tfw_ud_base_6006
+	subtract = underdeep_duel_ease
+	subtract = underdeep_duel_trick
+}
+tfw_ud_company_6006 = {
+	value = 22
+	subtract = underdeep_fight_ease_total
+	min = 4
+}
+
+# The Cold Drake
+tfw_ud_base_6007 = 55
+underdeep_duel_value_6007 = {
+	value = tfw_ud_base_6007
+	subtract = underdeep_duel_ease
+	subtract = underdeep_duel_trick
+}
+tfw_ud_company_6007 = {
+	value = 24
+	subtract = underdeep_fight_ease_total
+	min = 4
+}
+
+# The Fire Drake
+tfw_ud_base_6008 = 60
+underdeep_duel_value_6008 = {
+	value = tfw_ud_base_6008
+	subtract = underdeep_duel_ease
+	subtract = underdeep_duel_trick
+}
+tfw_ud_company_6008 = {
+	value = 26
+	subtract = underdeep_fight_ease_total
+	min = 4
+}
+
+# A Shadow of the First Age
+tfw_ud_base_6009 = 70
+underdeep_duel_value_6009 = {
+	value = tfw_ud_base_6009
+}
+tfw_ud_company_6009 = {
+	value = 29
+	subtract = underdeep_fight_ease_total
+	min = 4
+}
+
+# Ungoliant, Mother of Spiders
+tfw_ud_base_6010 = 150
+underdeep_duel_value_6010 = {
+	value = tfw_ud_base_6010
+}
+tfw_ud_company_6010 = {
+	value = 32
+	subtract = underdeep_fight_ease_total
+	min = 4
+}

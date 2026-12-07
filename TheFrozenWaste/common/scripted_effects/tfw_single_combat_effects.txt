@@ -172,6 +172,14 @@ tfw_configure_start_single_combat_effect = {
 			# If the character lacks a preferred weapon, pick one.
 			set_signature_weapon_effect = yes
 		}
+		# Saved by the expedition only. Standalone duels start level.
+		if = {
+			limit = { exists = scope:tfw_ud_opening }
+			scope:sc_attacker = {
+				change_variable = { name = sc_attacker_duel_success_score add = scope:tfw_ud_opening }
+			}
+			clear_saved_scope = tfw_ud_opening
+		}
 		# Finally, send the first event.
 		scope:sc_defender = { tfw_beast_dispatch_effect = yes }
 	}

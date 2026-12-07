@@ -15924,3 +15924,2008 @@ underdeep.6305 = {
 		ai_chance = { base = 10 }
 	}
 }
+
+# 6006: The Watcher of the Deep
+underdeep.6006 = {
+	type = activity_event
+	title = underdeep.6006.t
+	desc = underdeep.6006.desc
+	weight_multiplier = {
+		modifier = {
+			factor = 2
+			involved_activity = { var:tfw_expidition_peril > 0 }
+		}
+		modifier = {
+			factor = 2
+			involved_activity = { var:tfw_expidition_peril >= 5 }
+		}
+	}
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = anger }
+	right_portrait = {
+		character = scope:ud_cast_1
+		trigger = { exists = scope:ud_cast_1 }
+		animation = fear
+	}
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = fear
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = fear
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = fear
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = {
+		underdeep_scene_cast_effect = yes
+	}
+	option = {
+		name = underdeep.6006.a
+		flavor = underdeep.6006.a.flavor
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.6006.a
+			left_icon = root
+			underdeep_retreat_free_effect = { BRAVE = 10 }
+			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			random = { chance = 50 underdeep_wound_effect = yes }
+		}
+		underdeep_end_with = { ENDING = 7001 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6006.b
+		flavor = underdeep.6006.b.flavor
+		skill = prowess
+		tfw_ud_begin_effect = { KIND = watcher BOSS = 6006 START = 6406 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6006.c
+		flavor = underdeep.6006.c.flavor
+		skill = martial
+		custom_tooltip = ud_beast_next
+		duel = {
+			skill = martial
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6006.c.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6006.c.success
+					left_icon = root
+					underdeep_loot_effect = { AMOUNT = 30 }
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_trick_effect = { KIND = watcher BOSS = 6006 START = 6406 WIN = 6106 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6006.c.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6006.c.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = watcher BOSS = 6006 START = 6406 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6006.d
+		flavor = underdeep.6006.d.flavor
+		skill = learning
+		custom_tooltip = ud_beast_next
+		duel = {
+			skill = learning
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6006.d.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6006.d.success
+					left_icon = root
+					underdeep_loot_effect = { AMOUNT = 30 }
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_trick_effect = { KIND = watcher BOSS = 6006 START = 6406 WIN = 6106 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6006.d.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6006.d.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = watcher BOSS = 6006 START = 6406 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6006.e
+		flavor = underdeep.6006.e.flavor
+		skill = stewardship
+		custom_tooltip = ud_beast_next
+		duel = {
+			skill = stewardship
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6006.e.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6006.e.success
+					left_icon = root
+					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_loot_effect = { AMOUNT = 30 }
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_trick_effect = { KIND = watcher BOSS = 6006 START = 6406 WIN = 6106 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6006.e.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6006.e.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = watcher BOSS = 6006 START = 6406 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6006.h
+		flavor = underdeep.6006.h.flavor
+		trigger = {
+			has_activity_intent = underdeep_renown_intent
+		}
+		skill = diplomacy
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		custom_tooltip = ud_beast_next
+		duel = {
+			skill = diplomacy
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6006.h.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6006.h.success
+					left_icon = root
+					add_prestige = 100
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_trick_effect = { KIND = watcher BOSS = 6006 START = 6406 WIN = 6106 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6006.h.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6006.h.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = watcher BOSS = 6006 START = 6406 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6006.i
+		flavor = underdeep.6006.i.flavor
+		trigger = {
+			has_activity_intent = underdeep_home_intent
+		}
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.6006.i
+			left_icon = root
+			underdeep_company_opinion_effect = { MOD = good }
+			random = { chance = 50 underdeep_wound_effect = yes }
+			underdeep_boss_odds_effect = { AMOUNT = 20 }
+		}
+		custom_tooltip = ud_beast_next
+		tfw_ud_trick_effect = { KIND = watcher BOSS = 6006 START = 6406 WIN = 6106 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6006.j
+		flavor = underdeep.6006.j.flavor
+		trigger = {
+			has_activity_intent = underdeep_cleanse_intent
+		}
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.6006.j
+			left_icon = root
+			add_piety = 100
+			add_stress = 15
+			underdeep_boss_odds_effect = { AMOUNT = 20 }
+		}
+		custom_tooltip = ud_beast_next
+		tfw_ud_trick_effect = { KIND = watcher BOSS = 6006 START = 6406 WIN = 6106 }
+		ai_chance = { base = 10 }
+	}
+}
+
+# 6106: The Watcher of the Deep, won
+underdeep.6106 = {
+	type = activity_event
+	title = underdeep.6006.t
+	desc = underdeep.6006.win
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = worry }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	option = {
+		name = underdeep_boss_win_opt
+		underdeep_loot_effect = { AMOUNT = 250 }
+		add_prestige = 175
+		underdeep_chronicle_effect = { LINE = 6006_w }
+		underdeep_roll_artifact_reward_effect = yes
+	}
+}
+
+# 6206: The Watcher of the Deep, lost
+underdeep.6206 = {
+	type = activity_event
+	title = underdeep.6006.t
+	desc = underdeep.6006.lose
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = worry }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	option = {
+		name = underdeep_boss_lose_opt
+		underdeep_boss_wound_effect = yes
+		underdeep_loot_keep_effect = { PERCENT = 50 TT = underdeep_tt_loot_keep_50 }
+		underdeep_chronicle_effect = { LINE = 6006_l }
+		underdeep_end_with = { ENDING = 7001 }
+	}
+}
+
+# 6306: The Watcher of the Deep, the company fight
+underdeep.6306 = {
+	type = activity_event
+	title = underdeep.6006.t
+	desc = {
+		desc = underdeep.6006.fight
+		desc = ud_odds_base_6006
+		triggered_desc = { trigger = { underdeep_fight_ease_delver > 0 } desc = underdeep_fight_odds_delver }
+		triggered_desc = { trigger = { underdeep_fight_ease_cleanse > 0 } desc = underdeep_fight_odds_cleanse }
+		triggered_desc = { trigger = { underdeep_fight_ease_prep > 0 } desc = underdeep_fight_odds_prep }
+		desc = ud_odds_total_6006
+	}
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = anger }
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = fear
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = fear
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = fear
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = { underdeep_scene_cast_effect = yes }
+	option = {
+		name = underdeep_fight_opt
+		skill = prowess
+		duel = {
+			skill = prowess
+			value = tfw_ud_company_6006
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep_fight_win
+				hidden_effect = { trigger_event = { id = underdeep.6106 days = 1 } }
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep_fight_lose
+				hidden_effect = { trigger_event = { id = underdeep.6206 days = 1 } }
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+}
+
+# 6406: start once the opponent exists, outside option tooltip evaluation.
+underdeep.6406 = {
+	type = character_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = { scope:ud_boss ?= { is_alive = yes } }
+			tfw_start_monster_encounter_effect = { WIN = underdeep.6106 LOSS = underdeep.6306 }
+		}
+		else = { trigger_event = underdeep.6306 }
+	}
+}
+
+# 6007: The Cold Drake
+underdeep.6007 = {
+	type = activity_event
+	title = underdeep.6007.t
+	desc = underdeep.6007.desc
+	weight_multiplier = {
+		modifier = {
+			factor = 2
+			involved_activity = { var:tfw_expidition_peril > 0 }
+		}
+		modifier = {
+			factor = 2
+			involved_activity = { var:tfw_expidition_peril >= 5 }
+		}
+	}
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = anger }
+	right_portrait = {
+		character = scope:ud_cast_1
+		trigger = { exists = scope:ud_cast_1 }
+		animation = fear
+	}
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = fear
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = fear
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = fear
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = {
+		underdeep_scene_cast_effect = yes
+	}
+	option = {
+		name = underdeep.6007.a
+		flavor = underdeep.6007.a.flavor
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.6007.a
+			left_icon = root
+			underdeep_retreat_free_effect = { BRAVE = 10 }
+			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			random = { chance = 50 underdeep_wound_effect = yes }
+		}
+		underdeep_end_with = { ENDING = 7001 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6007.b
+		flavor = underdeep.6007.b.flavor
+		skill = prowess
+		tfw_ud_begin_effect = { KIND = cold_drake BOSS = 6007 START = 6407 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6007.c
+		flavor = underdeep.6007.c.flavor
+		skill = martial
+		custom_tooltip = ud_beast_next
+		duel = {
+			skill = martial
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6007.c.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6007.c.success
+					left_icon = root
+					underdeep_loot_effect = { AMOUNT = 30 }
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_trick_effect = { KIND = cold_drake BOSS = 6007 START = 6407 WIN = 6107 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6007.c.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6007.c.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = cold_drake BOSS = 6007 START = 6407 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6007.d
+		flavor = underdeep.6007.d.flavor
+		skill = learning
+		custom_tooltip = ud_beast_next
+		duel = {
+			skill = learning
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6007.d.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6007.d.success
+					left_icon = root
+					underdeep_loot_effect = { AMOUNT = 30 }
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_trick_effect = { KIND = cold_drake BOSS = 6007 START = 6407 WIN = 6107 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6007.d.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6007.d.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = cold_drake BOSS = 6007 START = 6407 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6007.e
+		flavor = underdeep.6007.e.flavor
+		skill = stewardship
+		custom_tooltip = ud_beast_next
+		duel = {
+			skill = stewardship
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6007.e.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6007.e.success
+					left_icon = root
+					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_loot_effect = { AMOUNT = 30 }
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_trick_effect = { KIND = cold_drake BOSS = 6007 START = 6407 WIN = 6107 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6007.e.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6007.e.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = cold_drake BOSS = 6007 START = 6407 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6007.h
+		flavor = underdeep.6007.h.flavor
+		trigger = {
+			has_activity_intent = underdeep_renown_intent
+		}
+		skill = diplomacy
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		custom_tooltip = ud_beast_next
+		duel = {
+			skill = diplomacy
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6007.h.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6007.h.success
+					left_icon = root
+					add_prestige = 100
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_trick_effect = { KIND = cold_drake BOSS = 6007 START = 6407 WIN = 6107 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6007.h.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6007.h.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = cold_drake BOSS = 6007 START = 6407 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6007.i
+		flavor = underdeep.6007.i.flavor
+		trigger = {
+			has_activity_intent = underdeep_home_intent
+		}
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.6007.i
+			left_icon = root
+			underdeep_company_opinion_effect = { MOD = good }
+			random = { chance = 50 underdeep_wound_effect = yes }
+			underdeep_boss_odds_effect = { AMOUNT = 20 }
+		}
+		custom_tooltip = ud_beast_next
+		tfw_ud_trick_effect = { KIND = cold_drake BOSS = 6007 START = 6407 WIN = 6107 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6007.j
+		flavor = underdeep.6007.j.flavor
+		trigger = {
+			has_activity_intent = underdeep_cleanse_intent
+		}
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.6007.j
+			left_icon = root
+			add_piety = 100
+			add_stress = 15
+			underdeep_boss_odds_effect = { AMOUNT = 20 }
+		}
+		custom_tooltip = ud_beast_next
+		tfw_ud_trick_effect = { KIND = cold_drake BOSS = 6007 START = 6407 WIN = 6107 }
+		ai_chance = { base = 10 }
+	}
+}
+
+# 6107: The Cold Drake, won
+underdeep.6107 = {
+	type = activity_event
+	title = underdeep.6007.t
+	desc = underdeep.6007.win
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = worry }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	option = {
+		name = underdeep_boss_win_opt
+		underdeep_loot_effect = { AMOUNT = 275 }
+		add_prestige = 200
+		underdeep_chronicle_effect = { LINE = 6007_w }
+		underdeep_roll_artifact_reward_effect = yes
+	}
+}
+
+# 6207: The Cold Drake, lost
+underdeep.6207 = {
+	type = activity_event
+	title = underdeep.6007.t
+	desc = underdeep.6007.lose
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = worry }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	option = {
+		name = underdeep_boss_lose_opt
+		underdeep_boss_wound_effect = yes
+		underdeep_loot_keep_effect = { PERCENT = 50 TT = underdeep_tt_loot_keep_50 }
+		underdeep_chronicle_effect = { LINE = 6007_l }
+		underdeep_end_with = { ENDING = 7001 }
+	}
+}
+
+# 6307: The Cold Drake, the company fight
+underdeep.6307 = {
+	type = activity_event
+	title = underdeep.6007.t
+	desc = {
+		desc = underdeep.6007.fight
+		desc = ud_odds_base_6007
+		triggered_desc = { trigger = { underdeep_fight_ease_delver > 0 } desc = underdeep_fight_odds_delver }
+		triggered_desc = { trigger = { underdeep_fight_ease_cleanse > 0 } desc = underdeep_fight_odds_cleanse }
+		triggered_desc = { trigger = { underdeep_fight_ease_prep > 0 } desc = underdeep_fight_odds_prep }
+		desc = ud_odds_total_6007
+	}
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = anger }
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = fear
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = fear
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = fear
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = { underdeep_scene_cast_effect = yes }
+	option = {
+		name = underdeep_fight_opt
+		skill = prowess
+		duel = {
+			skill = prowess
+			value = tfw_ud_company_6007
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep_fight_win
+				hidden_effect = { trigger_event = { id = underdeep.6107 days = 1 } }
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep_fight_lose
+				hidden_effect = { trigger_event = { id = underdeep.6207 days = 1 } }
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+}
+
+# 6407: start once the opponent exists, outside option tooltip evaluation.
+underdeep.6407 = {
+	type = character_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = { scope:ud_boss ?= { is_alive = yes } }
+			tfw_start_monster_encounter_effect = { WIN = underdeep.6107 LOSS = underdeep.6307 }
+		}
+		else = { trigger_event = underdeep.6307 }
+	}
+}
+
+# 6008: The Fire Drake
+underdeep.6008 = {
+	type = activity_event
+	title = underdeep.6008.t
+	desc = underdeep.6008.desc
+	weight_multiplier = {
+		modifier = {
+			factor = 2
+			involved_activity = { var:tfw_expidition_peril > 0 }
+		}
+		modifier = {
+			factor = 3
+			involved_activity = { var:tfw_expidition_peril >= 5 }
+		}
+	}
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = anger }
+	right_portrait = {
+		character = scope:ud_cast_1
+		trigger = { exists = scope:ud_cast_1 }
+		animation = fear
+	}
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = fear
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = fear
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = fear
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = {
+		underdeep_scene_cast_effect = yes
+	}
+	option = {
+		name = underdeep.6008.a
+		flavor = underdeep.6008.a.flavor
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.6008.a
+			left_icon = root
+			underdeep_retreat_free_effect = { BRAVE = 10 }
+			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			random = { chance = 50 underdeep_wound_effect = yes }
+		}
+		underdeep_end_with = { ENDING = 7001 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6008.b
+		flavor = underdeep.6008.b.flavor
+		skill = prowess
+		tfw_ud_begin_effect = { KIND = fire_drake BOSS = 6008 START = 6408 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6008.c
+		flavor = underdeep.6008.c.flavor
+		skill = martial
+		custom_tooltip = ud_beast_next
+		duel = {
+			skill = martial
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6008.c.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6008.c.success
+					left_icon = root
+					underdeep_loot_effect = { AMOUNT = 30 }
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_trick_effect = { KIND = fire_drake BOSS = 6008 START = 6408 WIN = 6108 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6008.c.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6008.c.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = fire_drake BOSS = 6008 START = 6408 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6008.d
+		flavor = underdeep.6008.d.flavor
+		skill = learning
+		custom_tooltip = ud_beast_next
+		duel = {
+			skill = learning
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6008.d.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6008.d.success
+					left_icon = root
+					underdeep_loot_effect = { AMOUNT = 30 }
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_trick_effect = { KIND = fire_drake BOSS = 6008 START = 6408 WIN = 6108 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6008.d.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6008.d.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = fire_drake BOSS = 6008 START = 6408 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6008.e
+		flavor = underdeep.6008.e.flavor
+		skill = stewardship
+		custom_tooltip = ud_beast_next
+		duel = {
+			skill = stewardship
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6008.e.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6008.e.success
+					left_icon = root
+					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_loot_effect = { AMOUNT = 30 }
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_trick_effect = { KIND = fire_drake BOSS = 6008 START = 6408 WIN = 6108 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6008.e.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6008.e.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = fire_drake BOSS = 6008 START = 6408 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6008.h
+		flavor = underdeep.6008.h.flavor
+		trigger = {
+			has_activity_intent = underdeep_renown_intent
+		}
+		skill = diplomacy
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		custom_tooltip = ud_beast_next
+		duel = {
+			skill = diplomacy
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6008.h.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6008.h.success
+					left_icon = root
+					add_prestige = 100
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_trick_effect = { KIND = fire_drake BOSS = 6008 START = 6408 WIN = 6108 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6008.h.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6008.h.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = fire_drake BOSS = 6008 START = 6408 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6008.i
+		flavor = underdeep.6008.i.flavor
+		trigger = {
+			has_activity_intent = underdeep_home_intent
+		}
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.6008.i
+			left_icon = root
+			underdeep_company_opinion_effect = { MOD = good }
+			random = { chance = 50 underdeep_wound_effect = yes }
+			underdeep_boss_odds_effect = { AMOUNT = 20 }
+		}
+		custom_tooltip = ud_beast_next
+		tfw_ud_trick_effect = { KIND = fire_drake BOSS = 6008 START = 6408 WIN = 6108 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6008.j
+		flavor = underdeep.6008.j.flavor
+		trigger = {
+			has_activity_intent = underdeep_cleanse_intent
+		}
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.6008.j
+			left_icon = root
+			add_piety = 100
+			add_stress = 15
+			underdeep_boss_odds_effect = { AMOUNT = 20 }
+		}
+		custom_tooltip = ud_beast_next
+		tfw_ud_trick_effect = { KIND = fire_drake BOSS = 6008 START = 6408 WIN = 6108 }
+		ai_chance = { base = 10 }
+	}
+}
+
+# 6108: The Fire Drake, won
+underdeep.6108 = {
+	type = activity_event
+	title = underdeep.6008.t
+	desc = underdeep.6008.win
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = worry }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	option = {
+		name = underdeep_boss_win_opt
+		underdeep_loot_effect = { AMOUNT = 300 }
+		add_prestige = 225
+		underdeep_chronicle_effect = { LINE = 6008_w }
+		underdeep_roll_artifact_reward_effect = yes
+	}
+}
+
+# 6208: The Fire Drake, lost
+underdeep.6208 = {
+	type = activity_event
+	title = underdeep.6008.t
+	desc = underdeep.6008.lose
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = worry }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	option = {
+		name = underdeep_boss_lose_opt
+		underdeep_boss_wound_effect = yes
+		underdeep_loot_keep_effect = { PERCENT = 50 TT = underdeep_tt_loot_keep_50 }
+		underdeep_chronicle_effect = { LINE = 6008_l }
+		underdeep_end_with = { ENDING = 7001 }
+	}
+}
+
+# 6308: The Fire Drake, the company fight
+underdeep.6308 = {
+	type = activity_event
+	title = underdeep.6008.t
+	desc = {
+		desc = underdeep.6008.fight
+		desc = ud_odds_base_6008
+		triggered_desc = { trigger = { underdeep_fight_ease_delver > 0 } desc = underdeep_fight_odds_delver }
+		triggered_desc = { trigger = { underdeep_fight_ease_cleanse > 0 } desc = underdeep_fight_odds_cleanse }
+		triggered_desc = { trigger = { underdeep_fight_ease_prep > 0 } desc = underdeep_fight_odds_prep }
+		desc = ud_odds_total_6008
+	}
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = anger }
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = fear
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = fear
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = fear
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = { underdeep_scene_cast_effect = yes }
+	option = {
+		name = underdeep_fight_opt
+		skill = prowess
+		duel = {
+			skill = prowess
+			value = tfw_ud_company_6008
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep_fight_win
+				hidden_effect = { trigger_event = { id = underdeep.6108 days = 1 } }
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep_fight_lose
+				hidden_effect = { trigger_event = { id = underdeep.6208 days = 1 } }
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+}
+
+# 6408: start once the opponent exists, outside option tooltip evaluation.
+underdeep.6408 = {
+	type = character_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = { scope:ud_boss ?= { is_alive = yes } }
+			tfw_start_monster_encounter_effect = { WIN = underdeep.6108 LOSS = underdeep.6308 }
+		}
+		else = { trigger_event = underdeep.6308 }
+	}
+}
+
+# 6009: A Shadow of the First Age
+underdeep.6009 = {
+	type = activity_event
+	title = underdeep.6009.t
+	desc = underdeep.6009.desc
+	weight_multiplier = {
+		modifier = {
+			factor = 3
+			involved_activity = { var:tfw_expidition_peril > 0 }
+		}
+		modifier = {
+			factor = 4
+			involved_activity = { var:tfw_expidition_peril >= 5 }
+		}
+	}
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = anger }
+	right_portrait = {
+		character = scope:ud_cast_1
+		trigger = { exists = scope:ud_cast_1 }
+		animation = fear
+	}
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = fear
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = fear
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = fear
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = {
+		underdeep_scene_cast_effect = yes
+	}
+	option = {
+		name = underdeep.6009.a
+		flavor = underdeep.6009.a.flavor
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.6009.a
+			left_icon = root
+			underdeep_retreat_free_effect = { BRAVE = 10 }
+			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			random = { chance = 50 underdeep_wound_effect = yes }
+		}
+		underdeep_end_with = { ENDING = 7001 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6009.b
+		flavor = underdeep.6009.b.flavor
+		skill = prowess
+		tfw_ud_begin_effect = { KIND = balrog BOSS = 6009 START = 6409 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6009.c
+		flavor = underdeep.6009.c.flavor
+		skill = martial
+		custom_tooltip = ud_escape_next
+		duel = {
+			skill = martial
+			value = underdeep_check_hard
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6009.c.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6009.c.success
+					left_icon = root
+					underdeep_loot_effect = { AMOUNT = 30 }
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_escape_head_start_effect = { KIND = balrog BOSS = 6009 START = 6409 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6009.c.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6009.c.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = balrog BOSS = 6009 START = 6409 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6009.d
+		flavor = underdeep.6009.d.flavor
+		skill = learning
+		custom_tooltip = ud_escape_next
+		duel = {
+			skill = learning
+			value = underdeep_check_hard
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6009.d.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6009.d.success
+					left_icon = root
+					underdeep_loot_effect = { AMOUNT = 30 }
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_escape_head_start_effect = { KIND = balrog BOSS = 6009 START = 6409 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6009.d.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6009.d.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = balrog BOSS = 6009 START = 6409 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6009.e
+		flavor = underdeep.6009.e.flavor
+		skill = stewardship
+		custom_tooltip = ud_escape_next
+		duel = {
+			skill = stewardship
+			value = underdeep_check_hard
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6009.e.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6009.e.success
+					left_icon = root
+					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_loot_effect = { AMOUNT = 30 }
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_escape_head_start_effect = { KIND = balrog BOSS = 6009 START = 6409 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6009.e.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6009.e.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = balrog BOSS = 6009 START = 6409 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6009.h
+		flavor = underdeep.6009.h.flavor
+		trigger = {
+			has_activity_intent = underdeep_renown_intent
+		}
+		skill = diplomacy
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		custom_tooltip = ud_escape_next
+		duel = {
+			skill = diplomacy
+			value = underdeep_check_hard
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6009.h.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6009.h.success
+					left_icon = root
+					add_prestige = 100
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_escape_head_start_effect = { KIND = balrog BOSS = 6009 START = 6409 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6009.h.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6009.h.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = balrog BOSS = 6009 START = 6409 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6009.i
+		flavor = underdeep.6009.i.flavor
+		trigger = {
+			has_activity_intent = underdeep_home_intent
+		}
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.6009.i
+			left_icon = root
+			underdeep_company_opinion_effect = { MOD = good }
+			random = { chance = 50 underdeep_wound_effect = yes }
+			underdeep_boss_odds_effect = { AMOUNT = 20 }
+		}
+		custom_tooltip = ud_escape_next
+		tfw_ud_escape_head_start_effect = { KIND = balrog BOSS = 6009 START = 6409 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6009.j
+		flavor = underdeep.6009.j.flavor
+		trigger = {
+			has_activity_intent = underdeep_cleanse_intent
+		}
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.6009.j
+			left_icon = root
+			add_piety = 100
+			add_stress = 15
+			underdeep_boss_odds_effect = { AMOUNT = 20 }
+		}
+		custom_tooltip = ud_escape_next
+		tfw_ud_escape_head_start_effect = { KIND = balrog BOSS = 6009 START = 6409 }
+		ai_chance = { base = 10 }
+	}
+}
+
+# 6109: A Shadow of the First Age, won
+underdeep.6109 = {
+	type = activity_event
+	title = underdeep.6009.t
+	desc = underdeep.6009.win
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = worry }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	option = {
+		name = ud_escape_win
+		underdeep_loot_effect = { AMOUNT = 325 }
+		add_prestige = 350
+		underdeep_chronicle_effect = { LINE = 6009_w }
+		underdeep_roll_artifact_reward_effect = yes
+	}
+}
+
+# 6209: A Shadow of the First Age, lost
+underdeep.6209 = {
+	type = activity_event
+	title = underdeep.6009.t
+	desc = underdeep.6009.lose
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = worry }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	option = {
+		name = ud_escape_lose
+		underdeep_boss_wound_effect = yes
+		underdeep_loot_keep_effect = { PERCENT = 50 TT = underdeep_tt_loot_keep_50 }
+		underdeep_chronicle_effect = { LINE = 6009_l }
+		underdeep_end_with = { ENDING = 7001 }
+	}
+}
+
+# 6309: A Shadow of the First Age, the company escape
+underdeep.6309 = {
+	type = activity_event
+	title = underdeep.6009.t
+	desc = {
+		desc = underdeep.6009.fight
+		desc = ud_odds_base_6009
+		triggered_desc = { trigger = { underdeep_fight_ease_delver > 0 } desc = underdeep_fight_odds_delver }
+		triggered_desc = { trigger = { underdeep_fight_ease_cleanse > 0 } desc = underdeep_fight_odds_cleanse }
+		triggered_desc = { trigger = { underdeep_fight_ease_prep > 0 } desc = underdeep_fight_odds_prep }
+		desc = ud_odds_total_6009
+	}
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = anger }
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = fear
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = fear
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = fear
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = { underdeep_scene_cast_effect = yes }
+	option = {
+		name = ud_escape_company
+		skill = prowess
+		duel = {
+			skill = prowess
+			value = tfw_ud_company_6009
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = ud_escape_success
+				hidden_effect = { trigger_event = { id = underdeep.6109 days = 1 } }
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = ud_escape_failure
+				hidden_effect = { trigger_event = { id = underdeep.6209 days = 1 } }
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+}
+
+# 6409: start once the opponent exists, outside option tooltip evaluation.
+underdeep.6409 = {
+	type = character_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = { scope:ud_boss ?= { is_alive = yes } }
+			tfw_start_monster_encounter_effect = { WIN = underdeep.6109 LOSS = underdeep.6309 }
+		}
+		else = { trigger_event = underdeep.6309 }
+	}
+}
+
+# 6010: Ungoliant, Mother of Spiders
+underdeep.6010 = {
+	type = activity_event
+	title = underdeep.6010.t
+	desc = underdeep.6010.desc
+	weight_multiplier = {
+		modifier = {
+			factor = 4
+			involved_activity = { var:tfw_expidition_peril > 0 }
+		}
+		modifier = {
+			factor = 5
+			involved_activity = { var:tfw_expidition_peril >= 5 }
+		}
+	}
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = anger }
+	right_portrait = {
+		character = scope:ud_cast_1
+		trigger = { exists = scope:ud_cast_1 }
+		animation = fear
+	}
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = fear
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = fear
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = fear
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = {
+		underdeep_scene_cast_effect = yes
+	}
+	option = {
+		name = underdeep.6010.a
+		flavor = underdeep.6010.a.flavor
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.6010.a
+			left_icon = root
+			underdeep_retreat_free_effect = { BRAVE = 10 }
+			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			random = { chance = 50 underdeep_wound_effect = yes }
+		}
+		underdeep_end_with = { ENDING = 7001 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6010.b
+		flavor = underdeep.6010.b.flavor
+		skill = prowess
+		tfw_ud_begin_effect = { KIND = ungoliant BOSS = 6010 START = 6410 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6010.c
+		flavor = underdeep.6010.c.flavor
+		skill = martial
+		custom_tooltip = ud_escape_next
+		duel = {
+			skill = martial
+			value = underdeep_check_hard
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6010.c.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6010.c.success
+					left_icon = root
+					underdeep_loot_effect = { AMOUNT = 30 }
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_escape_head_start_effect = { KIND = ungoliant BOSS = 6010 START = 6410 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6010.c.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6010.c.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = ungoliant BOSS = 6010 START = 6410 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6010.d
+		flavor = underdeep.6010.d.flavor
+		skill = learning
+		custom_tooltip = ud_escape_next
+		duel = {
+			skill = learning
+			value = underdeep_check_hard
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6010.d.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6010.d.success
+					left_icon = root
+					underdeep_loot_effect = { AMOUNT = 30 }
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_escape_head_start_effect = { KIND = ungoliant BOSS = 6010 START = 6410 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6010.d.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6010.d.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = ungoliant BOSS = 6010 START = 6410 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6010.e
+		flavor = underdeep.6010.e.flavor
+		skill = stewardship
+		custom_tooltip = ud_escape_next
+		duel = {
+			skill = stewardship
+			value = underdeep_check_hard
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6010.e.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6010.e.success
+					left_icon = root
+					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_loot_effect = { AMOUNT = 30 }
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_escape_head_start_effect = { KIND = ungoliant BOSS = 6010 START = 6410 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6010.e.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6010.e.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = ungoliant BOSS = 6010 START = 6410 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6010.h
+		flavor = underdeep.6010.h.flavor
+		trigger = {
+			has_activity_intent = underdeep_renown_intent
+		}
+		skill = diplomacy
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		custom_tooltip = ud_escape_next
+		duel = {
+			skill = diplomacy
+			value = underdeep_check_hard
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.6010.h.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.6010.h.success
+					left_icon = root
+					add_prestige = 100
+					underdeep_boss_odds_effect = { AMOUNT = 25 }
+					tfw_ud_escape_head_start_effect = { KIND = ungoliant BOSS = 6010 START = 6410 }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.6010.h.failure
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.6010.h.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					tfw_ud_begin_effect = { KIND = ungoliant BOSS = 6010 START = 6410 }
+				}
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6010.i
+		flavor = underdeep.6010.i.flavor
+		trigger = {
+			has_activity_intent = underdeep_home_intent
+		}
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.6010.i
+			left_icon = root
+			underdeep_company_opinion_effect = { MOD = good }
+			random = { chance = 50 underdeep_wound_effect = yes }
+			underdeep_boss_odds_effect = { AMOUNT = 20 }
+		}
+		custom_tooltip = ud_escape_next
+		tfw_ud_escape_head_start_effect = { KIND = ungoliant BOSS = 6010 START = 6410 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.6010.j
+		flavor = underdeep.6010.j.flavor
+		trigger = {
+			has_activity_intent = underdeep_cleanse_intent
+		}
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.6010.j
+			left_icon = root
+			add_piety = 100
+			add_stress = 15
+			underdeep_boss_odds_effect = { AMOUNT = 20 }
+		}
+		custom_tooltip = ud_escape_next
+		tfw_ud_escape_head_start_effect = { KIND = ungoliant BOSS = 6010 START = 6410 }
+		ai_chance = { base = 10 }
+	}
+}
+
+# 6110: Ungoliant, Mother of Spiders, won
+underdeep.6110 = {
+	type = activity_event
+	title = underdeep.6010.t
+	desc = underdeep.6010.win
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = worry }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	option = {
+		name = ud_escape_win
+		underdeep_loot_effect = { AMOUNT = 350 }
+		add_prestige = 500
+		underdeep_chronicle_effect = { LINE = 6010_w }
+		underdeep_roll_artifact_reward_effect = yes
+	}
+}
+
+# 6210: Ungoliant, Mother of Spiders, lost
+underdeep.6210 = {
+	type = activity_event
+	title = underdeep.6010.t
+	desc = underdeep.6010.lose
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = worry }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	option = {
+		name = ud_escape_lose
+		underdeep_boss_wound_effect = yes
+		underdeep_loot_keep_effect = { PERCENT = 50 TT = underdeep_tt_loot_keep_50 }
+		underdeep_chronicle_effect = { LINE = 6010_l }
+		underdeep_end_with = { ENDING = 7001 }
+	}
+}
+
+# 6310: Ungoliant, Mother of Spiders, the company escape
+underdeep.6310 = {
+	type = activity_event
+	title = underdeep.6010.t
+	desc = {
+		desc = underdeep.6010.fight
+		desc = ud_odds_base_6010
+		triggered_desc = { trigger = { underdeep_fight_ease_delver > 0 } desc = underdeep_fight_odds_delver }
+		triggered_desc = { trigger = { underdeep_fight_ease_cleanse > 0 } desc = underdeep_fight_odds_cleanse }
+		triggered_desc = { trigger = { underdeep_fight_ease_prep > 0 } desc = underdeep_fight_odds_prep }
+		desc = ud_odds_total_6010
+	}
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = anger }
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = fear
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = fear
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = fear
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = { underdeep_scene_cast_effect = yes }
+	option = {
+		name = ud_escape_company
+		skill = prowess
+		duel = {
+			skill = prowess
+			value = tfw_ud_company_6010
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = ud_escape_success
+				hidden_effect = { trigger_event = { id = underdeep.6110 days = 1 } }
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = ud_escape_failure
+				hidden_effect = { trigger_event = { id = underdeep.6210 days = 1 } }
+			}
+		}
+		ai_chance = { base = 10 }
+	}
+}
+
+# 6410: start once the opponent exists, outside option tooltip evaluation.
+underdeep.6410 = {
+	type = character_event
+	hidden = yes
+	immediate = {
+		if = {
+			limit = { scope:ud_boss ?= { is_alive = yes } }
+			tfw_start_monster_encounter_effect = { WIN = underdeep.6110 LOSS = underdeep.6310 }
+		}
+		else = { trigger_event = underdeep.6310 }
+	}
+}
