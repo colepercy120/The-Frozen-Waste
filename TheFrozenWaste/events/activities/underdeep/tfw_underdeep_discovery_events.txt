@@ -699,3 +699,64 @@ tfw_underdeep_discovery.0025 = {
 		underdeep_end_with = { ENDING = 7004 }
 	}
 }
+
+# The jewel lost in the earth. The base effect appends the history of Eärendil's Silmaril.
+tfw_underdeep_discovery.0026 = {
+	type = activity_event
+	title = tfw_underdeep_discovery.0026.t
+	desc = tfw_underdeep_discovery.0026.desc
+	theme = dread
+	override_background = { reference = ce1_catacombs }
+	left_portrait = { character = root animation = admiration }
+	artifact = {
+		target = scope:underdeep_discovered_artifact
+		position = lower_center_portrait
+	}
+	trigger = {
+		exists = involved_activity
+		NOT = { has_global_variable = tfw_earth_silmaril_discovered }
+	}
+	immediate = {
+		save_scope_as = owner
+		set_artifact_rarity_illustrious = yes
+
+		# Create the artifact
+		create_artifact = {
+			name = silmaril_name
+			description = silmaril_description
+			creator = character:lineoffinwe3 #Fëanor
+			type = helmet
+			visuals = silmaril
+			template = silmaril_template
+			wealth = scope:wealth
+			quality = scope:quality
+			history = {
+				type = created
+				date = 2.2.1
+				actor = character:lineoffinwe3 #Fëanor
+				recipient = character:lineoffinwe3 #Fëanor
+				location = province:3900 #tirion
+			}
+			modifier = silmaril_modifier
+			save_scope_as = newly_created_artifact
+			decaying = no
+		}
+
+		scope:newly_created_artifact ?= {
+			equip_artifact_to_owner_replace = yes
+			set_variable = { name = historical_unique_artifact value = yes }
+			set_variable = silmaril
+			set_variable = elven
+			elven_artifact_reclaimed_effect = yes
+			set_variable = relic
+			set_variable = ai_ungiftable
+			save_scope_as = underdeep_discovered_artifact
+			set_variable = tfw_earth_silmaril
+			set_global_variable = { name = tfw_earth_silmaril_discovered value = yes }
+		}
+	}
+	option = {
+		name = tfw_underdeep_discovery.0026.a
+		underdeep_end_with = { ENDING = 7004 }
+	}
+}

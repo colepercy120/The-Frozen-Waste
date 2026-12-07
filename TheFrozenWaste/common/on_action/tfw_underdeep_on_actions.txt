@@ -40,6 +40,7 @@ underdeep_artifact_rewards = {
 		500 = tfw_underdeep_discovery.0023 # tear_of_yavanna
 		100 = tfw_underdeep_discovery.0024 # unlight_gem (repeatable)
 		100 = tfw_underdeep_discovery.0025 # fragment_of_illuin (repeatable)
+		10 = tfw_underdeep_discovery.0026 # Silmaril lost in the earth
 	}
 	fallback = underdeep_artifact_reward_fallback
 }

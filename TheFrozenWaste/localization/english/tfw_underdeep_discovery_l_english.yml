@@ -50,3 +50,6 @@
  tfw_underdeep_discovery.0024.desc: "The torchlight fades as I approach a hollow in the wall. Within rests a black gem, its facets swallowing the flame's reflection. I lift it carefully and the light returns to the chamber."
  tfw_underdeep_discovery.0025.t: "A Glimmer of the First Light"
  tfw_underdeep_discovery.0025.desc: "A faint blue light shines from beneath the fallen stones. I uncover a shard of crystal, still luminous after all the long ages of the world. It reminds me of the tales of the Helecthil, though its radiance is but a pale echo of that greater light."
+ tfw_underdeep_discovery.0026.t: "The Light Beneath the Earth"
+ tfw_underdeep_discovery.0026.desc: "I have gone a dozen paces beyond the last torch before I notice that I can still see my shadow. It falls behind me.\n\nA thread of silver runs through the black rock at my feet. As I kneel, the stone parts beneath my hand and a light like gold mingles with the silver. For a moment I can see every arch of the great hall reflected in a single jewel.\n\nOf the three [silmarils|E], one sailed into the heavens and one was cast into the sea. The last went down with Maedhros into the fires of the earth.\n\nAll about me, the company stands silent."
+ tfw_underdeep_discovery.0026.a: "How long has it been since this light fell upon the world?"
