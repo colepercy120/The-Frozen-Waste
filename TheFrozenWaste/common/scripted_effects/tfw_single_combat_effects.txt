@@ -181,8 +181,8 @@ tfw_configure_start_single_combat_effect = {
 			trigger_event = { saved_event_id = scope:invalidation_event }
 		}
 		# And fire an error to the debug log for us.
-		error_log = debug_log.single_combat_setup.attacker_and_defender_same_person
-		debug_log = debug_log.single_combat_setup.attacker_and_defender_same_person.notice
+		error_log = tfw_debug_log.single_combat_setup.attacker_and_defender_same_person
+		debug_log = tfw_debug_log.single_combat_setup.attacker_and_defender_same_person.notice
 		debug_log_scopes = yes
 	}
 }
