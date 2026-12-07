@@ -1,0 +1,179 @@
+﻿############################
+# COMBAT SETTINGS
+############################
+
+# By default, how much % extra do we pump it up when someone is risking injury? Occurs *after* it has been determined that they may be injured, and just increases that chance.
+tfw_starting_injury_bonus = 10
+
+# How much of a gap do you need, initially, between you and your opponent in order to win?
+tfw_starting_success_threshold = 125
+
+# How many rounds can the single combat go before it enters sudden death?
+tfw_round_cap_limit = 4
+
+# When does it get easier to injure yourself, and by how much?
+tfw_round_injury_bonus_lower = 3
+tfw_round_injury_bonus_lowest = 4
+tfw_round_injury_adjustment_lower = 10
+tfw_round_injury_adjustment_lowest = 30
+
+# When does it get easier to win, and by how much?
+tfw_round_success_threshold_lower = 3
+tfw_round_success_threshold_lowest = 4
+tfw_round_success_adjustment_lower = -15
+tfw_round_success_adjustment_lowest = -20
+
+############################
+# SINGLE COMBAT SKILL RATINGS
+############################
+
+tfw_low_scsk = low_skill_rating
+tfw_mediocre_scsk = mediocre_skill_rating
+tfw_medium_scsk = medium_skill_rating
+tfw_decent_scsk = decent_skill_rating
+tfw_high_scsk = high_skill_rating
+tfw_very_high_scsk = very_high_skill_rating
+tfw_extremely_high_scsk = extremely_high_skill_rating
+
+############################
+# COMBAT ROLLS
+############################
+
+# Injury Risk values
+tfw_injury_risk_none = 0
+tfw_injury_risk_low = 25
+tfw_injury_risk_medium = 50
+tfw_injury_risk_high = 75
+tfw_injury_risk_very_high = 100
+
+# Duel Success values
+tfw_duel_success_none = 0
+tfw_duel_success_low = 25
+tfw_duel_success_medium = 50
+tfw_duel_success_high = 75
+tfw_duel_success_very_high = 100
+
+############################
+# DESC THRESHOLDS
+############################
+
+tfw_sc_defender_injury_check_actual = {
+	value = scope:sc_defender.var:sc_defender_injury_risk_check
+	subtract = scope:sc_defender.var:sc_defender_duel_success_score
+}
+
+tfw_sc_attacker_injury_check_actual = {
+	value = scope:sc_attacker.var:sc_attacker_injury_risk_check
+	subtract = scope:sc_attacker.var:sc_attacker_duel_success_score
+}
+
+tfw_single_combat_injury_very_unlikely_value = -50
+tfw_single_combat_injury_unlikely_value = -10
+tfw_single_combat_injury_neutral_value = 10
+tfw_single_combat_injury_likely_value = 40
+
+tfw_single_combat_success_almost_impossible_value = -70
+tfw_single_combat_success_very_unlikely_value = -45
+tfw_single_combat_success_unlikely_value = -20
+tfw_single_combat_success_likely_value = 20
+tfw_single_combat_success_very_likely_value = 45
+tfw_single_combat_success_almost_certain_value = 70
+
+############################
+# COMBAT MOVE WEIGHTING CONTROLS
+############################
+
+tfw_sce_regular_combat_repeat_down_weight = -750
+
+############################
+# COMBAT MOVE AI WEIGHTS
+############################
+
+tfw_sce_ai_mod_trait_weight_light = 25
+
+tfw_sce_ai_mod_trait_weight_medium = 50
+
+tfw_sce_ai_mod_trait_weight_heavy = 75
+
+tfw_sce_ai_mod_trait_down_weight_medium = -50
+
+############################
+# COMBAT MOVE SPECIAL EFFECTS VALUES
+############################
+
+tfw_combat_move_pocket_silver_value = 20
+
+tfw_combat_move_reason_you_suck_speech_value = {
+	value = diplomacy
+	# Every 1pts of diplomacy gives 5 prestige.
+	multiply = 5
+}
+
+tfw_combat_move_butchery_dread_value = {
+	value = prowess
+	# Every 2pts of prowess gives a point of dread.
+	divide = 2
+	# Up to a sensible maximum.
+	max = 10
+}
+
+tfw_combat_move_blade_dance_value = {
+	value = prowess
+	# Every 1pts of prowess gives 5 prestige.
+	multiply = 5
+}
+
+# Since this doesn't refere to a true threshold, a malus means incrementing the number (bringing you closer to the eventual target).
+tfw_combat_move_wound_threshold_malus_1 = 30
+tfw_combat_move_wound_threshold_malus_2 = 40
+tfw_combat_move_wound_threshold_malus_3 = 50
+
+# Since this doesn't refere to a true threshold, a bonus means decrementing the number (bringing you further away from the eventual target).
+tfw_combat_move_wound_threshold_bonus_1 = -30
+tfw_combat_move_wound_threshold_bonus_2 = -40
+tfw_combat_move_wound_threshold_bonus_3 = -50
+
+############################
+# MISC
+############################
+
+# Calculates a character's prowess, plus the number of traits they have with beneficial special combat moves.
+tfw_sce_has_single_combat_special_traits_value = {
+	value = prowess
+
+	# Blademaster.
+	if = {
+		limit = { has_trait = lifestyle_blademaster }
+		add = 10
+	}
+	# Hunter.
+	if = {
+		limit = { has_trait = lifestyle_hunter }
+		add = 10
+	}
+	# Berserker.
+	if = {
+		limit = { has_trait = berserker }
+		add = 10
+	}
+	# Shieldmaiden.
+	if = {
+		limit = { has_trait = shieldmaiden }
+		add = 10
+	}
+	# Varangian.
+	if = {
+		limit = { has_trait = varangian }
+		add = 10
+	}
+	# Deviant.
+	if = {
+		limit = { has_trait = deviant }
+		add = 10
+	}
+	# Viking.
+	if = {
+		limit = { has_trait = viking }
+		add = 10
+	}
+}
