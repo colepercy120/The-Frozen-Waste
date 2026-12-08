@@ -1484,7 +1484,7 @@
 
  # 1206: A Civil Question
  underdeep.1206.t: "A Civil Question"
- underdeep.1206.desc: "A lone soldier came up the passage without a light, walking as one walks who is tired and nearly home. It stopped short of the torches and asked very civilly whether this was the way to the gate. Then it asked whether the company had news of the king. The voice was hoarse, yet young. But the cloak it wore had been out of fashion for a thousand years. The hem of that cloak did not stir at all."
+ underdeep.1206.desc: "A lone soldier of the [noldorelves|E] came up the passage without a light, walking as one walks who is tired and nearly home. It stopped short of the torches and asked very civilly whether this was the way to the gate. Then it asked whether the company had news of the king. The voice was hoarse, yet young. But the cloak it wore had been out of fashion for a thousand years. The hem of that cloak did not stir at all."
  underdeep.1206.a: "Point the way and walk on."
  underdeep.1206.a.flavor: "With a gesture back along the passage, you hurry the company past it."
  underdeep.1206.b: "Tell it gently how long it has been."

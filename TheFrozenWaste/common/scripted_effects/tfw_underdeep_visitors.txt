@@ -31,7 +31,7 @@ tfw_ud_create_miner_effect = {
 }
 
 tfw_ud_create_soldier_effect = {
-	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_soldier AGE = 24 TRAIT = loyal CULTURE = root.culture FAITH = root.faith }
+	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_soldier AGE = 24 TRAIT = loyal CULTURE = culture:noldor FAITH = faith:faith_eternal_vigil }
 }
 
 # Character scope. The original attendee remains ud_copy. Never remove the original as cleanup.
