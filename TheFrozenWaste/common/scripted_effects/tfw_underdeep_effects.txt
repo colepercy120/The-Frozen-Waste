@@ -1020,6 +1020,27 @@ apply_underdeep_entrance_modifiers_effect = {
     province:9231 = { # Cirith-i-Nudevyn
         add_province_modifier = underdeep_entrance_modifier
     }
+    province:5120 = { # Carn Dûm
+        add_province_modifier = underdeep_entrance_modifier
+    }
+    province:47 = { # Glittering Caves
+        add_province_modifier = underdeep_entrance_modifier
+    }
+    province:19 = { # Paths of the Dead
+        add_province_modifier = underdeep_entrance_modifier
+    }
+    province:620 = { # Barad-dûr
+        add_province_modifier = underdeep_entrance_modifier
+    }
+    province:3338 = { # Amon Lanc
+        add_province_modifier = underdeep_entrance_modifier
+    }
+    province:3210 = { # Gundabad
+        add_province_modifier = underdeep_entrance_modifier
+    }
+    province:4937 = { # Amrad Azahal
+        add_province_modifier = underdeep_entrance_modifier
+    }
 }
 # Reserve the first Tear reward for local rulers who qualify for the boosted rate.
 underdeep_roll_artifact_reward_effect = {
