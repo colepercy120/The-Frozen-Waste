@@ -597,6 +597,7 @@ underdeep_doppel_risk_effect = {
 	hidden_effect = {
 		random = {
 			chance = 5
+			tfw_ud_create_impostor_effect = yes
 			involved_activity = { set_variable = { name = underdeep_doppel value = scope:ud_copy } }
 		}
 	}

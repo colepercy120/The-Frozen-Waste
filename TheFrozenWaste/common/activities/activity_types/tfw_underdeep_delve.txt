@@ -30,10 +30,12 @@ activity_underdeep_delve = {
 	}
 
 	on_invalidated = {
+		tfw_ud_clear_impostor_effect = yes
 		activity_location = { remove_variable = active_underdeep_delve }
 	}
 
 	on_host_death = {
+		tfw_ud_clear_impostor_effect = yes
 		activity_location = { remove_variable = active_underdeep_delve }
 		scope:host.player_heir ?= {
 			trigger_event = { id = underdeep.7005 days = 7 }
@@ -375,6 +377,7 @@ activity_underdeep_delve = {
 	allow_zero_guest_invites = yes
 
 	on_complete = {
+		scope:activity = { tfw_ud_clear_impostor_effect = yes }
 		scope:activity.activity_location = { remove_variable = active_underdeep_delve }
 	}
 

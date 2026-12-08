@@ -53,7 +53,7 @@
  underdeep_chr_1201_f: "The bare footprints led nowhere that could be found."
  underdeep_chr_1203_d: "A warm wind came up from below, smelling of hot iron."
  underdeep_chr_1203_f: "No one could say what burned below."
- underdeep_chr_1205_d: "Something at the end of a pegged rope pulled three times."
+ underdeep_chr_1205_d: "A Dwarven miner signalled to us from a ledge below."
  underdeep_chr_1205_s: "A pegged rope was hauled up from the shaft, with something on it."
  underdeep_chr_1205_f: "The pegged rope went taut and someone was hurt."
  underdeep_chr_1206_d: "A stranger in an old cloak asked the way to the gate."
@@ -868,7 +868,7 @@
 
  # 1113: The Grim Hall
  underdeep.1113.t: "The Grim Hall"
- underdeep.1113.desc: "It was a great square hall, low yet very wide. Those who built it had cared for nothing but that it should hold many and comfort none. Long benches of stone ran the length of it, furred with frost. At the far end burned a small fire and about it sat four strangers, thin and silent, with a heap of old plunder between them. They looked up at the company without surprise. One of them moved over on the stone, as if to make room."
+ underdeep.1113.desc: "It was a great square hall, low yet very wide. Those who built it had cared for nothing but that it should hold many and comfort none. Long benches of stone ran the length of it, furred with frost. At the far end burned a small fire and about it sat four strangers, thin and silent, with a heap of old plunder between them. They looked up at the company without surprise. One of them moved over on the stone, as if to make room. The others called this one [tfw_ud_wanderers_1.GetFirstName]."
  underdeep.1113.a: "Greet them and walk on."
  underdeep.1113.a.flavor: "You nod to the hollow-eyed strangers and accept whatever small gift they offer."
  underdeep.1113.b: "Bargain for a share."
@@ -1058,13 +1058,13 @@
 
  # 1121: The Hiding Place
  underdeep.1121.t: "The Hiding Place"
- underdeep.1121.desc: "Behind a fallen slab they found a space no larger than a cart, swept clean. Someone had lived there in hiding for a long time. A shelf had been cut into the rock to hold a lamp. Beneath it lay a row of small figures whittled from bone, a horse and a dog and a woman with a basket. It was warm enough to sleep, so they lay down among the little figures to sleep."
+ underdeep.1121.desc: "Behind a fallen slab they found a space no larger than a cart, swept clean. Someone had lived there in hiding for a long time. A shelf had been cut into the rock to hold a lamp. Beneath it lay a row of small figures whittled from bone, a horse and a dog and a woman with a basket. As the company settled down to sleep, a hand reached through a gap in the wall and set a little bone lamp beside the woman. Its maker studied the visitors for a moment, then withdrew to the inner chamber."
  underdeep.1121.a: "Rest here."
  underdeep.1121.a.flavor: "You lie down among the little figures and close your eyes."
- underdeep.1121.b: "Leave something for them."
+ underdeep.1121.b: "Leave something for our host."
  underdeep.1121.b.flavor: "You set a share of the stores on the shelf beneath the lamp."
- underdeep.1121.c: "Talk about who lived here."
- underdeep.1121.c.flavor: "You start the company guessing who whittled the figures and why."
+ underdeep.1121.c: "What brought our host down here?"
+ underdeep.1121.c.flavor: "You invite the company to guess how the carver came to live beneath the mountain."
  underdeep.1121.c.success: "By the end they have given the hermit a name and a whole life"
  underdeep.1121.c.failure: "The guessing turns dark and then stops"
  underdeep.1121.d: "Search behind the shelf."
@@ -1077,8 +1077,8 @@
  underdeep.1121.f.flavor: "You sweep the figures into the fire and hold your hands to it."
  underdeep.1121.g: "Give each one a figure."
  underdeep.1121.g.flavor: "You hand a little bone figure to each of the company to carry home."
- underdeep.1121.h: "Say the words for them."
- underdeep.1121.h.flavor: "You speak the words for the dead over the swept floor."
+ underdeep.1121.h: "Say a prayer for those the carver remembers."
+ underdeep.1121.h.flavor: "You speak the words for the dead over the little figures."
  underdeep.1121.i: "Smash the row."
  underdeep.1121.i.flavor: "You bring your fist down on the shelf and grind the pieces underfoot."
 
@@ -1244,7 +1244,7 @@
 
  # 1128: The Snowmen's Gift
  underdeep.1128.t: "The Snowmen's Gift"
- underdeep.1128.desc: "A little way down the ledge someone had built a cairn of flat stones against the wall. Inside, wrapped in sealskin, were dried fish, a pot of seal fat and a charm of carved ivory on a thong. The Lossoth of Forochel leave such things at the mouths of evil places, so that whatever lives below will take the gift and stay below. The gifts were fresh. Someone had come this way not long ago.\n\n#weak This event comes from the entrance you chose: Morgoth's Well.#!"
+ underdeep.1128.desc: "A little way down the ledge someone had built a cairn of flat stones against the wall. Inside, wrapped in sealskin, were dried fish, a pot of seal fat and a charm of carved ivory on a thong. The Lossoth of Forochel leave such things at the mouths of evil places, so that whatever lives below will take the gift and stay below. A Lossoth traveller was still kneeling there, tying the last knot. At the sound of our boots, [tfw_ud_lossoth.GetFirstName] lifted a finger to [tfw_ud_lossoth.GetHerHis] lips and slipped away down the ledge.\n\n#weak This event comes from the entrance you chose: Morgoth's Well.#!"
  underdeep.1128.a: "Rest by the cairn."
  underdeep.1128.a.flavor: "You sit in the lee of the cairn out of the wind and let the company rest."
  underdeep.1128.b: "Wrap it up again."
@@ -1466,25 +1466,25 @@
 
  # 1205: The Pegged Rope
  underdeep.1205.t: "The Pegged Rope"
- underdeep.1205.desc: "Along the wall of the passage ran a rope, stiff with ice, pegged every few paces by some careful hand. It was good rope, though none of them could say how old. They followed it for a time, taking comfort in it, for it spoke of others going this way and meaning to come back. Then it turned, dropping into a shaft in the floor. As they stood over the shaft, the rope went taut and something below pulled on it three times."
+ underdeep.1205.desc: "Along the wall of the passage ran a rope, stiff with ice, pegged every few paces by some careful hand. It was good rope, though none of them could say how old. They followed it for a time, taking comfort in it, for it spoke of others going this way and meaning to come back. Then it turned, dropping into a shaft in the floor. As they stood over the shaft, the rope went taut. A Dwarf in a miner’s hood leaned out from a narrow shelf below and gave the line three sharp tugs. A heavy sack hung from its end."
  underdeep.1205.a: "Leave the rope alone."
  underdeep.1205.a.flavor: "Lifting your hand from the cord, you warn the others away from it."
  underdeep.1205.b: "Haul it up."
  underdeep.1205.b.flavor: "You set your feet, wrap the line around your forearms and drag it hand over hand."
- underdeep.1205.b.success: "A laden sack comes up the rope"
+ underdeep.1205.b.success: "The miner guides the sack past the lip of the shaft"
  underdeep.1205.b.failure: "The rope snaps taut and burns you"
  underdeep.1205.c: "Keep everyone moving and calm."
- underdeep.1205.c.flavor: "Talking over the silence, you usher everyone quickly past the pegs."
+ underdeep.1205.c.flavor: "You wave to the miner and usher the company past the shaft."
  underdeep.1205.c.success: "They pass the rope without a tremor"
  underdeep.1205.c.failure: "Panic ripples along the file"
  underdeep.1205.d: "Pull back three times."
- underdeep.1205.d.flavor: "Gripping the icy line, you return the signal tug for tug."
+ underdeep.1205.d.flavor: "You return the signal. The miner lifts a hand in greeting."
  underdeep.1205.e: "I know how miners mark a way."
  underdeep.1205.e.flavor: "You study the spacing of the pegs and follow their code to a side way."
 
  # 1206: A Civil Question
  underdeep.1206.t: "A Civil Question"
- underdeep.1206.desc: "A lone figure came up the passage without a light, walking as one walks who is tired and nearly home. It stopped short of the torches and asked very civilly whether this was the way to the gate. Then it asked whether the company had news of the king. The voice was hoarse, yet young. But the cloak it wore had been out of fashion for a thousand years. The hem of that cloak did not stir at all."
+ underdeep.1206.desc: "A lone soldier came up the passage without a light, walking as one walks who is tired and nearly home. It stopped short of the torches and asked very civilly whether this was the way to the gate. Then it asked whether the company had news of the king. The voice was hoarse, yet young. But the cloak it wore had been out of fashion for a thousand years. The hem of that cloak did not stir at all."
  underdeep.1206.a: "Point the way and walk on."
  underdeep.1206.a.flavor: "With a gesture back along the passage, you hurry the company past it."
  underdeep.1206.b: "Tell it gently how long it has been."

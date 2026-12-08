@@ -1,0 +1,70 @@
+﻿# Encounter characters remain outside the expedition roster.
+tfw_ud_create_visitor_effect = {
+	create_character = {
+		age = $AGE$
+		culture = $CULTURE$
+		faith = $FAITH$
+		location = root.location
+		dynasty = none
+		trait = $TRAIT$
+		save_scope_as = $SLOT$
+	}
+}
+
+tfw_ud_create_wanderers_effect = {
+	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_wanderers_1 AGE = 38 TRAIT = greedy CULTURE = root.culture FAITH = root.faith }
+	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_wanderers_2 AGE = 27 TRAIT = brave CULTURE = root.culture FAITH = root.faith }
+	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_wanderers_3 AGE = 44 TRAIT = gregarious CULTURE = root.culture FAITH = root.faith }
+	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_wanderers_4 AGE = 32 TRAIT = patient CULTURE = root.culture FAITH = root.faith }
+}
+
+tfw_ud_create_hermit_effect = {
+	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_hermit AGE = 54 TRAIT = reclusive CULTURE = root.culture FAITH = root.faith }
+}
+
+tfw_ud_create_lossoth_effect = {
+	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_lossoth AGE = 33 TRAIT = zealous CULTURE = culture:lossoth FAITH = faith:faith_lossoth }
+}
+
+tfw_ud_create_miner_effect = {
+	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_miner AGE = 85 TRAIT = diligent CULTURE = culture:ironfists FAITH = faith:faith_ironfists }
+}
+
+tfw_ud_create_soldier_effect = {
+	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_soldier AGE = 24 TRAIT = loyal CULTURE = root.culture FAITH = root.faith }
+}
+
+# Character scope. The original attendee remains ud_copy. Never remove the original as cleanup.
+tfw_ud_create_impostor_effect = {
+	create_character = {
+		age = scope:ud_copy.age
+		gender = scope:ud_copy
+		culture = scope:ud_copy.culture
+		faith = scope:ud_copy.faith
+		location = root.location
+		dynasty = none
+		random_traits = no
+		save_scope_as = tfw_ud_impostor
+		after_creation = {
+			copy_inheritable_appearance_from = scope:ud_copy
+			copy_traits = scope:ud_copy
+			change_first_name = { template_character = scope:ud_copy }
+			add_character_flag = tfw_ud_false_companion
+		}
+	}
+	involved_activity = { set_variable = { name = tfw_ud_impostor value = scope:tfw_ud_impostor } }
+}
+
+# Activity scope. Only the counterfeit is disposable.
+tfw_ud_clear_impostor_effect = {
+	if = {
+		limit = { has_variable = tfw_ud_impostor }
+		var:tfw_ud_impostor ?= {
+			if = {
+				limit = { is_alive = yes has_character_flag = tfw_ud_false_companion }
+				silent_disappearance_effect = yes
+			}
+		}
+		remove_variable = tfw_ud_impostor
+	}
+}
