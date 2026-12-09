@@ -1,0 +1,149 @@
+﻿tfw_nixni_crown = {
+	icon = "tfw_nixni_crown.dds"
+	support_type = "tall_pillow"
+	asset = male_headgear_secular_ep1_crown_of_lombardy_artifact_entity
+}
+
+tfw_talanthir_crown = {
+	icon = "tfw_talanthir_crown.dds"
+	support_type = "tall_pillow"
+	asset = male_headgear_secular_ep1_crown_of_lombardy_artifact_entity
+}
+
+tfw_tear_of_yavanna = {
+	icon = "tfw_tear_of_yavanna.dds"
+}
+
+tfw_broken_chain = {
+	icon = "tfw_broken_chain.dds"
+	pedestal = "short"
+	asset = ep1_western_chest_fancy_01_a_entity
+}
+
+tfw_grond = {
+	icon = "tfw_grond.dds"
+}
+
+tfw_rimeglass = {
+	icon = "tfw_rimeglass.dds"
+	pedestal = "tall_pillow"
+	asset = ep1_generic_diamond_massive_01_a_entity
+}
+
+tfw_last_fountain_of_gondolin = {
+	icon = "tfw_last_fountain_of_gondolin.dds"
+}
+
+tfw_anguirel = {
+	icon = "tfw_anguirel.dds"
+}
+
+tfw_hurins_axe = {
+	icon = "tfw_hurins_axe.dds"
+}
+
+tfw_shard_of_angrist = {
+	icon = "tfw_shard_of_angrist.dds"
+}
+
+tfw_fingons_broadsword = {
+	icon = "tfw_fingons_broadsword.dds"
+}
+
+tfw_kirrauko = {
+	icon = "tfw_kirrauko.dds"
+}
+
+tfw_finrods_broadsword = {
+	icon = "tfw_finrods_broadsword.dds"
+}
+
+tfw_ringil = {
+	icon = "tfw_ringil.dds"
+}
+
+tfw_nimrist = {
+	icon = "tfw_nimrist.dds"
+}
+
+tfw_lognor = {
+	icon = "tfw_lognor.dds"
+}
+
+tfw_undamarth = {
+	icon = "tfw_undamarth.dds"
+}
+
+tfw_pedonor = {
+	icon = "tfw_pedonor.dds"
+}
+
+tfw_bragolamarth = {
+	icon = "tfw_bragolamarth.dds"
+}
+
+tfw_urgon = {
+	icon = "tfw_urgon.dds"
+}
+
+tfw_morgoths_iron_crown = {
+	icon = "tfw_morgoths_iron_crown.dds"
+}
+
+tfw_great_helm_of_utumno = {
+	icon = "tfw_great_helm_of_utumno.dds"
+}
+
+tfw_great_spear_of_melkor = {
+	icon = "tfw_great_spear_of_melkor.dds"
+}
+
+tfw_nallagurth = {
+	icon = "tfw_nallagurth.dds"
+}
+
+tfw_burning_blade = {
+	icon = "tfw_burning_blade.dds"
+}
+
+tfw_rauzgnagli = {
+	icon = "tfw_rauzgnagli.dds"
+}
+
+tfw_nazgauga = {
+	icon = "tfw_nazgauga.dds"
+}
+
+tfw_link_of_angainor = {
+	icon = "tfw_link_of_angainor.dds"
+}
+
+tfw_keys_of_angband = {
+	icon = "tfw_keys_of_angband.dds"
+	pedestal = "short"
+	asset = ep1_western_chest_fancy_01_a_entity
+}
+
+tfw_oathstone_of_the_north = {
+	icon = "tfw_oathstone_of_the_north.dds"
+	pedestal = "tall_pillow"
+	asset = ep1_generic_diamond_massive_01_a_entity
+}
+
+tfw_eye_of_utumno = {
+	icon = "tfw_eye_of_utumno.dds"
+	pedestal = "tall_pillow"
+	asset = ep1_generic_diamond_massive_01_a_entity
+}
+
+tfw_unlight_gem = {
+	icon = "tfw_unlight_gem.dds"
+	pedestal = "tall_pillow"
+	asset = ep1_generic_diamond_massive_01_a_entity
+}
+
+tfw_fragment_of_illuin = {
+	icon = "tfw_fragment_of_illuin.dds"
+	pedestal = "tall_pillow"
+	asset = ep1_generic_diamond_massive_01_a_entity
+}
