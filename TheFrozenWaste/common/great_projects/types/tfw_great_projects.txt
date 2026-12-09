@@ -887,7 +887,15 @@ tfw_angband_cleansing = {
 	is_location_valid = { scope:province = { this = title:c_thangorodrim_3.title_province } }
 	is_shown = { tfw_cleansing_regional_ruler = yes NOT = { global_var:tfw_angband_cleansed = 1 } }
 	can_start_planning = {
-		tfw_cleansing_regional_ruler = yes
+		any_held_title = {
+			tier = tier_county
+			title_province = {
+				OR = {
+					geographical_region = middleearth_forodwaith_angband
+					geographical_region = middleearth_forodwaith_tol_engrin
+				}
+			}
+		}
 		tfw_angband_ready = yes
 		NOT = { global_var:tfw_angband_cleansed = 1 }
 	}
@@ -989,7 +997,12 @@ tfw_frostwood_cleansing = {
 	is_location_valid = { scope:province = { this = title:c_frostwood_14.title_province } }
 	is_shown = { tfw_cleansing_regional_ruler = yes NOT = { global_var:tfw_frostwood_cleansed = 1 } }
 	can_start_planning = {
-		tfw_cleansing_regional_ruler = yes
+		any_held_title = {
+			tier = tier_county
+			title_province = {
+				geographical_region = middleearth_forodwaith_rhuvorodwaith_frostwood
+			}
+		}
 		tfw_frostwood_ready = yes
 		NOT = { global_var:tfw_frostwood_cleansed = 1 }
 	}
