@@ -1966,6 +1966,546 @@ tfw_restoration_convert_province = {
         set_variable = { name = tfw_restore_tree_flet value = 7 }
     }
     if = {
+        limit = { has_building = scriptorium_01 var:tfw_restore_elven_library < 1 }
+        set_variable = { name = tfw_restore_elven_library value = 1 }
+    }
+    if = {
+        limit = { has_building = scriptorium_02 var:tfw_restore_elven_library < 2 }
+        set_variable = { name = tfw_restore_elven_library value = 2 }
+    }
+    if = {
+        limit = { has_building = scriptorium_03 var:tfw_restore_elven_library < 3 }
+        set_variable = { name = tfw_restore_elven_library value = 3 }
+    }
+    if = {
+        limit = { has_building = scriptorium_04 var:tfw_restore_elven_library < 4 }
+        set_variable = { name = tfw_restore_elven_library value = 4 }
+    }
+    if = {
+        limit = { has_building = scriptorium_05 var:tfw_restore_elven_library < 5 }
+        set_variable = { name = tfw_restore_elven_library value = 5 }
+    }
+    if = {
+        limit = { has_building = scriptorium_06 var:tfw_restore_elven_library < 5 }
+        set_variable = { name = tfw_restore_elven_library value = 5 }
+    }
+    if = {
+        limit = { has_building = scriptorium_07 var:tfw_restore_elven_library < 5 }
+        set_variable = { name = tfw_restore_elven_library value = 5 }
+    }
+    if = {
+        limit = { has_building = scriptorium_08 var:tfw_restore_elven_library < 5 }
+        set_variable = { name = tfw_restore_elven_library value = 5 }
+    }
+    if = {
+        limit = { has_building = monastic_schools_01 var:tfw_restore_elven_library < 1 }
+        set_variable = { name = tfw_restore_elven_library value = 1 }
+    }
+    if = {
+        limit = { has_building = monastic_schools_02 var:tfw_restore_elven_library < 2 }
+        set_variable = { name = tfw_restore_elven_library value = 2 }
+    }
+    if = {
+        limit = { has_building = monastic_schools_03 var:tfw_restore_elven_library < 3 }
+        set_variable = { name = tfw_restore_elven_library value = 3 }
+    }
+    if = {
+        limit = { has_building = monastic_schools_04 var:tfw_restore_elven_library < 4 }
+        set_variable = { name = tfw_restore_elven_library value = 4 }
+    }
+    if = {
+        limit = { has_building = monastic_schools_05 var:tfw_restore_elven_library < 5 }
+        set_variable = { name = tfw_restore_elven_library value = 5 }
+    }
+    if = {
+        limit = { has_building = monastic_schools_06 var:tfw_restore_elven_library < 5 }
+        set_variable = { name = tfw_restore_elven_library value = 5 }
+    }
+    if = {
+        limit = { has_building = monastic_schools_07 var:tfw_restore_elven_library < 5 }
+        set_variable = { name = tfw_restore_elven_library value = 5 }
+    }
+    if = {
+        limit = { has_building = monastic_schools_08 var:tfw_restore_elven_library < 5 }
+        set_variable = { name = tfw_restore_elven_library value = 5 }
+    }
+    if = {
+        limit = { has_building = examination_hall_01 var:tfw_restore_elven_library < 1 }
+        set_variable = { name = tfw_restore_elven_library value = 1 }
+    }
+    if = {
+        limit = { has_building = examination_hall_02 var:tfw_restore_elven_library < 2 }
+        set_variable = { name = tfw_restore_elven_library value = 2 }
+    }
+    if = {
+        limit = { has_building = examination_hall_03 var:tfw_restore_elven_library < 3 }
+        set_variable = { name = tfw_restore_elven_library value = 3 }
+    }
+    if = {
+        limit = { has_building = dwarven_grand_library_01 var:tfw_restore_elven_library < 1 }
+        set_variable = { name = tfw_restore_elven_library value = 1 }
+    }
+    if = {
+        limit = { has_building = dwarven_grand_library_02 var:tfw_restore_elven_library < 2 }
+        set_variable = { name = tfw_restore_elven_library value = 2 }
+    }
+    if = {
+        limit = { has_building = dwarven_grand_library_03 var:tfw_restore_elven_library < 3 }
+        set_variable = { name = tfw_restore_elven_library value = 3 }
+    }
+    if = {
+        limit = { has_building = megalith_01 var:tfw_restore_elven_sanctuary < 1 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
+    }
+    if = {
+        limit = { has_building = megalith_02 var:tfw_restore_elven_sanctuary < 2 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
+    }
+    if = {
+        limit = { has_building = megalith_03 var:tfw_restore_elven_sanctuary < 3 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
+    }
+    if = {
+        limit = { has_building = megalith_04 var:tfw_restore_elven_sanctuary < 4 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 4 }
+    }
+    if = {
+        limit = { has_building = megalith_05 var:tfw_restore_elven_sanctuary < 5 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
+    }
+    if = {
+        limit = { has_building = megalith_06 var:tfw_restore_elven_sanctuary < 5 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
+    }
+    if = {
+        limit = { has_building = megalith_07 var:tfw_restore_elven_sanctuary < 5 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
+    }
+    if = {
+        limit = { has_building = megalith_08 var:tfw_restore_elven_sanctuary < 5 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
+    }
+    if = {
+        limit = { has_building = breweries_01 var:tfw_restore_elven_sanctuary < 1 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
+    }
+    if = {
+        limit = { has_building = breweries_02 var:tfw_restore_elven_sanctuary < 2 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
+    }
+    if = {
+        limit = { has_building = breweries_03 var:tfw_restore_elven_sanctuary < 3 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
+    }
+    if = {
+        limit = { has_building = breweries_04 var:tfw_restore_elven_sanctuary < 4 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 4 }
+    }
+    if = {
+        limit = { has_building = breweries_05 var:tfw_restore_elven_sanctuary < 5 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
+    }
+    if = {
+        limit = { has_building = breweries_06 var:tfw_restore_elven_sanctuary < 5 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
+    }
+    if = {
+        limit = { has_building = breweries_07 var:tfw_restore_elven_sanctuary < 5 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
+    }
+    if = {
+        limit = { has_building = breweries_08 var:tfw_restore_elven_sanctuary < 5 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
+    }
+    if = {
+        limit = { has_building = water_temples_01 var:tfw_restore_elven_sanctuary < 1 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
+    }
+    if = {
+        limit = { has_building = water_temples_02 var:tfw_restore_elven_sanctuary < 2 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
+    }
+    if = {
+        limit = { has_building = water_temples_03 var:tfw_restore_elven_sanctuary < 3 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
+    }
+    if = {
+        limit = { has_building = water_temples_04 var:tfw_restore_elven_sanctuary < 4 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 4 }
+    }
+    if = {
+        limit = { has_building = wantilan_01 var:tfw_restore_elven_sanctuary < 1 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
+    }
+    if = {
+        limit = { has_building = wantilan_02 var:tfw_restore_elven_sanctuary < 2 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
+    }
+    if = {
+        limit = { has_building = wantilan_03 var:tfw_restore_elven_sanctuary < 3 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
+    }
+    if = {
+        limit = { has_building = wantilan_04 var:tfw_restore_elven_sanctuary < 4 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 4 }
+    }
+    if = {
+        limit = { has_building = tower_of_silence_01 var:tfw_restore_elven_sanctuary < 1 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
+    }
+    if = {
+        limit = { has_building = charnel_grounds_01 var:tfw_restore_elven_sanctuary < 1 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
+    }
+    if = {
+        limit = { has_building = charnel_grounds_02 var:tfw_restore_elven_sanctuary < 2 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
+    }
+    if = {
+        limit = { has_building = charnel_grounds_03 var:tfw_restore_elven_sanctuary < 3 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
+    }
+    if = {
+        limit = { has_building = burial_site_01 var:tfw_restore_elven_sanctuary < 1 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
+    }
+    if = {
+        limit = { has_building = burial_site_02 var:tfw_restore_elven_sanctuary < 2 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
+    }
+    if = {
+        limit = { has_building = burial_site_03 var:tfw_restore_elven_sanctuary < 3 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
+    }
+    if = {
+        limit = { has_building = great_megalith_01 var:tfw_restore_elven_sanctuary < 1 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
+    }
+    if = {
+        limit = { has_building = liquor_stills_01 var:tfw_restore_elven_sanctuary < 1 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
+    }
+    if = {
+        limit = { has_building = liquor_stills_02 var:tfw_restore_elven_sanctuary < 2 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
+    }
+    if = {
+        limit = { has_building = liquor_stills_03 var:tfw_restore_elven_sanctuary < 3 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
+    }
+    if = {
+        limit = { has_building = orc_barracks_01 var:tfw_restore_elven_mustering_grounds < 1 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
+    }
+    if = {
+        limit = { has_building = orc_barracks_02 var:tfw_restore_elven_mustering_grounds < 2 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
+    }
+    if = {
+        limit = { has_building = orc_barracks_03 var:tfw_restore_elven_mustering_grounds < 3 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
+    }
+    if = {
+        limit = { has_building = proving_ground_01 var:tfw_restore_elven_mustering_grounds < 1 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
+    }
+    if = {
+        limit = { has_building = proving_ground_02 var:tfw_restore_elven_mustering_grounds < 2 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
+    }
+    if = {
+        limit = { has_building = proving_ground_03 var:tfw_restore_elven_mustering_grounds < 3 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
+    }
+    if = {
+        limit = { has_building = heavy_armoury_01 var:tfw_restore_elven_mustering_grounds < 1 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
+    }
+    if = {
+        limit = { has_building = heavy_armoury_02 var:tfw_restore_elven_mustering_grounds < 2 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
+    }
+    if = {
+        limit = { has_building = heavy_armoury_03 var:tfw_restore_elven_mustering_grounds < 3 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
+    }
+    if = {
+        limit = { has_building = snaga_warrens_01 var:tfw_restore_elven_mustering_grounds < 1 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
+    }
+    if = {
+        limit = { has_building = snaga_warrens_02 var:tfw_restore_elven_mustering_grounds < 2 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
+    }
+    if = {
+        limit = { has_building = snaga_warrens_03 var:tfw_restore_elven_mustering_grounds < 3 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
+    }
+    if = {
+        limit = { has_building = military_academy_01 var:tfw_restore_elven_mustering_grounds < 1 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
+    }
+    if = {
+        limit = { has_building = military_academy_02 var:tfw_restore_elven_mustering_grounds < 2 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
+    }
+    if = {
+        limit = { has_building = military_academy_03 var:tfw_restore_elven_mustering_grounds < 3 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
+    }
+    if = {
+        limit = { has_building = royal_armory_01 var:tfw_restore_elven_mustering_grounds < 1 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
+    }
+    if = {
+        limit = { has_building = royal_armory_02 var:tfw_restore_elven_mustering_grounds < 2 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
+    }
+    if = {
+        limit = { has_building = royal_armory_03 var:tfw_restore_elven_mustering_grounds < 3 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
+    }
+    if = {
+        limit = { has_building = jousting_lists_01 var:tfw_restore_elven_mustering_grounds < 1 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
+    }
+    if = {
+        limit = { has_building = jousting_lists_02 var:tfw_restore_elven_mustering_grounds < 2 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
+    }
+    if = {
+        limit = { has_building = jousting_lists_03 var:tfw_restore_elven_mustering_grounds < 3 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
+    }
+    if = {
+        limit = { has_building = archery_ranges_01 var:tfw_restore_elven_mustering_grounds < 1 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
+    }
+    if = {
+        limit = { has_building = archery_ranges_02 var:tfw_restore_elven_mustering_grounds < 2 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
+    }
+    if = {
+        limit = { has_building = archery_ranges_03 var:tfw_restore_elven_mustering_grounds < 3 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
+    }
+    if = {
+        limit = { has_building = military_specialization_01 var:tfw_restore_elven_mustering_grounds < 1 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
+    }
+    if = {
+        limit = { has_building = military_specialization_02 var:tfw_restore_elven_mustering_grounds < 2 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
+    }
+    if = {
+        limit = { has_building = military_specialization_03 var:tfw_restore_elven_mustering_grounds < 3 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
+    }
+    if = {
+        limit = { has_building = dwarven_kings_armory_military_01 var:tfw_restore_elven_mustering_grounds < 1 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
+    }
+    if = {
+        limit = { has_building = dwarven_kings_armory_military_02 var:tfw_restore_elven_mustering_grounds < 2 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
+    }
+    if = {
+        limit = { has_building = dwarven_kings_armory_military_03 var:tfw_restore_elven_mustering_grounds < 3 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
+    }
+    if = {
+        limit = { has_building = loot_houses_01 var:tfw_restore_elven_guild < 1 }
+        set_variable = { name = tfw_restore_elven_guild value = 1 }
+    }
+    if = {
+        limit = { has_building = loot_houses_02 var:tfw_restore_elven_guild < 2 }
+        set_variable = { name = tfw_restore_elven_guild value = 2 }
+    }
+    if = {
+        limit = { has_building = loot_houses_03 var:tfw_restore_elven_guild < 3 }
+        set_variable = { name = tfw_restore_elven_guild value = 3 }
+    }
+    if = {
+        limit = { has_building = tax_assessor_01 var:tfw_restore_elven_guild < 1 }
+        set_variable = { name = tfw_restore_elven_guild value = 1 }
+    }
+    if = {
+        limit = { has_building = tax_assessor_02 var:tfw_restore_elven_guild < 2 }
+        set_variable = { name = tfw_restore_elven_guild value = 2 }
+    }
+    if = {
+        limit = { has_building = tax_assessor_03 var:tfw_restore_elven_guild < 3 }
+        set_variable = { name = tfw_restore_elven_guild value = 3 }
+    }
+    if = {
+        limit = { has_building = economic_specialization_01 var:tfw_restore_elven_guild < 1 }
+        set_variable = { name = tfw_restore_elven_guild value = 1 }
+    }
+    if = {
+        limit = { has_building = economic_specialization_02 var:tfw_restore_elven_guild < 2 }
+        set_variable = { name = tfw_restore_elven_guild value = 2 }
+    }
+    if = {
+        limit = { has_building = economic_specialization_03 var:tfw_restore_elven_guild < 3 }
+        set_variable = { name = tfw_restore_elven_guild value = 3 }
+    }
+    if = {
+        limit = { has_building = dwarven_bank_economic_01 var:tfw_restore_elven_guild < 1 }
+        set_variable = { name = tfw_restore_elven_guild value = 1 }
+    }
+    if = {
+        limit = { has_building = dwarven_bank_economic_02 var:tfw_restore_elven_guild < 2 }
+        set_variable = { name = tfw_restore_elven_guild value = 2 }
+    }
+    if = {
+        limit = { has_building = dwarven_bank_economic_03 var:tfw_restore_elven_guild < 3 }
+        set_variable = { name = tfw_restore_elven_guild value = 3 }
+    }
+    if = {
+        limit = { has_building = glory_specialization_01 var:tfw_restore_elven_embassy < 1 }
+        set_variable = { name = tfw_restore_elven_embassy value = 1 }
+    }
+    if = {
+        limit = { has_building = glory_specialization_02 var:tfw_restore_elven_embassy < 2 }
+        set_variable = { name = tfw_restore_elven_embassy value = 2 }
+    }
+    if = {
+        limit = { has_building = glory_specialization_03 var:tfw_restore_elven_embassy < 3 }
+        set_variable = { name = tfw_restore_elven_embassy value = 3 }
+    }
+    if = {
+        limit = { has_building = leisure_palace_01 var:tfw_restore_elven_embassy < 1 }
+        set_variable = { name = tfw_restore_elven_embassy value = 1 }
+    }
+    if = {
+        limit = { has_building = leisure_palace_02 var:tfw_restore_elven_embassy < 2 }
+        set_variable = { name = tfw_restore_elven_embassy value = 2 }
+    }
+    if = {
+        limit = { has_building = leisure_palace_03 var:tfw_restore_elven_embassy < 3 }
+        set_variable = { name = tfw_restore_elven_embassy value = 3 }
+    }
+    if = {
+        limit = { has_building = royal_garden_01 var:tfw_restore_elven_embassy < 1 }
+        set_variable = { name = tfw_restore_elven_embassy value = 1 }
+    }
+    if = {
+        limit = { has_building = royal_garden_02 var:tfw_restore_elven_embassy < 2 }
+        set_variable = { name = tfw_restore_elven_embassy value = 2 }
+    }
+    if = {
+        limit = { has_building = royal_garden_03 var:tfw_restore_elven_embassy < 3 }
+        set_variable = { name = tfw_restore_elven_embassy value = 3 }
+    }
+    if = {
+        limit = { has_building = royal_forest_01 var:tfw_restore_elven_embassy < 1 }
+        set_variable = { name = tfw_restore_elven_embassy value = 1 }
+    }
+    if = {
+        limit = { has_building = royal_forest_02 var:tfw_restore_elven_embassy < 2 }
+        set_variable = { name = tfw_restore_elven_embassy value = 2 }
+    }
+    if = {
+        limit = { has_building = royal_forest_03 var:tfw_restore_elven_embassy < 3 }
+        set_variable = { name = tfw_restore_elven_embassy value = 3 }
+    }
+    if = {
+        limit = { has_building = capital_bureau_01 var:tfw_restore_elven_embassy < 1 }
+        set_variable = { name = tfw_restore_elven_embassy value = 1 }
+    }
+    if = {
+        limit = { has_building = royal_pavilion_01 var:tfw_restore_elven_embassy < 1 }
+        set_variable = { name = tfw_restore_elven_embassy value = 1 }
+    }
+    if = {
+        limit = { has_building = mead_hall_01 var:tfw_restore_elven_embassy < 1 }
+        set_variable = { name = tfw_restore_elven_embassy value = 1 }
+    }
+    if = {
+        limit = { has_building = mead_hall_02 var:tfw_restore_elven_embassy < 2 }
+        set_variable = { name = tfw_restore_elven_embassy value = 2 }
+    }
+    if = {
+        limit = { has_building = mead_hall_03 var:tfw_restore_elven_embassy < 3 }
+        set_variable = { name = tfw_restore_elven_embassy value = 3 }
+    }
+    if = {
+        limit = { has_building = mead_hall_04 var:tfw_restore_elven_embassy < 4 }
+        set_variable = { name = tfw_restore_elven_embassy value = 4 }
+    }
+    if = {
+        limit = { has_building = hospices_01 var:tfw_restore_elven_sanctuary < 1 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
+    }
+    if = {
+        limit = { has_building = hospices_02 var:tfw_restore_elven_sanctuary < 2 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
+    }
+    if = {
+        limit = { has_building = hospices_03 var:tfw_restore_elven_sanctuary < 3 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
+    }
+    if = {
+        limit = { has_building = hospices_04 var:tfw_restore_elven_sanctuary < 4 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 4 }
+    }
+    if = {
+        limit = { has_building = hospices_05 var:tfw_restore_elven_sanctuary < 5 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
+    }
+    if = {
+        limit = { has_building = hospices_06 var:tfw_restore_elven_sanctuary < 5 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
+    }
+    if = {
+        limit = { has_building = hospices_07 var:tfw_restore_elven_sanctuary < 5 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
+    }
+    if = {
+        limit = { has_building = hospices_08 var:tfw_restore_elven_sanctuary < 5 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
+    }
+    if = {
+        limit = { has_building = citadel_shrine_01 var:tfw_restore_elven_sanctuary < 1 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
+    }
+    if = {
+        limit = { has_building = sacred_pool_01 var:tfw_restore_elven_sanctuary < 1 }
+        set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
+    }
+    if = {
+        limit = { has_building = dwarven_mustering_grounds_01 var:tfw_restore_elven_mustering_grounds < 1 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
+    }
+    if = {
+        limit = { has_building = dwarven_mustering_grounds_02 var:tfw_restore_elven_mustering_grounds < 2 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
+    }
+    if = {
+        limit = { has_building = dwarven_mustering_grounds_03 var:tfw_restore_elven_mustering_grounds < 3 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
+    }
+    if = {
+        limit = { has_building = dwarven_mustering_grounds_04 var:tfw_restore_elven_mustering_grounds < 4 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 4 }
+    }
+    if = {
+        limit = { has_building = dwarven_mustering_grounds_05 var:tfw_restore_elven_mustering_grounds < 5 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 5 }
+    }
+    if = {
+        limit = { has_building = dwarven_mustering_grounds_06 var:tfw_restore_elven_mustering_grounds < 5 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 5 }
+    }
+    if = {
+        limit = { has_building = local_militia_01 var:tfw_restore_elven_mustering_grounds < 1 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
+    }
+    if = {
+        limit = { has_building = tribal_local_militia_01 var:tfw_restore_elven_mustering_grounds < 1 }
+        set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
+    }
+    if = {
         limit = { terrain = halls }
         if = {
             limit = { has_building = slave_farms_01 var:tfw_restore_elven_cavern_gardens < 1 }
@@ -4432,402 +4972,6 @@ tfw_restoration_convert_province = {
             set_variable = { name = tfw_restore_elven_deep_markets value = 7 }
         }
         if = {
-            limit = { has_building = scriptorium_01 var:tfw_restore_elven_library < 1 }
-            set_variable = { name = tfw_restore_elven_library value = 1 }
-        }
-        if = {
-            limit = { has_building = scriptorium_02 var:tfw_restore_elven_library < 2 }
-            set_variable = { name = tfw_restore_elven_library value = 2 }
-        }
-        if = {
-            limit = { has_building = scriptorium_03 var:tfw_restore_elven_library < 3 }
-            set_variable = { name = tfw_restore_elven_library value = 3 }
-        }
-        if = {
-            limit = { has_building = scriptorium_04 var:tfw_restore_elven_library < 4 }
-            set_variable = { name = tfw_restore_elven_library value = 4 }
-        }
-        if = {
-            limit = { has_building = scriptorium_05 var:tfw_restore_elven_library < 5 }
-            set_variable = { name = tfw_restore_elven_library value = 5 }
-        }
-        if = {
-            limit = { has_building = scriptorium_06 var:tfw_restore_elven_library < 5 }
-            set_variable = { name = tfw_restore_elven_library value = 5 }
-        }
-        if = {
-            limit = { has_building = scriptorium_07 var:tfw_restore_elven_library < 5 }
-            set_variable = { name = tfw_restore_elven_library value = 5 }
-        }
-        if = {
-            limit = { has_building = scriptorium_08 var:tfw_restore_elven_library < 5 }
-            set_variable = { name = tfw_restore_elven_library value = 5 }
-        }
-        if = {
-            limit = { has_building = monastic_schools_01 var:tfw_restore_elven_library < 1 }
-            set_variable = { name = tfw_restore_elven_library value = 1 }
-        }
-        if = {
-            limit = { has_building = monastic_schools_02 var:tfw_restore_elven_library < 2 }
-            set_variable = { name = tfw_restore_elven_library value = 2 }
-        }
-        if = {
-            limit = { has_building = monastic_schools_03 var:tfw_restore_elven_library < 3 }
-            set_variable = { name = tfw_restore_elven_library value = 3 }
-        }
-        if = {
-            limit = { has_building = monastic_schools_04 var:tfw_restore_elven_library < 4 }
-            set_variable = { name = tfw_restore_elven_library value = 4 }
-        }
-        if = {
-            limit = { has_building = monastic_schools_05 var:tfw_restore_elven_library < 5 }
-            set_variable = { name = tfw_restore_elven_library value = 5 }
-        }
-        if = {
-            limit = { has_building = monastic_schools_06 var:tfw_restore_elven_library < 5 }
-            set_variable = { name = tfw_restore_elven_library value = 5 }
-        }
-        if = {
-            limit = { has_building = monastic_schools_07 var:tfw_restore_elven_library < 5 }
-            set_variable = { name = tfw_restore_elven_library value = 5 }
-        }
-        if = {
-            limit = { has_building = monastic_schools_08 var:tfw_restore_elven_library < 5 }
-            set_variable = { name = tfw_restore_elven_library value = 5 }
-        }
-        if = {
-            limit = { has_building = examination_hall_01 var:tfw_restore_elven_library < 1 }
-            set_variable = { name = tfw_restore_elven_library value = 1 }
-        }
-        if = {
-            limit = { has_building = examination_hall_02 var:tfw_restore_elven_library < 2 }
-            set_variable = { name = tfw_restore_elven_library value = 2 }
-        }
-        if = {
-            limit = { has_building = examination_hall_03 var:tfw_restore_elven_library < 3 }
-            set_variable = { name = tfw_restore_elven_library value = 3 }
-        }
-        if = {
-            limit = { has_building = dwarven_grand_library_01 var:tfw_restore_elven_library < 1 }
-            set_variable = { name = tfw_restore_elven_library value = 1 }
-        }
-        if = {
-            limit = { has_building = dwarven_grand_library_02 var:tfw_restore_elven_library < 2 }
-            set_variable = { name = tfw_restore_elven_library value = 2 }
-        }
-        if = {
-            limit = { has_building = dwarven_grand_library_03 var:tfw_restore_elven_library < 3 }
-            set_variable = { name = tfw_restore_elven_library value = 3 }
-        }
-        if = {
-            limit = { has_building = megalith_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = megalith_02 var:tfw_restore_elven_sanctuary < 2 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
-        }
-        if = {
-            limit = { has_building = megalith_03 var:tfw_restore_elven_sanctuary < 3 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
-        }
-        if = {
-            limit = { has_building = megalith_04 var:tfw_restore_elven_sanctuary < 4 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 4 }
-        }
-        if = {
-            limit = { has_building = megalith_05 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = megalith_06 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = megalith_07 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = megalith_08 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = breweries_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = breweries_02 var:tfw_restore_elven_sanctuary < 2 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
-        }
-        if = {
-            limit = { has_building = breweries_03 var:tfw_restore_elven_sanctuary < 3 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
-        }
-        if = {
-            limit = { has_building = breweries_04 var:tfw_restore_elven_sanctuary < 4 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 4 }
-        }
-        if = {
-            limit = { has_building = breweries_05 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = breweries_06 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = breweries_07 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = breweries_08 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = water_temples_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = water_temples_02 var:tfw_restore_elven_sanctuary < 2 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
-        }
-        if = {
-            limit = { has_building = water_temples_03 var:tfw_restore_elven_sanctuary < 3 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
-        }
-        if = {
-            limit = { has_building = water_temples_04 var:tfw_restore_elven_sanctuary < 4 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 4 }
-        }
-        if = {
-            limit = { has_building = wantilan_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = wantilan_02 var:tfw_restore_elven_sanctuary < 2 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
-        }
-        if = {
-            limit = { has_building = wantilan_03 var:tfw_restore_elven_sanctuary < 3 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
-        }
-        if = {
-            limit = { has_building = wantilan_04 var:tfw_restore_elven_sanctuary < 4 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 4 }
-        }
-        if = {
-            limit = { has_building = tower_of_silence_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = charnel_grounds_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = charnel_grounds_02 var:tfw_restore_elven_sanctuary < 2 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
-        }
-        if = {
-            limit = { has_building = charnel_grounds_03 var:tfw_restore_elven_sanctuary < 3 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
-        }
-        if = {
-            limit = { has_building = burial_site_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = burial_site_02 var:tfw_restore_elven_sanctuary < 2 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
-        }
-        if = {
-            limit = { has_building = burial_site_03 var:tfw_restore_elven_sanctuary < 3 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
-        }
-        if = {
-            limit = { has_building = great_megalith_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = liquor_stills_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = liquor_stills_02 var:tfw_restore_elven_sanctuary < 2 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
-        }
-        if = {
-            limit = { has_building = liquor_stills_03 var:tfw_restore_elven_sanctuary < 3 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
-        }
-        if = {
-            limit = { has_building = orc_barracks_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = orc_barracks_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = orc_barracks_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = proving_ground_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = proving_ground_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = proving_ground_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = heavy_armoury_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = heavy_armoury_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = heavy_armoury_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = snaga_warrens_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = snaga_warrens_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = snaga_warrens_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = military_academy_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = military_academy_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = military_academy_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = royal_armory_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = royal_armory_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = royal_armory_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = jousting_lists_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = jousting_lists_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = jousting_lists_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = archery_ranges_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = archery_ranges_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = archery_ranges_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = military_specialization_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = military_specialization_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = military_specialization_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = dwarven_kings_armory_military_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = dwarven_kings_armory_military_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = dwarven_kings_armory_military_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = loot_houses_01 var:tfw_restore_elven_guild < 1 }
-            set_variable = { name = tfw_restore_elven_guild value = 1 }
-        }
-        if = {
-            limit = { has_building = loot_houses_02 var:tfw_restore_elven_guild < 2 }
-            set_variable = { name = tfw_restore_elven_guild value = 2 }
-        }
-        if = {
-            limit = { has_building = loot_houses_03 var:tfw_restore_elven_guild < 3 }
-            set_variable = { name = tfw_restore_elven_guild value = 3 }
-        }
-        if = {
-            limit = { has_building = tax_assessor_01 var:tfw_restore_elven_guild < 1 }
-            set_variable = { name = tfw_restore_elven_guild value = 1 }
-        }
-        if = {
-            limit = { has_building = tax_assessor_02 var:tfw_restore_elven_guild < 2 }
-            set_variable = { name = tfw_restore_elven_guild value = 2 }
-        }
-        if = {
-            limit = { has_building = tax_assessor_03 var:tfw_restore_elven_guild < 3 }
-            set_variable = { name = tfw_restore_elven_guild value = 3 }
-        }
-        if = {
-            limit = { has_building = economic_specialization_01 var:tfw_restore_elven_guild < 1 }
-            set_variable = { name = tfw_restore_elven_guild value = 1 }
-        }
-        if = {
-            limit = { has_building = economic_specialization_02 var:tfw_restore_elven_guild < 2 }
-            set_variable = { name = tfw_restore_elven_guild value = 2 }
-        }
-        if = {
-            limit = { has_building = economic_specialization_03 var:tfw_restore_elven_guild < 3 }
-            set_variable = { name = tfw_restore_elven_guild value = 3 }
-        }
-        if = {
-            limit = { has_building = dwarven_bank_economic_01 var:tfw_restore_elven_guild < 1 }
-            set_variable = { name = tfw_restore_elven_guild value = 1 }
-        }
-        if = {
-            limit = { has_building = dwarven_bank_economic_02 var:tfw_restore_elven_guild < 2 }
-            set_variable = { name = tfw_restore_elven_guild value = 2 }
-        }
-        if = {
-            limit = { has_building = dwarven_bank_economic_03 var:tfw_restore_elven_guild < 3 }
-            set_variable = { name = tfw_restore_elven_guild value = 3 }
-        }
-        if = {
             limit = { has_building = experimental_workshop_01 var:tfw_restore_elven_deep_forges < 1 }
             set_variable = { name = tfw_restore_elven_deep_forges value = 1 }
         }
@@ -4900,118 +5044,6 @@ tfw_restoration_convert_province = {
             set_variable = { name = tfw_restore_elven_warded_passages value = 3 }
         }
         if = {
-            limit = { has_building = glory_specialization_01 var:tfw_restore_elven_embassy < 1 }
-            set_variable = { name = tfw_restore_elven_embassy value = 1 }
-        }
-        if = {
-            limit = { has_building = glory_specialization_02 var:tfw_restore_elven_embassy < 2 }
-            set_variable = { name = tfw_restore_elven_embassy value = 2 }
-        }
-        if = {
-            limit = { has_building = glory_specialization_03 var:tfw_restore_elven_embassy < 3 }
-            set_variable = { name = tfw_restore_elven_embassy value = 3 }
-        }
-        if = {
-            limit = { has_building = leisure_palace_01 var:tfw_restore_elven_embassy < 1 }
-            set_variable = { name = tfw_restore_elven_embassy value = 1 }
-        }
-        if = {
-            limit = { has_building = leisure_palace_02 var:tfw_restore_elven_embassy < 2 }
-            set_variable = { name = tfw_restore_elven_embassy value = 2 }
-        }
-        if = {
-            limit = { has_building = leisure_palace_03 var:tfw_restore_elven_embassy < 3 }
-            set_variable = { name = tfw_restore_elven_embassy value = 3 }
-        }
-        if = {
-            limit = { has_building = royal_garden_01 var:tfw_restore_elven_embassy < 1 }
-            set_variable = { name = tfw_restore_elven_embassy value = 1 }
-        }
-        if = {
-            limit = { has_building = royal_garden_02 var:tfw_restore_elven_embassy < 2 }
-            set_variable = { name = tfw_restore_elven_embassy value = 2 }
-        }
-        if = {
-            limit = { has_building = royal_garden_03 var:tfw_restore_elven_embassy < 3 }
-            set_variable = { name = tfw_restore_elven_embassy value = 3 }
-        }
-        if = {
-            limit = { has_building = royal_forest_01 var:tfw_restore_elven_embassy < 1 }
-            set_variable = { name = tfw_restore_elven_embassy value = 1 }
-        }
-        if = {
-            limit = { has_building = royal_forest_02 var:tfw_restore_elven_embassy < 2 }
-            set_variable = { name = tfw_restore_elven_embassy value = 2 }
-        }
-        if = {
-            limit = { has_building = royal_forest_03 var:tfw_restore_elven_embassy < 3 }
-            set_variable = { name = tfw_restore_elven_embassy value = 3 }
-        }
-        if = {
-            limit = { has_building = capital_bureau_01 var:tfw_restore_elven_embassy < 1 }
-            set_variable = { name = tfw_restore_elven_embassy value = 1 }
-        }
-        if = {
-            limit = { has_building = royal_pavilion_01 var:tfw_restore_elven_embassy < 1 }
-            set_variable = { name = tfw_restore_elven_embassy value = 1 }
-        }
-        if = {
-            limit = { has_building = mead_hall_01 var:tfw_restore_elven_embassy < 1 }
-            set_variable = { name = tfw_restore_elven_embassy value = 1 }
-        }
-        if = {
-            limit = { has_building = mead_hall_02 var:tfw_restore_elven_embassy < 2 }
-            set_variable = { name = tfw_restore_elven_embassy value = 2 }
-        }
-        if = {
-            limit = { has_building = mead_hall_03 var:tfw_restore_elven_embassy < 3 }
-            set_variable = { name = tfw_restore_elven_embassy value = 3 }
-        }
-        if = {
-            limit = { has_building = mead_hall_04 var:tfw_restore_elven_embassy < 4 }
-            set_variable = { name = tfw_restore_elven_embassy value = 4 }
-        }
-        if = {
-            limit = { has_building = hospices_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = hospices_02 var:tfw_restore_elven_sanctuary < 2 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
-        }
-        if = {
-            limit = { has_building = hospices_03 var:tfw_restore_elven_sanctuary < 3 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
-        }
-        if = {
-            limit = { has_building = hospices_04 var:tfw_restore_elven_sanctuary < 4 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 4 }
-        }
-        if = {
-            limit = { has_building = hospices_05 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = hospices_06 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = hospices_07 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = hospices_08 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = citadel_shrine_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = sacred_pool_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
             limit = { has_building = vineyards_01 var:tfw_restore_elven_cavern_gardens < 1 }
             set_variable = { name = tfw_restore_elven_cavern_gardens value = 1 }
         }
@@ -5070,38 +5102,6 @@ tfw_restoration_convert_province = {
         if = {
             limit = { has_building = courier_stables_01 var:tfw_restore_elven_subterranean_barracks < 1 }
             set_variable = { name = tfw_restore_elven_subterranean_barracks value = 1 }
-        }
-        if = {
-            limit = { has_building = dwarven_mustering_grounds_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = dwarven_mustering_grounds_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = dwarven_mustering_grounds_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = dwarven_mustering_grounds_04 var:tfw_restore_elven_mustering_grounds < 4 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 4 }
-        }
-        if = {
-            limit = { has_building = dwarven_mustering_grounds_05 var:tfw_restore_elven_mustering_grounds < 5 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 5 }
-        }
-        if = {
-            limit = { has_building = dwarven_mustering_grounds_06 var:tfw_restore_elven_mustering_grounds < 5 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 5 }
-        }
-        if = {
-            limit = { has_building = local_militia_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = tribal_local_militia_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
         }
         if = {
             limit = { has_building = dragon_hoard_01 var:tfw_restore_elven_deep_markets < 1 }
@@ -7618,402 +7618,6 @@ tfw_restoration_convert_province = {
             set_variable = { name = tfw_restore_elven_port value = 7 }
         }
         if = {
-            limit = { has_building = scriptorium_01 var:tfw_restore_elven_library < 1 }
-            set_variable = { name = tfw_restore_elven_library value = 1 }
-        }
-        if = {
-            limit = { has_building = scriptorium_02 var:tfw_restore_elven_library < 2 }
-            set_variable = { name = tfw_restore_elven_library value = 2 }
-        }
-        if = {
-            limit = { has_building = scriptorium_03 var:tfw_restore_elven_library < 3 }
-            set_variable = { name = tfw_restore_elven_library value = 3 }
-        }
-        if = {
-            limit = { has_building = scriptorium_04 var:tfw_restore_elven_library < 4 }
-            set_variable = { name = tfw_restore_elven_library value = 4 }
-        }
-        if = {
-            limit = { has_building = scriptorium_05 var:tfw_restore_elven_library < 5 }
-            set_variable = { name = tfw_restore_elven_library value = 5 }
-        }
-        if = {
-            limit = { has_building = scriptorium_06 var:tfw_restore_elven_library < 5 }
-            set_variable = { name = tfw_restore_elven_library value = 5 }
-        }
-        if = {
-            limit = { has_building = scriptorium_07 var:tfw_restore_elven_library < 5 }
-            set_variable = { name = tfw_restore_elven_library value = 5 }
-        }
-        if = {
-            limit = { has_building = scriptorium_08 var:tfw_restore_elven_library < 5 }
-            set_variable = { name = tfw_restore_elven_library value = 5 }
-        }
-        if = {
-            limit = { has_building = monastic_schools_01 var:tfw_restore_elven_library < 1 }
-            set_variable = { name = tfw_restore_elven_library value = 1 }
-        }
-        if = {
-            limit = { has_building = monastic_schools_02 var:tfw_restore_elven_library < 2 }
-            set_variable = { name = tfw_restore_elven_library value = 2 }
-        }
-        if = {
-            limit = { has_building = monastic_schools_03 var:tfw_restore_elven_library < 3 }
-            set_variable = { name = tfw_restore_elven_library value = 3 }
-        }
-        if = {
-            limit = { has_building = monastic_schools_04 var:tfw_restore_elven_library < 4 }
-            set_variable = { name = tfw_restore_elven_library value = 4 }
-        }
-        if = {
-            limit = { has_building = monastic_schools_05 var:tfw_restore_elven_library < 5 }
-            set_variable = { name = tfw_restore_elven_library value = 5 }
-        }
-        if = {
-            limit = { has_building = monastic_schools_06 var:tfw_restore_elven_library < 5 }
-            set_variable = { name = tfw_restore_elven_library value = 5 }
-        }
-        if = {
-            limit = { has_building = monastic_schools_07 var:tfw_restore_elven_library < 5 }
-            set_variable = { name = tfw_restore_elven_library value = 5 }
-        }
-        if = {
-            limit = { has_building = monastic_schools_08 var:tfw_restore_elven_library < 5 }
-            set_variable = { name = tfw_restore_elven_library value = 5 }
-        }
-        if = {
-            limit = { has_building = examination_hall_01 var:tfw_restore_elven_library < 1 }
-            set_variable = { name = tfw_restore_elven_library value = 1 }
-        }
-        if = {
-            limit = { has_building = examination_hall_02 var:tfw_restore_elven_library < 2 }
-            set_variable = { name = tfw_restore_elven_library value = 2 }
-        }
-        if = {
-            limit = { has_building = examination_hall_03 var:tfw_restore_elven_library < 3 }
-            set_variable = { name = tfw_restore_elven_library value = 3 }
-        }
-        if = {
-            limit = { has_building = dwarven_grand_library_01 var:tfw_restore_elven_library < 1 }
-            set_variable = { name = tfw_restore_elven_library value = 1 }
-        }
-        if = {
-            limit = { has_building = dwarven_grand_library_02 var:tfw_restore_elven_library < 2 }
-            set_variable = { name = tfw_restore_elven_library value = 2 }
-        }
-        if = {
-            limit = { has_building = dwarven_grand_library_03 var:tfw_restore_elven_library < 3 }
-            set_variable = { name = tfw_restore_elven_library value = 3 }
-        }
-        if = {
-            limit = { has_building = megalith_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = megalith_02 var:tfw_restore_elven_sanctuary < 2 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
-        }
-        if = {
-            limit = { has_building = megalith_03 var:tfw_restore_elven_sanctuary < 3 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
-        }
-        if = {
-            limit = { has_building = megalith_04 var:tfw_restore_elven_sanctuary < 4 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 4 }
-        }
-        if = {
-            limit = { has_building = megalith_05 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = megalith_06 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = megalith_07 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = megalith_08 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = breweries_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = breweries_02 var:tfw_restore_elven_sanctuary < 2 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
-        }
-        if = {
-            limit = { has_building = breweries_03 var:tfw_restore_elven_sanctuary < 3 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
-        }
-        if = {
-            limit = { has_building = breweries_04 var:tfw_restore_elven_sanctuary < 4 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 4 }
-        }
-        if = {
-            limit = { has_building = breweries_05 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = breweries_06 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = breweries_07 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = breweries_08 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = water_temples_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = water_temples_02 var:tfw_restore_elven_sanctuary < 2 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
-        }
-        if = {
-            limit = { has_building = water_temples_03 var:tfw_restore_elven_sanctuary < 3 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
-        }
-        if = {
-            limit = { has_building = water_temples_04 var:tfw_restore_elven_sanctuary < 4 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 4 }
-        }
-        if = {
-            limit = { has_building = wantilan_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = wantilan_02 var:tfw_restore_elven_sanctuary < 2 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
-        }
-        if = {
-            limit = { has_building = wantilan_03 var:tfw_restore_elven_sanctuary < 3 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
-        }
-        if = {
-            limit = { has_building = wantilan_04 var:tfw_restore_elven_sanctuary < 4 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 4 }
-        }
-        if = {
-            limit = { has_building = tower_of_silence_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = charnel_grounds_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = charnel_grounds_02 var:tfw_restore_elven_sanctuary < 2 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
-        }
-        if = {
-            limit = { has_building = charnel_grounds_03 var:tfw_restore_elven_sanctuary < 3 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
-        }
-        if = {
-            limit = { has_building = burial_site_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = burial_site_02 var:tfw_restore_elven_sanctuary < 2 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
-        }
-        if = {
-            limit = { has_building = burial_site_03 var:tfw_restore_elven_sanctuary < 3 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
-        }
-        if = {
-            limit = { has_building = great_megalith_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = liquor_stills_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = liquor_stills_02 var:tfw_restore_elven_sanctuary < 2 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
-        }
-        if = {
-            limit = { has_building = liquor_stills_03 var:tfw_restore_elven_sanctuary < 3 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
-        }
-        if = {
-            limit = { has_building = orc_barracks_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = orc_barracks_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = orc_barracks_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = proving_ground_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = proving_ground_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = proving_ground_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = heavy_armoury_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = heavy_armoury_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = heavy_armoury_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = snaga_warrens_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = snaga_warrens_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = snaga_warrens_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = military_academy_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = military_academy_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = military_academy_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = royal_armory_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = royal_armory_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = royal_armory_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = jousting_lists_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = jousting_lists_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = jousting_lists_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = archery_ranges_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = archery_ranges_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = archery_ranges_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = military_specialization_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = military_specialization_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = military_specialization_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = dwarven_kings_armory_military_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = dwarven_kings_armory_military_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = dwarven_kings_armory_military_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = loot_houses_01 var:tfw_restore_elven_guild < 1 }
-            set_variable = { name = tfw_restore_elven_guild value = 1 }
-        }
-        if = {
-            limit = { has_building = loot_houses_02 var:tfw_restore_elven_guild < 2 }
-            set_variable = { name = tfw_restore_elven_guild value = 2 }
-        }
-        if = {
-            limit = { has_building = loot_houses_03 var:tfw_restore_elven_guild < 3 }
-            set_variable = { name = tfw_restore_elven_guild value = 3 }
-        }
-        if = {
-            limit = { has_building = tax_assessor_01 var:tfw_restore_elven_guild < 1 }
-            set_variable = { name = tfw_restore_elven_guild value = 1 }
-        }
-        if = {
-            limit = { has_building = tax_assessor_02 var:tfw_restore_elven_guild < 2 }
-            set_variable = { name = tfw_restore_elven_guild value = 2 }
-        }
-        if = {
-            limit = { has_building = tax_assessor_03 var:tfw_restore_elven_guild < 3 }
-            set_variable = { name = tfw_restore_elven_guild value = 3 }
-        }
-        if = {
-            limit = { has_building = economic_specialization_01 var:tfw_restore_elven_guild < 1 }
-            set_variable = { name = tfw_restore_elven_guild value = 1 }
-        }
-        if = {
-            limit = { has_building = economic_specialization_02 var:tfw_restore_elven_guild < 2 }
-            set_variable = { name = tfw_restore_elven_guild value = 2 }
-        }
-        if = {
-            limit = { has_building = economic_specialization_03 var:tfw_restore_elven_guild < 3 }
-            set_variable = { name = tfw_restore_elven_guild value = 3 }
-        }
-        if = {
-            limit = { has_building = dwarven_bank_economic_01 var:tfw_restore_elven_guild < 1 }
-            set_variable = { name = tfw_restore_elven_guild value = 1 }
-        }
-        if = {
-            limit = { has_building = dwarven_bank_economic_02 var:tfw_restore_elven_guild < 2 }
-            set_variable = { name = tfw_restore_elven_guild value = 2 }
-        }
-        if = {
-            limit = { has_building = dwarven_bank_economic_03 var:tfw_restore_elven_guild < 3 }
-            set_variable = { name = tfw_restore_elven_guild value = 3 }
-        }
-        if = {
             limit = { has_building = experimental_workshop_01 var:tfw_restore_elven_forges < 1 }
             set_variable = { name = tfw_restore_elven_forges value = 1 }
         }
@@ -8086,118 +7690,6 @@ tfw_restoration_convert_province = {
             set_variable = { name = tfw_restore_elven_citadel value = 3 }
         }
         if = {
-            limit = { has_building = glory_specialization_01 var:tfw_restore_elven_embassy < 1 }
-            set_variable = { name = tfw_restore_elven_embassy value = 1 }
-        }
-        if = {
-            limit = { has_building = glory_specialization_02 var:tfw_restore_elven_embassy < 2 }
-            set_variable = { name = tfw_restore_elven_embassy value = 2 }
-        }
-        if = {
-            limit = { has_building = glory_specialization_03 var:tfw_restore_elven_embassy < 3 }
-            set_variable = { name = tfw_restore_elven_embassy value = 3 }
-        }
-        if = {
-            limit = { has_building = leisure_palace_01 var:tfw_restore_elven_embassy < 1 }
-            set_variable = { name = tfw_restore_elven_embassy value = 1 }
-        }
-        if = {
-            limit = { has_building = leisure_palace_02 var:tfw_restore_elven_embassy < 2 }
-            set_variable = { name = tfw_restore_elven_embassy value = 2 }
-        }
-        if = {
-            limit = { has_building = leisure_palace_03 var:tfw_restore_elven_embassy < 3 }
-            set_variable = { name = tfw_restore_elven_embassy value = 3 }
-        }
-        if = {
-            limit = { has_building = royal_garden_01 var:tfw_restore_elven_embassy < 1 }
-            set_variable = { name = tfw_restore_elven_embassy value = 1 }
-        }
-        if = {
-            limit = { has_building = royal_garden_02 var:tfw_restore_elven_embassy < 2 }
-            set_variable = { name = tfw_restore_elven_embassy value = 2 }
-        }
-        if = {
-            limit = { has_building = royal_garden_03 var:tfw_restore_elven_embassy < 3 }
-            set_variable = { name = tfw_restore_elven_embassy value = 3 }
-        }
-        if = {
-            limit = { has_building = royal_forest_01 var:tfw_restore_elven_embassy < 1 }
-            set_variable = { name = tfw_restore_elven_embassy value = 1 }
-        }
-        if = {
-            limit = { has_building = royal_forest_02 var:tfw_restore_elven_embassy < 2 }
-            set_variable = { name = tfw_restore_elven_embassy value = 2 }
-        }
-        if = {
-            limit = { has_building = royal_forest_03 var:tfw_restore_elven_embassy < 3 }
-            set_variable = { name = tfw_restore_elven_embassy value = 3 }
-        }
-        if = {
-            limit = { has_building = capital_bureau_01 var:tfw_restore_elven_embassy < 1 }
-            set_variable = { name = tfw_restore_elven_embassy value = 1 }
-        }
-        if = {
-            limit = { has_building = royal_pavilion_01 var:tfw_restore_elven_embassy < 1 }
-            set_variable = { name = tfw_restore_elven_embassy value = 1 }
-        }
-        if = {
-            limit = { has_building = mead_hall_01 var:tfw_restore_elven_embassy < 1 }
-            set_variable = { name = tfw_restore_elven_embassy value = 1 }
-        }
-        if = {
-            limit = { has_building = mead_hall_02 var:tfw_restore_elven_embassy < 2 }
-            set_variable = { name = tfw_restore_elven_embassy value = 2 }
-        }
-        if = {
-            limit = { has_building = mead_hall_03 var:tfw_restore_elven_embassy < 3 }
-            set_variable = { name = tfw_restore_elven_embassy value = 3 }
-        }
-        if = {
-            limit = { has_building = mead_hall_04 var:tfw_restore_elven_embassy < 4 }
-            set_variable = { name = tfw_restore_elven_embassy value = 4 }
-        }
-        if = {
-            limit = { has_building = hospices_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = hospices_02 var:tfw_restore_elven_sanctuary < 2 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 2 }
-        }
-        if = {
-            limit = { has_building = hospices_03 var:tfw_restore_elven_sanctuary < 3 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 3 }
-        }
-        if = {
-            limit = { has_building = hospices_04 var:tfw_restore_elven_sanctuary < 4 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 4 }
-        }
-        if = {
-            limit = { has_building = hospices_05 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = hospices_06 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = hospices_07 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = hospices_08 var:tfw_restore_elven_sanctuary < 5 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 5 }
-        }
-        if = {
-            limit = { has_building = citadel_shrine_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
-            limit = { has_building = sacred_pool_01 var:tfw_restore_elven_sanctuary < 1 }
-            set_variable = { name = tfw_restore_elven_sanctuary value = 1 }
-        }
-        if = {
             limit = { has_building = vineyards_01 var:tfw_restore_elven_agriculture < 1 }
             set_variable = { name = tfw_restore_elven_agriculture value = 1 }
         }
@@ -8256,38 +7748,6 @@ tfw_restoration_convert_province = {
         if = {
             limit = { has_building = courier_stables_01 var:tfw_restore_elven_stables < 1 }
             set_variable = { name = tfw_restore_elven_stables value = 1 }
-        }
-        if = {
-            limit = { has_building = dwarven_mustering_grounds_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = dwarven_mustering_grounds_02 var:tfw_restore_elven_mustering_grounds < 2 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 2 }
-        }
-        if = {
-            limit = { has_building = dwarven_mustering_grounds_03 var:tfw_restore_elven_mustering_grounds < 3 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 3 }
-        }
-        if = {
-            limit = { has_building = dwarven_mustering_grounds_04 var:tfw_restore_elven_mustering_grounds < 4 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 4 }
-        }
-        if = {
-            limit = { has_building = dwarven_mustering_grounds_05 var:tfw_restore_elven_mustering_grounds < 5 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 5 }
-        }
-        if = {
-            limit = { has_building = dwarven_mustering_grounds_06 var:tfw_restore_elven_mustering_grounds < 5 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 5 }
-        }
-        if = {
-            limit = { has_building = local_militia_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
-        }
-        if = {
-            limit = { has_building = tribal_local_militia_01 var:tfw_restore_elven_mustering_grounds < 1 }
-            set_variable = { name = tfw_restore_elven_mustering_grounds value = 1 }
         }
         if = {
             limit = { has_building = dragon_hoard_01 var:tfw_restore_elven_markets < 1 }

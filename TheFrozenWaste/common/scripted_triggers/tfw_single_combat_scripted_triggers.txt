@@ -35,18 +35,6 @@ tfw_can_start_single_combat_banned_checks_trigger = {
 	exists = var:engaged_in_single_combat
 }
 
-# Does the character have a trait with a notably beneficial special combat move?
-tfw_has_relevant_special_single_combat_trait_trigger = {
-	OR = {
-		has_trait = lifestyle_blademaster
-		has_trait = lifestyle_hunter
-		has_trait = berserker
-		has_trait = shieldmaiden
-		has_trait = varangian
-		has_trait = deviant
-		has_trait = viking
-	}
-}
 
 ##################################################
 # MOVE TRIGGERS

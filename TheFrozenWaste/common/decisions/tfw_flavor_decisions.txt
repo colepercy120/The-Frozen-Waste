@@ -130,9 +130,7 @@ decision_tfw_restore_anghoth = {
 		culture = culture:angmarrim
 		has_title = title:c_talath_uichel_17
 		province:8701 = {
-			OR = {
-				has_building = wonder_bernastath_restored
-			}
+			has_building = wonder_bernastath_restored
 		}
 	}
 	is_valid = {

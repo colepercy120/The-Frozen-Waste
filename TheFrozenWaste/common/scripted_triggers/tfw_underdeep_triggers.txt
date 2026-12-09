@@ -6,18 +6,6 @@
 	}
 }
 
-# Root is the province, scope:host is the character planning the delve.
-underdeep_entrance_in_reach = {
-	OR = {
-		county.holder ?= {
-			OR = {
-				this = scope:host
-				top_liege = scope:host
-			}
-		}
-		"scope:host.location.squared_distance(root)" <= squared_distance_massive
-	}
-}
 
 underdeep_pair_has_secret = {
 	OR = {

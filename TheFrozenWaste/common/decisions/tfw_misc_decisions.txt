@@ -472,10 +472,7 @@ decision_form_forochel = {
 			}
 		}
 		capital_province = {
-			OR = {
-				geographical_region = custom_greater_forochel
-
-			}
+			geographical_region = custom_greater_forochel
 		}
 	}
 
@@ -944,10 +941,7 @@ decision_build_nidavillir = {
 
 	is_shown = {
 		is_independent_ruler = yes
-		OR = {
-			has_title = title:d_eitris_expedition
-
-		}
+		has_title = title:d_eitris_expedition
 
 		NOT = {
 			is_target_in_global_variable_list = {
