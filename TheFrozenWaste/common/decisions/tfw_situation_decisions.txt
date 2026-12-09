@@ -1,45 +1,4 @@
 ﻿
-tfw_support_angband_project_decision = {
-	picture = { reference = "gfx/interface/illustrations/decisions/decision_blue_mountains_01.dds" }
-	desc = tfw_support_angband_project_decision_desc
-	selection_tooltip = tfw_support_angband_project_decision_tooltip
-	confirm_text = tfw_support_angband_project_decision_confirm
-	is_shown = { exists = global_var:tfw_angband_cleansing_project tfw_can_support_angband = yes }
-	is_valid = {
-		OR = {
-			AND = { gold >= 300 global_var:tfw_angband_cleansing_project ?= { any_contribution = { contribution_id = angband_provisions contribution_is_funded = no } } }
-			AND = { gold >= 600 global_var:tfw_angband_cleansing_project ?= { any_contribution = { contribution_id = angband_works contribution_is_funded = no } } }
-			AND = { piety >= 750 global_var:tfw_angband_cleansing_project ?= { any_contribution = { contribution_id = angband_vigil contribution_is_funded = no } } }
-			AND = { piety >= 1500 global_var:tfw_angband_cleansing_project ?= { any_contribution = { contribution_id = angband_rite contribution_is_funded = no } } }
-			AND = { tfw_has_free_tear = yes global_var:tfw_angband_cleansing_project ?= { any_contribution = { contribution_id = angband_tear contribution_is_funded = no } } }
-		}
-	}
-	effect = { global_var:tfw_angband_cleansing_project = { save_scope_as = tfw_support_project } trigger_event = tfw_situation.0011 }
-	ai_check_interval = 12
-	ai_will_do = { base = 25 modifier = { add = 75 faith_is_good = yes } modifier = { factor = 0 faith_is_evil = yes } }
-}
-
-
-tfw_support_frostwood_project_decision = {
-	picture = { reference = "gfx/interface/illustrations/decisions/decision_elves_dwarves_05.dds" }
-	desc = tfw_support_frostwood_project_decision_desc
-	selection_tooltip = tfw_support_frostwood_project_decision_tooltip
-	confirm_text = tfw_support_frostwood_project_decision_confirm
-	is_shown = { exists = global_var:tfw_frostwood_cleansing_project tfw_can_support_frostwood = yes }
-	is_valid = {
-		OR = {
-			AND = { gold >= 450 global_var:tfw_frostwood_cleansing_project ?= { any_contribution = { contribution_id = frostwood_provisions contribution_is_funded = no } } }
-			AND = { gold >= 900 global_var:tfw_frostwood_cleansing_project ?= { any_contribution = { contribution_id = frostwood_works contribution_is_funded = no } } }
-			AND = { piety >= 500 global_var:tfw_frostwood_cleansing_project ?= { any_contribution = { contribution_id = frostwood_vigil contribution_is_funded = no } } }
-			AND = { piety >= 1000 global_var:tfw_frostwood_cleansing_project ?= { any_contribution = { contribution_id = frostwood_rite contribution_is_funded = no } } }
-			AND = { tfw_has_free_tear = yes global_var:tfw_frostwood_cleansing_project ?= { any_contribution = { contribution_id = frostwood_tear contribution_is_funded = no } } }
-		}
-	}
-	effect = { global_var:tfw_frostwood_cleansing_project = { save_scope_as = tfw_support_project } trigger_event = tfw_situation.0012 }
-	ai_check_interval = 12
-	ai_will_do = { base = 25 modifier = { add = 75 faith_is_good = yes } modifier = { factor = 0 faith_is_evil = yes } }
-}
-
 unleash_angband_decision = {
 	picture = {
 		reference = "gfx/interface/illustrations/decisions/decision_blue_mountains_01.dds"

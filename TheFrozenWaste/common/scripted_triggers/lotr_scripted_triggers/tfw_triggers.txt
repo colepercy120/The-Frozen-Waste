@@ -197,21 +197,3 @@ tfw_frostwood_player = {
 	is_ai = no
 	any_sub_realm_county = { title_province = { geographical_region = middleearth_forodwaith_rhuvorodwaith_frostwood } }
 }
-
-tfw_can_support_angband = {
-	tfw_cleansing_regional_ruler = yes
-	exists = global_var:tfw_angband_cleansing_project
-	NOT = {
-		has_variable = tfw_angband_cleansing_funded
-		var:tfw_angband_cleansing_funded = global_var:tfw_angband_cleansing_project
-	}
-}
-
-tfw_can_support_frostwood = {
-	tfw_cleansing_regional_ruler = yes
-	exists = global_var:tfw_frostwood_cleansing_project
-	NOT = {
-		has_variable = tfw_frostwood_cleansing_funded
-		var:tfw_frostwood_cleansing_funded = global_var:tfw_frostwood_cleansing_project
-	}
-}

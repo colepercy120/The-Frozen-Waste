@@ -890,7 +890,6 @@ tfw_angband_cleansing = {
 		tfw_cleansing_regional_ruler = yes
 		tfw_angband_ready = yes
 		NOT = { global_var:tfw_angband_cleansed = 1 }
-		NOT = { exists = global_var:tfw_angband_cleansing_project }
 	}
 	is_valid = {
 		exists = scope:owner
@@ -900,10 +899,6 @@ tfw_angband_cleansing = {
 	cost = { gold = 100 piety = 250 }
 	construction_time = 730
 	contributor_cooldown = 0
-	on_plan_build = { set_global_variable = { name = tfw_angband_cleansing_project value = this } }
-	on_cancel = {
-		if = { limit = { this = global_var:tfw_angband_cleansing_project } remove_global_variable = tfw_angband_cleansing_project }
-	}
 	on_complete = {
 		if = {
 			limit = { NOT = { global_var:tfw_angband_cleansed = 1 } }
@@ -917,71 +912,58 @@ tfw_angband_cleansing = {
 				add_elven_hope_effect = { VALUE = 100 HOPE_EFFECT = effect_elven_hope_debug }
 			}
 		}
-		remove_global_variable = tfw_angband_cleansing_project
 	}
 	allowed_contributor_filter = { owner = yes vassals = yes tributaries = yes allies = yes liege = yes top_liege = yes }
+	invite_interaction = request_great_project_contribution_interaction
 	project_contributions = {
 		angband_provisions = {
 			is_required = yes
 			contributor_is_valid = {
-				tfw_can_support_angband = yes
+				tfw_cleansing_regional_ruler = yes
 			}
 			cost = { gold = 300 }
-			on_contribution_funded = {
-				set_variable = { name = tfw_angband_cleansing_funded value = scope:great_project }
-				great_project_notify_contribution = yes
-			}
+			on_contribution_funded = { great_project_notify_contribution = yes }
 			ai_check_interval = 12
 			ai_will_do = { value = 25 modifier = { add = 75 faith_is_good = yes } modifier = { factor = 0 faith_is_evil = yes } }
 		}
 		angband_works = {
 			is_required = yes
 			contributor_is_valid = {
-				tfw_can_support_angband = yes
+				tfw_cleansing_regional_ruler = yes
 			}
 			cost = { gold = 600 }
-			on_contribution_funded = {
-				set_variable = { name = tfw_angband_cleansing_funded value = scope:great_project }
-				great_project_notify_contribution = yes
-			}
+			on_contribution_funded = { great_project_notify_contribution = yes }
 			ai_check_interval = 12
 			ai_will_do = { value = 25 modifier = { add = 75 faith_is_good = yes } modifier = { factor = 0 faith_is_evil = yes } }
 		}
 		angband_vigil = {
 			is_required = yes
 			contributor_is_valid = {
-				tfw_can_support_angband = yes
+				tfw_cleansing_regional_ruler = yes
 			}
 			cost = { piety = 750 }
-			on_contribution_funded = {
-				set_variable = { name = tfw_angband_cleansing_funded value = scope:great_project }
-				great_project_notify_contribution = yes
-			}
+			on_contribution_funded = { great_project_notify_contribution = yes }
 			ai_check_interval = 12
 			ai_will_do = { value = 25 modifier = { add = 75 faith_is_good = yes } modifier = { factor = 0 faith_is_evil = yes } }
 		}
 		angband_rite = {
 			is_required = yes
 			contributor_is_valid = {
-				tfw_can_support_angband = yes
+				tfw_cleansing_regional_ruler = yes
 			}
 			cost = { piety = 1500 }
-			on_contribution_funded = {
-				set_variable = { name = tfw_angband_cleansing_funded value = scope:great_project }
-				great_project_notify_contribution = yes
-			}
+			on_contribution_funded = { great_project_notify_contribution = yes }
 			ai_check_interval = 12
 			ai_will_do = { value = 25 modifier = { add = 75 faith_is_good = yes } modifier = { factor = 0 faith_is_evil = yes } }
 		}
 		angband_tear = {
 			is_required = yes
 			contributor_is_valid = {
-				tfw_can_support_angband = yes
+				tfw_cleansing_regional_ruler = yes
 				tfw_has_free_tear = yes
 			}
 			cost = { piety = 0 }
 			on_contribution_funded = {
-				set_variable = { name = tfw_angband_cleansing_funded value = scope:great_project }
 				random_character_artifact = {
 					limit = { has_variable = tfw_tear_of_yavanna }
 					destroy_artifact = this
@@ -1010,7 +992,6 @@ tfw_frostwood_cleansing = {
 		tfw_cleansing_regional_ruler = yes
 		tfw_frostwood_ready = yes
 		NOT = { global_var:tfw_frostwood_cleansed = 1 }
-		NOT = { exists = global_var:tfw_frostwood_cleansing_project }
 	}
 	is_valid = {
 		exists = scope:owner
@@ -1020,10 +1001,6 @@ tfw_frostwood_cleansing = {
 	cost = { gold = 150 piety = 150 }
 	construction_time = 1460
 	contributor_cooldown = 0
-	on_plan_build = { set_global_variable = { name = tfw_frostwood_cleansing_project value = this } }
-	on_cancel = {
-		if = { limit = { this = global_var:tfw_frostwood_cleansing_project } remove_global_variable = tfw_frostwood_cleansing_project }
-	}
 	on_complete = {
 		if = {
 			limit = { NOT = { global_var:tfw_frostwood_cleansed = 1 } }
@@ -1037,71 +1014,58 @@ tfw_frostwood_cleansing = {
 		
 			}
 		}
-		remove_global_variable = tfw_frostwood_cleansing_project
 	}
 	allowed_contributor_filter = { owner = yes vassals = yes tributaries = yes allies = yes liege = yes top_liege = yes }
+	invite_interaction = request_great_project_contribution_interaction
 	project_contributions = {
 		frostwood_provisions = {
 			is_required = yes
 			contributor_is_valid = {
-				tfw_can_support_frostwood = yes
+				tfw_cleansing_regional_ruler = yes
 			}
 			cost = { gold = 450 }
-			on_contribution_funded = {
-				set_variable = { name = tfw_frostwood_cleansing_funded value = scope:great_project }
-				great_project_notify_contribution = yes
-			}
+			on_contribution_funded = { great_project_notify_contribution = yes }
 			ai_check_interval = 12
 			ai_will_do = { value = 25 modifier = { add = 75 faith_is_good = yes } modifier = { factor = 0 faith_is_evil = yes } }
 		}
 		frostwood_works = {
 			is_required = yes
 			contributor_is_valid = {
-				tfw_can_support_frostwood = yes
+				tfw_cleansing_regional_ruler = yes
 			}
 			cost = { gold = 900 }
-			on_contribution_funded = {
-				set_variable = { name = tfw_frostwood_cleansing_funded value = scope:great_project }
-				great_project_notify_contribution = yes
-			}
+			on_contribution_funded = { great_project_notify_contribution = yes }
 			ai_check_interval = 12
 			ai_will_do = { value = 25 modifier = { add = 75 faith_is_good = yes } modifier = { factor = 0 faith_is_evil = yes } }
 		}
 		frostwood_vigil = {
 			is_required = yes
 			contributor_is_valid = {
-				tfw_can_support_frostwood = yes
+				tfw_cleansing_regional_ruler = yes
 			}
 			cost = { piety = 500 }
-			on_contribution_funded = {
-				set_variable = { name = tfw_frostwood_cleansing_funded value = scope:great_project }
-				great_project_notify_contribution = yes
-			}
+			on_contribution_funded = { great_project_notify_contribution = yes }
 			ai_check_interval = 12
 			ai_will_do = { value = 25 modifier = { add = 75 faith_is_good = yes } modifier = { factor = 0 faith_is_evil = yes } }
 		}
 		frostwood_rite = {
 			is_required = yes
 			contributor_is_valid = {
-				tfw_can_support_frostwood = yes
+				tfw_cleansing_regional_ruler = yes
 			}
 			cost = { piety = 1000 }
-			on_contribution_funded = {
-				set_variable = { name = tfw_frostwood_cleansing_funded value = scope:great_project }
-				great_project_notify_contribution = yes
-			}
+			on_contribution_funded = { great_project_notify_contribution = yes }
 			ai_check_interval = 12
 			ai_will_do = { value = 25 modifier = { add = 75 faith_is_good = yes } modifier = { factor = 0 faith_is_evil = yes } }
 		}
 		frostwood_tear = {
 			is_required = yes
 			contributor_is_valid = {
-				tfw_can_support_frostwood = yes
+				tfw_cleansing_regional_ruler = yes
 				tfw_has_free_tear = yes
 			}
 			cost = { piety = 0 }
 			on_contribution_funded = {
-				set_variable = { name = tfw_frostwood_cleansing_funded value = scope:great_project }
 				random_character_artifact = {
 					limit = { has_variable = tfw_tear_of_yavanna }
 					destroy_artifact = this
