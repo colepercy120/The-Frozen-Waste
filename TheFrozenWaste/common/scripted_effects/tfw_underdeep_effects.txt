@@ -212,13 +212,6 @@ underdeep_treasure_loot_effect = {
 	}
 }
 
-underdeep_intent_start_effect = {
-	if = {
-		limit = { has_activity_intent = underdeep_cleanse_intent }
-		involved_activity = { change_variable = { name = underdeep_boss_odds add = 10 } }
-	}
-}
-
 # Scope is the party member who would die. Root is the host of the run.
 underdeep_party_death_effect = {
 	if = {
@@ -295,14 +288,6 @@ underdeep_intent_finish_effect = {
 }
 
 # ---- Delver experience ----
-
-underdeep_delver_start_effect = {
-	save_scope_value_as = { name = ud_level value = underdeep_delver_level }
-	involved_activity = {
-		set_variable = { name = underdeep_delver_level value = scope:ud_level }
-		change_variable = { name = underdeep_boss_odds add = { value = scope:ud_level multiply = 15 } }
-	}
-}
 
 underdeep_boss_wound_effect = {
 	if = {

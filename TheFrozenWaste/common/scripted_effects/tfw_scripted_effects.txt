@@ -487,19 +487,6 @@ tfw_special_building_start = {
 	
 }
 
-tfw_elven_homelands_start = {
-	title:e_tormequendi = {
-		every_de_jure_county = {
-			add_county_modifier = elven_homeland_county_modifier
-		}
-	}
-	title:e_frostwood = {
-		every_de_jure_county = {
-			add_county_modifier = elven_homeland_county_modifier
-		}
-	}
-}
-
 tfw_frozen_waste_monthly_tick = {
 	set_variable = { name = progress_points value = 0 }
 	if = {

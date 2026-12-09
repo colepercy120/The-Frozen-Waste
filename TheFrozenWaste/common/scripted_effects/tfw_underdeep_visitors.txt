@@ -1,40 +1,4 @@
-﻿# Encounter characters remain outside the expedition roster.
-tfw_ud_create_visitor_effect = {
-	create_character = {
-		age = $AGE$
-		culture = $CULTURE$
-		faith = $FAITH$
-		location = root.location
-		dynasty = none
-		trait = $TRAIT$
-		save_scope_as = $SLOT$
-	}
-}
-
-tfw_ud_create_wanderers_effect = {
-	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_wanderers_1 AGE = 38 TRAIT = greedy CULTURE = root.culture FAITH = root.faith }
-	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_wanderers_2 AGE = 27 TRAIT = brave CULTURE = root.culture FAITH = root.faith }
-	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_wanderers_3 AGE = 44 TRAIT = gregarious CULTURE = root.culture FAITH = root.faith }
-	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_wanderers_4 AGE = 32 TRAIT = patient CULTURE = root.culture FAITH = root.faith }
-}
-
-tfw_ud_create_hermit_effect = {
-	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_hermit AGE = 54 TRAIT = reclusive CULTURE = root.culture FAITH = root.faith }
-}
-
-tfw_ud_create_lossoth_effect = {
-	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_lossoth AGE = 33 TRAIT = zealous CULTURE = culture:lossoth FAITH = faith:faith_lossoth }
-}
-
-tfw_ud_create_miner_effect = {
-	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_miner AGE = 85 TRAIT = diligent CULTURE = culture:ironfists FAITH = faith:faith_ironfists }
-}
-
-tfw_ud_create_soldier_effect = {
-	tfw_ud_create_visitor_effect = { SLOT = tfw_ud_soldier AGE = 24 TRAIT = loyal CULTURE = culture:noldor FAITH = faith:faith_eternal_vigil }
-}
-
-# Character scope. The original attendee remains ud_copy. Never remove the original as cleanup.
+﻿# Character scope. The original attendee remains ud_copy. Never remove the original as cleanup.
 tfw_ud_create_impostor_effect = {
 	create_character = {
 		age = scope:ud_copy.age

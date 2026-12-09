@@ -4,8 +4,15 @@
 underdeep_engine.0001 = {
 	hidden = yes
 	immediate = {
-		underdeep_intent_start_effect = yes
-		underdeep_delver_start_effect = yes
+		if = {
+			limit = { has_activity_intent = underdeep_cleanse_intent }
+			involved_activity = { change_variable = { name = underdeep_boss_odds add = 10 } }
+		}
+		save_scope_value_as = { name = ud_level value = underdeep_delver_level }
+		involved_activity = {
+			set_variable = { name = underdeep_delver_level value = scope:ud_level }
+			change_variable = { name = underdeep_boss_odds add = { value = scope:ud_level multiply = 15 } }
+		}
 		if = {
 			limit = { this = character:lineofgandalf }
 			trigger_event = { id = underdeep.8001 days = 1 }

@@ -3,10 +3,6 @@
 # These effects include starting prowess. Do not add the numbered duel bonus again.
 # Resolve Balrog and Ungoliant encounters as escapes in the calling event.
 
-tfw_create_giant_spider_boss_effect = {
-	tfw_spawn_giant_spider_effect = { PROWESS = tfw_giant_spider_base_prowess }
-}
-
 # The numbered encounter applies its adjusted prowess after creation.
 tfw_spawn_giant_spider_effect = {
 	create_character = {
@@ -27,10 +23,6 @@ tfw_spawn_giant_spider_effect = {
 		save_scope_as = ud_boss
 	}
 	scope:ud_boss = { add_character_flag = tfw_boss_giant_spider add_character_flag = tfw_monster }
-}
-
-tfw_create_watcher_boss_effect = {
-	tfw_spawn_watcher_effect = { PROWESS = tfw_ud_base_6006 }
 }
 
 tfw_spawn_watcher_effect = {
@@ -55,10 +47,6 @@ tfw_spawn_watcher_effect = {
 	scope:ud_boss = { add_character_flag = tfw_boss_watcher add_character_flag = tfw_monster }
 }
 
-tfw_create_cold_drake_boss_effect = {
-	tfw_spawn_cold_drake_effect = { PROWESS = tfw_ud_base_6007 }
-}
-
 tfw_spawn_cold_drake_effect = {
 	create_character = {
 		name = "The Cold Drake"
@@ -79,10 +67,6 @@ tfw_spawn_cold_drake_effect = {
 		save_scope_as = ud_boss
 	}
 	scope:ud_boss = { add_character_flag = tfw_boss_cold_drake add_character_flag = tfw_monster }
-}
-
-tfw_create_fire_drake_boss_effect = {
-	tfw_spawn_fire_drake_effect = { PROWESS = tfw_ud_base_6008 }
 }
 
 tfw_spawn_fire_drake_effect = {
@@ -109,10 +93,6 @@ tfw_spawn_fire_drake_effect = {
 
 # Durin’s Bane in WED has 20 base prowess and +50 from WED’s balrog trait.
 # Fold that bonus into base prowess and retain the shared maiar trait.
-tfw_create_balrog_boss_effect = {
-	tfw_spawn_balrog_effect = { PROWESS = tfw_ud_base_6009 }
-}
-
 tfw_spawn_balrog_effect = {
 	create_character = {
 		name = "The Balrog"
@@ -142,10 +122,6 @@ tfw_spawn_balrog_effect = {
 		save_scope_as = ud_boss
 	}
 	scope:ud_boss = { add_character_flag = tfw_boss_balrog add_character_flag = tfw_monster }
-}
-
-tfw_create_ungoliant_boss_effect = {
-	tfw_spawn_ungoliant_effect = { PROWESS = tfw_ud_base_6010 }
 }
 
 tfw_spawn_ungoliant_effect = {

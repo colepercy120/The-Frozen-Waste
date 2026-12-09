@@ -2549,7 +2549,42 @@ underdeep.1113 = {
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 1113 }
-		tfw_ud_create_wanderers_effect = yes
+		create_character = {
+			age = 38
+			culture = root.culture
+			faith = root.faith
+			location = root.location
+			dynasty = none
+			trait = greedy
+			save_scope_as = tfw_ud_wanderers_1
+		}
+		create_character = {
+			age = 27
+			culture = root.culture
+			faith = root.faith
+			location = root.location
+			dynasty = none
+			trait = brave
+			save_scope_as = tfw_ud_wanderers_2
+		}
+		create_character = {
+			age = 44
+			culture = root.culture
+			faith = root.faith
+			location = root.location
+			dynasty = none
+			trait = gregarious
+			save_scope_as = tfw_ud_wanderers_3
+		}
+		create_character = {
+			age = 32
+			culture = root.culture
+			faith = root.faith
+			location = root.location
+			dynasty = none
+			trait = patient
+			save_scope_as = tfw_ud_wanderers_4
+		}
 	}
 	option = {
 		name = underdeep.1113.a
@@ -4520,7 +4555,15 @@ underdeep.1121 = {
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 1121 }
 		underdeep_scene_cast_effect = yes
-		tfw_ud_create_hermit_effect = yes
+		create_character = {
+			age = 54
+			culture = root.culture
+			faith = root.faith
+			location = root.location
+			dynasty = none
+			trait = reclusive
+			save_scope_as = tfw_ud_hermit
+		}
 	}
 	option = {
 		name = underdeep.1121.a
@@ -6460,7 +6503,15 @@ underdeep.1128 = {
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 1128 }
 		underdeep_scene_cast_effect = yes
-		tfw_ud_create_lossoth_effect = yes
+		create_character = {
+			age = 33
+			culture = culture:lossoth
+			faith = faith:faith_lossoth
+			location = root.location
+			dynasty = none
+			trait = zealous
+			save_scope_as = tfw_ud_lossoth
+		}
 	}
 	option = {
 		name = underdeep.1128.a
@@ -8421,7 +8472,15 @@ underdeep.1205 = {
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 1205 }
 		underdeep_scene_cast_effect = yes
-		tfw_ud_create_miner_effect = yes
+		create_character = {
+			age = 85
+			culture = culture:ironfists
+			faith = faith:faith_ironfists
+			location = root.location
+			dynasty = none
+			trait = diligent
+			save_scope_as = tfw_ud_miner
+		}
 	}
 	option = {
 		name = underdeep.1205.a
@@ -8595,7 +8654,15 @@ underdeep.1206 = {
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 1206 }
 		underdeep_scene_cast_effect = yes
-		tfw_ud_create_soldier_effect = yes
+		create_character = {
+			age = 24
+			culture = culture:noldor
+			faith = faith:faith_eternal_vigil
+			location = root.location
+			dynasty = none
+			trait = loyal
+			save_scope_as = tfw_ud_soldier
+		}
 	}
 	option = {
 		name = underdeep.1206.a

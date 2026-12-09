@@ -123,7 +123,16 @@ tfw.1 = { # integrate the southern provinces
 		}
 
 		tfw_special_building_start = yes
-		tfw_elven_homelands_start = yes
+		title:e_tormequendi = {
+			every_de_jure_county = {
+				add_county_modifier = elven_homeland_county_modifier
+			}
+		}
+		title:e_frostwood = {
+			every_de_jure_county = {
+				add_county_modifier = elven_homeland_county_modifier
+			}
+		}
 		tfw_trigger_intro_events = yes
 		apply_underdeep_entrance_modifiers_effect = yes
 
