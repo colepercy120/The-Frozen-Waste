@@ -2,9 +2,9 @@
 
 # LotR: edited waterlevel
 NJominiMap = {
-	WORLD_EXTENTS_X = 8703
+	WORLD_EXTENTS_X = 8191
 	WORLD_EXTENTS_Y = 51
-	WORLD_EXTENTS_Z = 6431
+	WORLD_EXTENTS_Z = 6047
 	WATERLEVEL = 5.6
 }
 
