@@ -197,7 +197,7 @@ object={
 "}
 object={
 	name="env_sea_fog"
-	render_pass=CourtScene
+	render_pass=Map
 	clamp_to_water_level=yes
 	generated_content=no
 	layer="env_effect_layer"
