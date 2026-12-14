@@ -1,9 +1,0 @@
-﻿object={
-	name="special_changan_building"
-	render_pass=Map
-	clamp_to_water_level=no
-	generated_content=no
-	layer="temp_layer"
-	pdxmesh="tgp_building_special_changan_mesh"
-	count=0
-}
