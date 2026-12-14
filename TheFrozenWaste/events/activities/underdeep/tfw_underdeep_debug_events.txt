@@ -1,0 +1,900 @@
+﻿namespace = underdeep_debug
+
+# Debug only. A list of every Level 1 event and boss, opened by underdeep_debug_decision.
+# While the list is on, the engine comes back to it after each event instead of drawing the next one.
+
+# 0001: the list of pages.
+underdeep_debug.0001 = {
+	type = activity_event
+	title = underdeep_debug.t
+	desc = underdeep_debug.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = idle }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = {
+		hidden_effect = { involved_activity = { set_variable = { name = underdeep_debug_menu_open value = yes } } }
+	}
+	option = {
+		name = underdeep_debug_page_0011
+		hidden_effect = { trigger_event = underdeep_debug.0011 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_page_0012
+		hidden_effect = { trigger_event = underdeep_debug.0012 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_page_0013
+		hidden_effect = { trigger_event = underdeep_debug.0013 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_page_0014
+		hidden_effect = { trigger_event = underdeep_debug.0014 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_page_0021
+		hidden_effect = { trigger_event = underdeep_debug.0021 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_page_0022
+		hidden_effect = { trigger_event = underdeep_debug.0022 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_page_0031
+		hidden_effect = { trigger_event = underdeep_debug.0031 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_page_0032
+		hidden_effect = { trigger_event = underdeep_debug.0032 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_page_0041
+		hidden_effect = { trigger_event = underdeep_debug.0041 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_close
+		underdeep_debug_close_effect = yes
+		ai_chance = { base = 0 }
+	}
+}
+
+# 0011: Rooms 1101 to 1111
+underdeep_debug.0011 = {
+	type = activity_event
+	title = underdeep_debug_page_0011
+	desc = underdeep_debug.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = idle }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = {
+		hidden_effect = { involved_activity = { set_variable = { name = underdeep_debug_menu_open value = yes } } }
+	}
+	option = {
+		name = underdeep_debug_pick_1101
+		underdeep_debug_fire_effect = { ID = 1101 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1102
+		underdeep_debug_fire_effect = { ID = 1102 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1103
+		underdeep_debug_fire_effect = { ID = 1103 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1104
+		underdeep_debug_fire_effect = { ID = 1104 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1105
+		underdeep_debug_fire_effect = { ID = 1105 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1106
+		underdeep_debug_fire_effect = { ID = 1106 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1107
+		underdeep_debug_fire_effect = { ID = 1107 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1108
+		underdeep_debug_fire_effect = { ID = 1108 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1109
+		underdeep_debug_fire_effect = { ID = 1109 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1110
+		underdeep_debug_fire_effect = { ID = 1110 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1111
+		trigger = { has_trait = conqueror }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 1111 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_back
+		hidden_effect = { trigger_event = underdeep_debug.0001 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_close
+		underdeep_debug_close_effect = yes
+		ai_chance = { base = 0 }
+	}
+}
+
+# 0012: Rooms 1112 to 1122
+underdeep_debug.0012 = {
+	type = activity_event
+	title = underdeep_debug_page_0012
+	desc = underdeep_debug.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = idle }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = {
+		hidden_effect = { involved_activity = { set_variable = { name = underdeep_debug_menu_open value = yes } } }
+	}
+	option = {
+		name = underdeep_debug_pick_1112
+		underdeep_debug_fire_effect = { ID = 1112 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1113
+		underdeep_debug_fire_effect = { ID = 1113 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1114
+		underdeep_debug_fire_effect = { ID = 1114 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1115
+		underdeep_debug_fire_effect = { ID = 1115 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1116
+		underdeep_debug_fire_effect = { ID = 1116 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1117
+		underdeep_debug_fire_effect = { ID = 1117 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1118
+		underdeep_debug_fire_effect = { ID = 1118 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1119
+		underdeep_debug_fire_effect = { ID = 1119 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1120
+		underdeep_debug_fire_effect = { ID = 1120 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1121
+		underdeep_debug_fire_effect = { ID = 1121 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1122
+		underdeep_debug_fire_effect = { ID = 1122 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_back
+		hidden_effect = { trigger_event = underdeep_debug.0001 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_close
+		underdeep_debug_close_effect = yes
+		ai_chance = { base = 0 }
+	}
+}
+
+# 0013: Rooms 1123 to 1133
+underdeep_debug.0013 = {
+	type = activity_event
+	title = underdeep_debug_page_0013
+	desc = underdeep_debug.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = idle }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = {
+		hidden_effect = { involved_activity = { set_variable = { name = underdeep_debug_menu_open value = yes } } }
+	}
+	option = {
+		name = underdeep_debug_pick_1123
+		underdeep_debug_fire_effect = { ID = 1123 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1124
+		underdeep_debug_fire_effect = { ID = 1124 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1125
+		underdeep_debug_fire_effect = { ID = 1125 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1126
+		underdeep_debug_fire_effect = { ID = 1126 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1127
+		underdeep_debug_fire_effect = { ID = 1127 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1128
+		underdeep_debug_fire_effect = { ID = 1128 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1129
+		underdeep_debug_fire_effect = { ID = 1129 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1130
+		underdeep_debug_fire_effect = { ID = 1130 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1131
+		underdeep_debug_fire_effect = { ID = 1131 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1132
+		underdeep_debug_fire_effect = { ID = 1132 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1133
+		underdeep_debug_fire_effect = { ID = 1133 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_back
+		hidden_effect = { trigger_event = underdeep_debug.0001 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_close
+		underdeep_debug_close_effect = yes
+		ai_chance = { base = 0 }
+	}
+}
+
+# 0014: Rooms 1134 to 1143
+underdeep_debug.0014 = {
+	type = activity_event
+	title = underdeep_debug_page_0014
+	desc = underdeep_debug.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = idle }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = {
+		hidden_effect = { involved_activity = { set_variable = { name = underdeep_debug_menu_open value = yes } } }
+	}
+	option = {
+		name = underdeep_debug_pick_1134
+		underdeep_debug_fire_effect = { ID = 1134 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1135
+		underdeep_debug_fire_effect = { ID = 1135 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1136
+		underdeep_debug_fire_effect = { ID = 1136 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1137
+		underdeep_debug_fire_effect = { ID = 1137 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1138
+		underdeep_debug_fire_effect = { ID = 1138 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1139
+		underdeep_debug_fire_effect = { ID = 1139 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1140
+		underdeep_debug_fire_effect = { ID = 1140 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1141
+		underdeep_debug_fire_effect = { ID = 1141 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1142
+		trigger = { NOT = { has_character_flag = tfw_ud_freed_moriondor } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 1142 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1143
+		underdeep_debug_fire_effect = { ID = 1143 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_back
+		hidden_effect = { trigger_event = underdeep_debug.0001 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_close
+		underdeep_debug_close_effect = yes
+		ai_chance = { base = 0 }
+	}
+}
+
+# 0021: Encounters 1201 to 1213
+underdeep_debug.0021 = {
+	type = activity_event
+	title = underdeep_debug_page_0021
+	desc = underdeep_debug.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = idle }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = {
+		hidden_effect = { involved_activity = { set_variable = { name = underdeep_debug_menu_open value = yes } } }
+	}
+	option = {
+		name = underdeep_debug_pick_1201
+		underdeep_debug_fire_effect = { ID = 1201 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1202
+		trigger = { NOT = { is_orc = yes } involved_activity = { any_attending_character = { NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } involved_activity = { NOT = { has_variable = underdeep_doppel } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 1202 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1203
+		underdeep_debug_fire_effect = { ID = 1203 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1204
+		underdeep_debug_fire_effect = { ID = 1204 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1205
+		underdeep_debug_fire_effect = { ID = 1205 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1206
+		underdeep_debug_fire_effect = { ID = 1206 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1207
+		underdeep_debug_fire_effect = { ID = 1207 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1208
+		underdeep_debug_fire_effect = { ID = 1208 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1209
+		underdeep_debug_fire_effect = { ID = 1209 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1210
+		underdeep_debug_fire_effect = { ID = 1210 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1211
+		underdeep_debug_fire_effect = { ID = 1211 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1212
+		underdeep_debug_fire_effect = { ID = 1212 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1213
+		underdeep_debug_fire_effect = { ID = 1213 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_back
+		hidden_effect = { trigger_event = underdeep_debug.0001 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_close
+		underdeep_debug_close_effect = yes
+		ai_chance = { base = 0 }
+	}
+}
+
+# 0022: The Count, fortune, the Drop and the Istari
+underdeep_debug.0022 = {
+	type = activity_event
+	title = underdeep_debug_page_0022
+	desc = underdeep_debug.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = idle }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = {
+		hidden_effect = { involved_activity = { set_variable = { name = underdeep_debug_menu_open value = yes } } }
+	}
+	option = {
+		name = underdeep_debug_pick_1252
+		trigger = { involved_activity = { has_variable = underdeep_doppel var:underdeep_doppel = { is_alive = yes } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 1252 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1253
+		trigger = { involved_activity = { has_variable = underdeep_doppel var:underdeep_doppel = { is_alive = yes } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 1253 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1260
+		underdeep_debug_fire_effect = { ID = 1260 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_1403
+		underdeep_debug_fire_effect = { ID = 1403 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_8002
+		trigger = { this = character:lineofgandalf }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 8002 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_8102
+		trigger = { this = character:lineofsaruman }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 8102 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_back
+		hidden_effect = { trigger_event = underdeep_debug.0001 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_close
+		underdeep_debug_close_effect = yes
+		ai_chance = { base = 0 }
+	}
+}
+
+# 0031: Party events 5001 to 5008
+underdeep_debug.0031 = {
+	type = activity_event
+	title = underdeep_debug_page_0031
+	desc = underdeep_debug.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = idle }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = {
+		hidden_effect = { involved_activity = { set_variable = { name = underdeep_debug_menu_open value = yes } } }
+	}
+	option = {
+		name = underdeep_debug_pick_5001
+		trigger = { involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = wrathful has_trait = arrogant } } } involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 5001 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_5002
+		trigger = { involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = compassionate } } } involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 5002 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_5003
+		trigger = { involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes } } involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } involved_activity = { any_attending_character = { is_adult = yes } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 5003 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_5004
+		trigger = { involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = greedy has_trait = deceitful } } } involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 5004 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_5005
+		trigger = { involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = paranoid } } } involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 5005 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_5006
+		trigger = { involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes } } involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 5006 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_5007
+		trigger = { involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = craven } } } involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 5007 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_5008
+		trigger = { involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes } } involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 5008 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_back
+		hidden_effect = { trigger_event = underdeep_debug.0001 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_close
+		underdeep_debug_close_effect = yes
+		ai_chance = { base = 0 }
+	}
+}
+
+# 0032: Party events 5009 to 5016
+underdeep_debug.0032 = {
+	type = activity_event
+	title = underdeep_debug_page_0032
+	desc = underdeep_debug.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = idle }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = {
+		hidden_effect = { involved_activity = { set_variable = { name = underdeep_debug_menu_open value = yes } } }
+	}
+	option = {
+		name = underdeep_debug_pick_5009
+		trigger = { involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes } } involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 5009 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_5010
+		trigger = { involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = ambitious has_trait = disloyal } } } involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 5010 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_5011
+		trigger = { involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = zealous has_trait = honest has_trait = stubborn } } } involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 5011 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_5012
+		trigger = { involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = arrogant has_trait = ambitious } } } involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 5012 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_5013
+		trigger = { involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = vengeful } } } involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 5013 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_5014
+		trigger = { involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = brave has_trait = compassionate has_trait = loyal } } } involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 5014 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_5015
+		trigger = { involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes } } involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 5015 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_5016
+		trigger = { involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = content has_trait = lazy has_trait = depressed_1 } } } involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } } }
+		show_as_unavailable = { always = yes }
+		underdeep_debug_fire_effect = { ID = 5016 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_back
+		hidden_effect = { trigger_event = underdeep_debug.0001 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_close
+		underdeep_debug_close_effect = yes
+		ai_chance = { base = 0 }
+	}
+}
+
+# 0041: Bosses
+underdeep_debug.0041 = {
+	type = activity_event
+	title = underdeep_debug_page_0041
+	desc = underdeep_debug.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	left_portrait = { character = root animation = idle }
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+	}
+	immediate = {
+		hidden_effect = { involved_activity = { set_variable = { name = underdeep_debug_menu_open value = yes } } }
+	}
+	option = {
+		name = underdeep_debug_pick_6001
+		underdeep_debug_fire_effect = { ID = 6001 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_6002
+		underdeep_debug_fire_effect = { ID = 6002 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_6003
+		underdeep_debug_fire_effect = { ID = 6003 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_6004
+		underdeep_debug_fire_effect = { ID = 6004 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_6005
+		underdeep_debug_fire_effect = { ID = 6005 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_6006
+		underdeep_debug_fire_effect = { ID = 6006 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_6007
+		underdeep_debug_fire_effect = { ID = 6007 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_6008
+		underdeep_debug_fire_effect = { ID = 6008 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_6009
+		underdeep_debug_fire_effect = { ID = 6009 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_pick_6010
+		underdeep_debug_fire_effect = { ID = 6010 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_back
+		hidden_effect = { trigger_event = underdeep_debug.0001 }
+		ai_chance = { base = 0 }
+	}
+	option = {
+		name = underdeep_debug_close
+		underdeep_debug_close_effect = yes
+		ai_chance = { base = 0 }
+	}
+}

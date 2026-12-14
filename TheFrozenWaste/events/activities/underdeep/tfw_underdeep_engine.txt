@@ -36,7 +36,15 @@ underdeep_engine.0010 = {
 			limit = { is_landless_adventurer = yes }
 			involved_activity = { set_variable = { name = underdeep_supplies value = root.domicile.provisions } }
 		}
+		# Test list (debug only): after each event, go back to the list instead of drawing the next one.
 		if = {
+			limit = { involved_activity = { has_variable = underdeep_debug_menu } }
+			if = {
+				limit = { involved_activity = { NOT = { has_variable = underdeep_debug_menu_open } } }
+				trigger_event = { id = underdeep_debug.0001 days = 1 }
+			}
+		}
+		else_if = {
 			limit = { is_landless_adventurer = yes domicile.provisions <= 0 }
 			trigger_event = { id = underdeep.7002 days = 1 }
 		}

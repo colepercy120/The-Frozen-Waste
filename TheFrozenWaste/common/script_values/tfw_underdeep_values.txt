@@ -3,11 +3,11 @@
 	add = 6
 }
 
-underdeep_check_hard_lifestyle_hunter_is_troll = {
+underdeep_check_hard_lifestyle_hunter = {
 	value = underdeep_check_value
 	add = 6
 	if = {
-		limit = { OR = { has_trait = lifestyle_hunter is_troll = yes } }
+		limit = { has_trait = lifestyle_hunter }
 		add = -6
 	}
 }

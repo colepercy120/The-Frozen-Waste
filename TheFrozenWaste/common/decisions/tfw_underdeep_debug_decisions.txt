@@ -1,0 +1,82 @@
+﻿# Debug only. Opens a list of every Level 1 event and boss while an Underdeep run is going.
+underdeep_debug_decision = {
+	title = underdeep_debug_decision
+	desc = underdeep_debug_decision_desc
+	confirm_text = underdeep_debug_decision_confirm
+	selection_tooltip = underdeep_debug_decision_tooltip
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_misc.dds"
+	}
+	is_shown = {
+		debug_only = yes
+		exists = involved_activity
+		involved_activity = {
+			has_activity_type = activity_underdeep_delve
+			activity_host = root
+		}
+	}
+	effect = {
+		custom_tooltip = underdeep_debug_decision_effect_tt
+		hidden_effect = {
+			involved_activity = {
+				set_variable = { name = underdeep_debug_on value = yes }
+				set_variable = { name = underdeep_debug_menu value = yes }
+			}
+			trigger_event = underdeep_debug.0001
+		}
+	}
+	ai_potential = { always = no }
+	ai_will_do = { base = 0 }
+	ai_check_interval = 0
+}
+
+# Debug only. Quick Start: delves can start in your own domain or where you stand, with no journey to an entrance.
+# The activity reads underdeep_debug_quickstart in is_location_valid, province_score and on_start.
+underdeep_quickstart_on_decision = {
+	title = underdeep_quickstart_on_decision
+	desc = underdeep_quickstart_on_decision_desc
+	confirm_text = underdeep_quickstart_on_decision_confirm
+	selection_tooltip = underdeep_quickstart_on_decision_tooltip
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_misc.dds"
+	}
+	is_shown = {
+		debug_only = yes
+		NOT = { has_variable = underdeep_debug_quickstart }
+	}
+	effect = {
+		custom_tooltip = underdeep_quickstart_on_decision_effect_tt
+		hidden_effect = {
+			set_variable = { name = underdeep_debug_quickstart value = yes }
+			set_variable = { name = underdeep_cooldown_waived value = yes }
+		}
+	}
+	ai_potential = { always = no }
+	ai_will_do = { base = 0 }
+	ai_check_interval = 0
+}
+
+# Debug only. Turns Quick Start off again: delves need a real entrance.
+underdeep_quickstart_off_decision = {
+	title = underdeep_quickstart_off_decision
+	desc = underdeep_quickstart_off_decision_desc
+	confirm_text = underdeep_quickstart_off_decision_confirm
+	selection_tooltip = underdeep_quickstart_off_decision_tooltip
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_misc.dds"
+	}
+	is_shown = {
+		debug_only = yes
+		has_variable = underdeep_debug_quickstart
+	}
+	effect = {
+		custom_tooltip = underdeep_quickstart_off_decision_effect_tt
+		hidden_effect = {
+			remove_variable = underdeep_debug_quickstart
+			remove_variable = underdeep_cooldown_waived
+		}
+	}
+	ai_potential = { always = no }
+	ai_will_do = { base = 0 }
+	ai_check_interval = 0
+}

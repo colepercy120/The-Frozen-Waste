@@ -803,26 +803,6 @@ underdeep.1103 = {
 		ai_chance = { base = 10 }
 	}
 	option = {
-		name = underdeep.1103.e
-		flavor = underdeep.1103.e.flavor
-		trigger = {
-			is_troll = yes
-		}
-		custom_tooltip = underdeep_tt_why_is_troll
-		custom_tooltip = underdeep_tt_spared
-		send_interface_toast = {
-			type = event_toast_effect_neutral
-			title = underdeep.1103.e
-			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
-			add_prestige = 30
-			underdeep_chronicle_effect = { LINE = 1103_d }
-		}
-		add_major_progress = yes
-		underdeep_next_effect = { COUNT = 1 }
-		ai_chance = { base = 10 }
-	}
-	option = {
 		name = underdeep.1103.f
 		flavor = underdeep.1103.f.flavor
 		trigger = {
@@ -1389,11 +1369,11 @@ underdeep.1106 = {
 		name = underdeep.1106.a
 		flavor = underdeep.1106.a.flavor
 		skill = prowess
-		if = { limit = { OR = { has_trait = lifestyle_hunter is_troll = yes } } custom_tooltip = underdeep_tt_easier }
+		if = { limit = { has_trait = lifestyle_hunter } custom_tooltip = underdeep_tt_easier }
 		underdeep_supplies_only_effect = { AMOUNT = -80 }
 		duel = {
 			skill = prowess
-			value = underdeep_check_hard_lifestyle_hunter_is_troll
+			value = underdeep_check_hard_lifestyle_hunter
 			50 = {
 				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
 				desc = underdeep.1106.a.success
@@ -3604,10 +3584,9 @@ underdeep.1117 = {
 		name = underdeep.1117.g
 		flavor = underdeep.1117.g.flavor
 		trigger = {
-			OR = { is_orc = yes is_troll = yes }
+			is_orc = yes
 		}
-		if = { limit = { is_orc = yes } custom_tooltip = underdeep_tt_why_is_orc }
-		else_if = { limit = { is_troll = yes } custom_tooltip = underdeep_tt_why_is_troll }
+		custom_tooltip = underdeep_tt_why_is_orc
 		send_interface_toast = {
 			type = event_toast_effect_neutral
 			title = underdeep.1117.g
@@ -4144,10 +4123,9 @@ underdeep.1119 = {
 		name = underdeep.1119.g
 		flavor = underdeep.1119.g.flavor
 		trigger = {
-			OR = { is_orc = yes is_troll = yes }
+			is_orc = yes
 		}
-		if = { limit = { is_orc = yes } custom_tooltip = underdeep_tt_why_is_orc }
-		else_if = { limit = { is_troll = yes } custom_tooltip = underdeep_tt_why_is_troll }
+		custom_tooltip = underdeep_tt_why_is_orc
 		send_interface_toast = {
 			type = event_toast_effect_neutral
 			title = underdeep.1119.g
@@ -5977,7 +5955,7 @@ underdeep.1126 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity.activity_location = province:8105
+		OR = { involved_activity = { has_variable = underdeep_debug_on } involved_activity.activity_location = province:8105 }
 		underdeep_not_seen = { ID = 1126 }
 	}
 	immediate = {
@@ -6100,10 +6078,9 @@ underdeep.1126 = {
 		name = underdeep.1126.e
 		flavor = underdeep.1126.e.flavor
 		trigger = {
-			OR = { is_orc = yes is_troll = yes }
+			is_orc = yes
 		}
-		if = { limit = { is_orc = yes } custom_tooltip = underdeep_tt_why_is_orc }
-		else_if = { limit = { is_troll = yes } custom_tooltip = underdeep_tt_why_is_troll }
+		custom_tooltip = underdeep_tt_why_is_orc
 		send_interface_toast = {
 			type = event_toast_effect_neutral
 			title = underdeep.1126.e
@@ -6225,7 +6202,7 @@ underdeep.1127 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity.activity_location = province:8105
+		OR = { involved_activity = { has_variable = underdeep_debug_on } involved_activity.activity_location = province:8105 }
 		underdeep_not_seen = { ID = 1127 }
 	}
 	immediate = {
@@ -6497,7 +6474,7 @@ underdeep.1128 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity.activity_location = province:8075
+		OR = { involved_activity = { has_variable = underdeep_debug_on } involved_activity.activity_location = province:8075 }
 		underdeep_not_seen = { ID = 1128 }
 	}
 	immediate = {
@@ -6752,7 +6729,7 @@ underdeep.1129 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity.activity_location = province:8075
+		OR = { involved_activity = { has_variable = underdeep_debug_on } involved_activity.activity_location = province:8075 }
 		underdeep_not_seen = { ID = 1129 }
 	}
 	immediate = {
@@ -7031,7 +7008,7 @@ underdeep.1130 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity.activity_location = province:9191
+		OR = { involved_activity = { has_variable = underdeep_debug_on } involved_activity.activity_location = province:9191 }
 		underdeep_not_seen = { ID = 1130 }
 	}
 	immediate = {
@@ -7295,7 +7272,7 @@ underdeep.1131 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity.activity_location = province:9191
+		OR = { involved_activity = { has_variable = underdeep_debug_on } involved_activity.activity_location = province:9191 }
 		underdeep_not_seen = { ID = 1131 }
 	}
 	immediate = {
@@ -7563,7 +7540,7 @@ underdeep.1132 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity.activity_location = province:5038
+		OR = { involved_activity = { has_variable = underdeep_debug_on } involved_activity.activity_location = province:5038 }
 		underdeep_not_seen = { ID = 1132 }
 	}
 	immediate = {
@@ -7838,7 +7815,7 @@ underdeep.1133 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity.activity_location = province:5038
+		OR = { involved_activity = { has_variable = underdeep_debug_on } involved_activity.activity_location = province:5038 }
 		underdeep_not_seen = { ID = 1133 }
 	}
 	immediate = {
@@ -8094,6 +8071,2016 @@ underdeep.1133 = {
 			add_piety = 100
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1133_i }
+		}
+		sub_major_progress = yes
+		add_major_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+}
+
+# 1134: The Muster Yard
+underdeep.1134 = {
+	type = activity_event
+	title = underdeep.1134.t
+	desc = underdeep.1134.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	weight_multiplier = { modifier = { factor = 0.02 underdeep_seen_before = { ID = 1134 } } }
+	left_portrait = { character = root animation = paranoia }
+	right_portrait = {
+		character = scope:ud_cast_1
+		trigger = { exists = scope:ud_cast_1 }
+		animation = fear
+	}
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = fear
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = fear
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = fear
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+		underdeep_not_seen = { ID = 1134 }
+	}
+	immediate = {
+		underdeep_mark_seen_effect = { ID = 1134 }
+		underdeep_scene_cast_effect = yes
+	}
+	option = {
+		name = underdeep.1134.a
+		flavor = underdeep.1134.a.flavor
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1134.a
+			left_icon = root
+			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_chronicle_effect = { LINE = 1134_d }
+		}
+		add_minor_progress = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1134.b
+		flavor = underdeep.1134.b.flavor
+		skill = diplomacy
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = diplomacy
+			value = underdeep_check_hard
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1134.b.success
+				add_major_progress = yes
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.1134.b.success
+					left_icon = root
+					add_stress = -20
+					custom_tooltip = underdeep_tt_company_relief
+					hidden_effect = { involved_activity = { every_attending_character = { limit = { NOT = { this = root } } add_stress = -10 } } }
+					underdeep_chronicle_effect = { LINE = 1134_s }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1134.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1134.b.failure
+					left_icon = root
+					add_stress = 30
+					underdeep_crit_mind_effect = yes
+					underdeep_chronicle_effect = { LINE = 1134_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1134.c
+		flavor = underdeep.1134.c.flavor
+		skill = martial
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = martial
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1134.c.success
+				add_major_progress = yes
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.1134.c.success
+					left_icon = root
+					underdeep_boss_odds_effect = { AMOUNT = 5 }
+					underdeep_delver_xp_effect = { AMOUNT = 2 }
+					underdeep_chronicle_effect = { LINE = 1134_c_s }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1134.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				underdeep_chronicle_effect = { LINE = 1134_c_f }
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1134.d
+		flavor = underdeep.1134.d.flavor
+		trigger = {
+			has_trait = wrathful
+		}
+		trait = wrathful
+		custom_tooltip = underdeep_tt_why_wrathful
+		custom_tooltip = underdeep_tt_spared
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1134.d
+			left_icon = root
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			add_prestige = 30
+			underdeep_chronicle_effect = { LINE = 1134_d }
+		}
+		sub_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1134.e
+		flavor = underdeep.1134.e.flavor
+		trigger = {
+			is_orc = yes
+		}
+		custom_tooltip = underdeep_tt_why_is_orc
+		custom_tooltip = underdeep_tt_spared
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1134.e
+			left_icon = root
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			add_prestige = 30
+			underdeep_chronicle_effect = { LINE = 1134_d }
+		}
+		add_minor_progress = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+}
+
+# 1135: The Dry Loft
+underdeep.1135 = {
+	type = activity_event
+	title = underdeep.1135.t
+	desc = underdeep.1135.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	weight_multiplier = { modifier = { factor = 0.02 underdeep_seen_before = { ID = 1135 } } }
+	left_portrait = { character = root animation = happiness }
+	right_portrait = {
+		character = scope:ud_cast_1
+		trigger = { exists = scope:ud_cast_1 }
+		animation = thinking
+	}
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = thinking
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = thinking
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = thinking
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+		underdeep_not_seen = { ID = 1135 }
+	}
+	immediate = {
+		underdeep_mark_seen_effect = { ID = 1135 }
+		underdeep_scene_cast_effect = yes
+	}
+	option = {
+		name = underdeep.1135.a
+		flavor = underdeep.1135.a.flavor
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1135.a
+			left_icon = root
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			add_stress = -20
+			custom_tooltip = underdeep_tt_company_relief
+			hidden_effect = { involved_activity = { every_attending_character = { limit = { NOT = { this = root } } add_stress = -10 } } }
+			underdeep_chronicle_effect = { LINE = 1135_d }
+		}
+		sub_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1135.b
+		flavor = underdeep.1135.b.flavor
+		skill = martial
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = martial
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1135.b.success
+				sub_major_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.1135.b.success
+					left_icon = root
+					add_stress = -40
+					custom_tooltip = underdeep_tt_company_relief
+					hidden_effect = { involved_activity = { every_attending_character = { limit = { NOT = { this = root } } add_stress = -20 } } }
+					underdeep_chronicle_effect = { LINE = 1135_s }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1135.b.failure
+				add_major_peril = yes
+				underdeep_chronicle_effect = { LINE = 1135_f }
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1135.c
+		flavor = underdeep.1135.c.flavor
+		skill = diplomacy
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = diplomacy
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1135.c.success
+				add_major_progress = yes
+				underdeep_chronicle_effect = { LINE = 1135_c_s }
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1135.c.failure
+				sub_major_progress = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1135.c.failure
+					left_icon = root
+					underdeep_company_stress_effect = { AMOUNT = 30 HALF = 15 }
+					underdeep_chronicle_effect = { LINE = 1135_c_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1135.d
+		flavor = underdeep.1135.d.flavor
+		trigger = {
+			has_trait = lazy
+		}
+		trait = lazy
+		custom_tooltip = underdeep_tt_why_lazy
+		custom_tooltip = underdeep_tt_spared
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1135.d
+			left_icon = root
+			add_stress = -40
+			underdeep_chronicle_effect = { LINE = 1135_d }
+		}
+		sub_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1135.e
+		flavor = underdeep.1135.e.flavor
+		trigger = {
+			is_hobbit = yes
+		}
+		custom_tooltip = underdeep_tt_why_is_hobbit
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1135.e
+			left_icon = root
+			if = {
+				limit = { is_landless_adventurer = yes }
+				underdeep_supplies_only_effect = { AMOUNT = 100 }
+			}
+			else = {
+				underdeep_loot_effect = { AMOUNT = 10 }
+			}
+			add_prestige = 30
+			underdeep_chronicle_effect = { LINE = 1135_e }
+		}
+		add_minor_progress = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+}
+
+# 1136: The Last Stall
+underdeep.1136 = {
+	type = activity_event
+	title = underdeep.1136.t
+	desc = underdeep.1136.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	weight_multiplier = { modifier = { factor = 0.02 underdeep_seen_before = { ID = 1136 } } }
+	left_portrait = { character = root animation = personality_bold }
+	right_portrait = {
+		character = scope:ud_cast_1
+		trigger = { exists = scope:ud_cast_1 }
+		animation = worry
+	}
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = worry
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = worry
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = worry
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+		underdeep_not_seen = { ID = 1136 }
+	}
+	immediate = {
+		underdeep_mark_seen_effect = { ID = 1136 }
+		underdeep_scene_cast_effect = yes
+	}
+	option = {
+		name = underdeep.1136.a
+		flavor = underdeep.1136.a.flavor
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1136.a
+			left_icon = root
+			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_chronicle_effect = { LINE = 1136_d }
+		}
+		add_minor_progress = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1136.b
+		flavor = underdeep.1136.b.flavor
+		skill = intrigue
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = intrigue
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1136.b.success
+				add_major_progress = yes
+				sub_minor_peril = yes
+				underdeep_chronicle_effect = { LINE = 1136_s }
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1136.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1136.b.failure
+					left_icon = root
+					underdeep_random_member_wound_effect = yes
+					underdeep_chronicle_effect = { LINE = 1136_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1136.c
+		flavor = underdeep.1136.c.flavor
+		skill = martial
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = martial
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1136.c.success
+				add_major_progress = yes
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.1136.c.success
+					left_icon = root
+					add_prestige = 50
+					underdeep_chronicle_effect = { LINE = 1136_c_s }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1136.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1136.c.failure
+					left_icon = root
+					underdeep_wound_effect = yes
+					underdeep_chronicle_effect = { LINE = 1136_c_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1136.d
+		flavor = underdeep.1136.d.flavor
+		trigger = {
+			has_trait = compassionate
+		}
+		trait = compassionate
+		custom_tooltip = underdeep_tt_why_compassionate
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1136.d
+			left_icon = root
+			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			add_stress = -20
+			underdeep_chronicle_effect = { LINE = 1136_e }
+		}
+		sub_major_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1136.e
+		flavor = underdeep.1136.e.flavor
+		trigger = {
+			has_trait = lifestyle_hunter
+		}
+		trait = lifestyle_hunter
+		custom_tooltip = underdeep_tt_why_lifestyle_hunter
+		custom_tooltip = underdeep_tt_spared
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1136.e
+			left_icon = root
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_hunter TRACK = hunter VALUE = 30 }
+			underdeep_chronicle_effect = { LINE = 1136_h }
+		}
+		add_minor_progress = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+}
+
+# 1137: The Knotted Cords
+underdeep.1137 = {
+	type = activity_event
+	title = underdeep.1137.t
+	desc = underdeep.1137.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	weight_multiplier = { modifier = { factor = 0.02 underdeep_seen_before = { ID = 1137 } } }
+	left_portrait = { character = root animation = scheme }
+	right_portrait = {
+		character = scope:ud_cast_1
+		trigger = { exists = scope:ud_cast_1 }
+		animation = admiration
+	}
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = admiration
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = admiration
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = admiration
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+		underdeep_not_seen = { ID = 1137 }
+	}
+	immediate = {
+		underdeep_mark_seen_effect = { ID = 1137 }
+		underdeep_scene_cast_effect = yes
+	}
+	option = {
+		name = underdeep.1137.a
+		flavor = underdeep.1137.a.flavor
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1137.a
+			left_icon = root
+			underdeep_treasure_loot_effect = { AMOUNT = 40 PLUNDER = 70 }
+			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_chronicle_effect = { LINE = 1137_d }
+		}
+		add_minor_progress = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1137.b
+		flavor = underdeep.1137.b.flavor
+		skill = stewardship
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = stewardship
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1137.b.success
+				add_major_progress = yes
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.1137.b.success
+					left_icon = root
+					underdeep_treasure_loot_effect = { AMOUNT = 80 PLUNDER = 110 }
+					underdeep_chronicle_effect = { LINE = 1137_s }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1137.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				underdeep_chronicle_effect = { LINE = 1137_f }
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1137.c
+		flavor = underdeep.1137.c.flavor
+		skill = diplomacy
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = diplomacy
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1137.c.success
+				add_major_progress = yes
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.1137.c.success
+					left_icon = root
+					underdeep_treasure_loot_effect = { AMOUNT = 40 PLUNDER = 70 }
+					underdeep_company_opinion_effect = { MOD = good }
+					add_stress = -20
+					underdeep_chronicle_effect = { LINE = 1137_c_s }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1137.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1137.c.failure
+					left_icon = root
+					underdeep_company_opinion_effect = { MOD = bad }
+					underdeep_chronicle_effect = { LINE = 1137_c_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1137.d
+		flavor = underdeep.1137.d.flavor
+		trigger = {
+			has_trait = just
+		}
+		trait = just
+		custom_tooltip = underdeep_tt_why_just
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1137.d
+			left_icon = root
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			add_piety = 100
+			add_stress = -20
+			underdeep_chronicle_effect = { LINE = 1137_j }
+		}
+		sub_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1137.e
+		flavor = underdeep.1137.e.flavor
+		trigger = {
+			is_elf = yes
+		}
+		custom_tooltip = underdeep_tt_why_is_elf
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1137.e
+			left_icon = root
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_loot_effect = { AMOUNT = 50 }
+			add_prestige = 100
+			underdeep_chronicle_effect = { LINE = 1137_e }
+		}
+		add_minor_progress = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+}
+
+# 1138: The Swept Floor
+underdeep.1138 = {
+	type = activity_event
+	title = underdeep.1138.t
+	desc = underdeep.1138.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	weight_multiplier = { modifier = { factor = 0.02 underdeep_seen_before = { ID = 1138 } } }
+	left_portrait = { character = root animation = paranoia }
+	right_portrait = {
+		character = scope:ud_cast_1
+		trigger = { exists = scope:ud_cast_1 }
+		animation = fear
+	}
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = fear
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = fear
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = fear
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+		underdeep_not_seen = { ID = 1138 }
+	}
+	immediate = {
+		underdeep_mark_seen_effect = { ID = 1138 }
+		underdeep_scene_cast_effect = yes
+	}
+	option = {
+		name = underdeep.1138.a
+		flavor = underdeep.1138.a.flavor
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1138.a
+			left_icon = root
+			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_chronicle_effect = { LINE = 1138_d }
+		}
+		add_minor_progress = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1138.b
+		flavor = underdeep.1138.b.flavor
+		skill = intrigue
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = intrigue
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1138.b.success
+				add_major_progress = yes
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.1138.b.success
+					left_icon = root
+					underdeep_delver_xp_effect = { AMOUNT = 2 }
+					underdeep_chronicle_effect = { LINE = 1138_s }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1138.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1138.b.failure
+					left_icon = root
+					add_stress = 30
+					underdeep_crit_mind_effect = yes
+					underdeep_chronicle_effect = { LINE = 1138_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1138.c
+		flavor = underdeep.1138.c.flavor
+		skill = diplomacy
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = diplomacy
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1138.c.success
+				add_major_progress = yes
+				sub_minor_peril = yes
+				underdeep_chronicle_effect = { LINE = 1138_c_s }
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1138.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1138.c.failure
+					left_icon = root
+					underdeep_company_stress_effect = { AMOUNT = 30 HALF = 15 }
+					underdeep_chronicle_effect = { LINE = 1138_c_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1138.d
+		flavor = underdeep.1138.d.flavor
+		trigger = {
+			has_trait = diligent
+		}
+		trait = diligent
+		custom_tooltip = underdeep_tt_why_diligent
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1138.d
+			left_icon = root
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			add_stress = -20
+			add_prestige = 30
+			underdeep_chronicle_effect = { LINE = 1138_e }
+		}
+		sub_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1138.e
+		flavor = underdeep.1138.e.flavor
+		trigger = {
+			has_trait = impatient
+		}
+		trait = impatient
+		custom_tooltip = underdeep_tt_why_impatient
+		custom_tooltip = underdeep_tt_spared
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_chronicle_effect = { LINE = 1138_i }
+		add_minor_progress = yes
+		add_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+}
+
+# 1139: The Laden Sledge
+underdeep.1139 = {
+	type = activity_event
+	title = underdeep.1139.t
+	desc = underdeep.1139.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	weight_multiplier = { modifier = { factor = 0.02 underdeep_seen_before = { ID = 1139 } } }
+	left_portrait = { character = root animation = scheme }
+	right_portrait = {
+		character = scope:ud_cast_1
+		trigger = { exists = scope:ud_cast_1 }
+		animation = admiration
+	}
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = admiration
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = admiration
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = admiration
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+		underdeep_not_seen = { ID = 1139 }
+	}
+	immediate = {
+		underdeep_mark_seen_effect = { ID = 1139 }
+		underdeep_scene_cast_effect = yes
+	}
+	option = {
+		name = underdeep.1139.a
+		flavor = underdeep.1139.a.flavor
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1139.a
+			left_icon = root
+			underdeep_treasure_loot_effect = { AMOUNT = 40 PLUNDER = 70 }
+			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_chronicle_effect = { LINE = 1139_d }
+		}
+		add_minor_progress = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1139.b
+		flavor = underdeep.1139.b.flavor
+		skill = prowess
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = prowess
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1139.b.success
+				add_major_progress = yes
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.1139.b.success
+					left_icon = root
+					underdeep_treasure_loot_effect = { AMOUNT = 80 PLUNDER = 110 }
+					underdeep_chronicle_effect = { LINE = 1139_s }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1139.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1139.b.failure
+					left_icon = root
+					underdeep_crit_body_effect = yes
+					underdeep_chronicle_effect = { LINE = 1139_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1139.c
+		flavor = underdeep.1139.c.flavor
+		skill = learning
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = learning
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1139.c.success
+				add_major_progress = yes
+				sub_minor_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.1139.c.success
+					left_icon = root
+					underdeep_delver_xp_effect = { AMOUNT = 2 }
+					underdeep_chronicle_effect = { LINE = 1139_c_s }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1139.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1139.c.failure
+					left_icon = root
+					add_stress = 30
+					underdeep_chronicle_effect = { LINE = 1139_c_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1139.d
+		flavor = underdeep.1139.d.flavor
+		trigger = {
+			has_trait = greedy
+		}
+		trait = greedy
+		custom_tooltip = underdeep_tt_why_greedy
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1139.d
+			left_icon = root
+			underdeep_treasure_loot_effect = { AMOUNT = 100 PLUNDER = 130 }
+			add_stress = -15
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_chronicle_effect = { LINE = 1139_g }
+		}
+		add_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1139.e
+		flavor = underdeep.1139.e.flavor
+		trigger = {
+			has_trait = paranoid
+		}
+		trait = paranoid
+		custom_tooltip = underdeep_tt_why_paranoid
+		custom_tooltip = underdeep_tt_spared
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_chronicle_effect = { LINE = 1139_p }
+		add_minor_progress = yes
+		sub_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+}
+
+# 1140: The Drying Room
+underdeep.1140 = {
+	type = activity_event
+	title = underdeep.1140.t
+	desc = underdeep.1140.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	weight_multiplier = { modifier = { factor = 0.02 underdeep_seen_before = { ID = 1140 } } }
+	left_portrait = { character = root animation = happiness }
+	right_portrait = {
+		character = scope:ud_cast_1
+		trigger = { exists = scope:ud_cast_1 }
+		animation = thinking
+	}
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = thinking
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = thinking
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = thinking
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+		underdeep_not_seen = { ID = 1140 }
+	}
+	immediate = {
+		underdeep_mark_seen_effect = { ID = 1140 }
+		underdeep_scene_cast_effect = yes
+	}
+	option = {
+		name = underdeep.1140.a
+		flavor = underdeep.1140.a.flavor
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1140.a
+			left_icon = root
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			add_stress = -20
+			custom_tooltip = underdeep_tt_company_relief
+			hidden_effect = { involved_activity = { every_attending_character = { limit = { NOT = { this = root } } add_stress = -10 } } }
+			underdeep_chronicle_effect = { LINE = 1140_d }
+		}
+		sub_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1140.b
+		flavor = underdeep.1140.b.flavor
+		skill = stewardship
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = stewardship
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1140.b.success
+				add_major_progress = yes
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.1140.b.success
+					left_icon = root
+					add_stress = -30
+					custom_tooltip = underdeep_tt_company_relief
+					hidden_effect = { involved_activity = { every_attending_character = { limit = { NOT = { this = root } } add_stress = -15 } } }
+					underdeep_chronicle_effect = { LINE = 1140_s }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1140.b.failure
+				sub_major_progress = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1140.b.failure
+					left_icon = root
+					underdeep_supplies_only_effect = { AMOUNT = -150 }
+					underdeep_company_stress_effect = { AMOUNT = 20 HALF = 10 }
+					underdeep_chronicle_effect = { LINE = 1140_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1140.c
+		flavor = underdeep.1140.c.flavor
+		skill = learning
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = learning
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1140.c.success
+				add_major_progress = yes
+				sub_minor_peril = yes
+				underdeep_chronicle_effect = { LINE = 1140_c_s }
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1140.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1140.c.failure
+					left_icon = root
+					add_stress = 30
+					underdeep_chronicle_effect = { LINE = 1140_c_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1140.d
+		flavor = underdeep.1140.d.flavor
+		trigger = {
+			has_trait = patient
+		}
+		trait = patient
+		custom_tooltip = underdeep_tt_why_patient
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1140.d
+			left_icon = root
+			underdeep_supplies_only_effect = { AMOUNT = -160 }
+			add_stress = -40
+			custom_tooltip = underdeep_tt_company_relief
+			hidden_effect = { involved_activity = { every_attending_character = { limit = { NOT = { this = root } } add_stress = -20 } } }
+			underdeep_chronicle_effect = { LINE = 1140_p }
+		}
+		sub_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1140.e
+		flavor = underdeep.1140.e.flavor
+		trigger = {
+			is_orc = yes
+		}
+		custom_tooltip = underdeep_tt_why_is_orc
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1140.e
+			left_icon = root
+			underdeep_delver_xp_effect = { AMOUNT = 1 }
+			add_prestige = 30
+			underdeep_chronicle_effect = { LINE = 1140_e }
+		}
+		add_minor_progress = yes
+		sub_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+}
+
+# 1141: The Notched Post
+underdeep.1141 = {
+	type = activity_event
+	title = underdeep.1141.t
+	desc = underdeep.1141.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	weight_multiplier = { modifier = { factor = 0.02 underdeep_seen_before = { ID = 1141 } } }
+	left_portrait = { character = root animation = paranoia }
+	right_portrait = {
+		character = scope:ud_cast_1
+		trigger = { exists = scope:ud_cast_1 }
+		animation = fear
+	}
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = fear
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = fear
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = fear
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+		underdeep_not_seen = { ID = 1141 }
+	}
+	immediate = {
+		underdeep_mark_seen_effect = { ID = 1141 }
+		underdeep_scene_cast_effect = yes
+	}
+	option = {
+		name = underdeep.1141.a
+		flavor = underdeep.1141.a.flavor
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1141.a
+			left_icon = root
+			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_chronicle_effect = { LINE = 1141_d }
+		}
+		add_minor_progress = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1141.b
+		flavor = underdeep.1141.b.flavor
+		skill = learning
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = learning
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1141.b.success
+				add_major_progress = yes
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.1141.b.success
+					left_icon = root
+					underdeep_delver_xp_effect = { AMOUNT = 2 }
+					underdeep_chronicle_effect = { LINE = 1141_s }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1141.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1141.b.failure
+					left_icon = root
+					add_stress = 30
+					underdeep_crit_mind_effect = yes
+					underdeep_chronicle_effect = { LINE = 1141_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1141.c
+		flavor = underdeep.1141.c.flavor
+		skill = martial
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = martial
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1141.c.success
+				add_major_progress = yes
+				sub_minor_peril = yes
+				underdeep_chronicle_effect = { LINE = 1141_c_s }
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1141.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1141.c.failure
+					left_icon = root
+					underdeep_company_stress_effect = { AMOUNT = 30 HALF = 15 }
+					underdeep_chronicle_effect = { LINE = 1141_c_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1141.d
+		flavor = underdeep.1141.d.flavor
+		trigger = {
+			has_trait = cynical
+		}
+		trait = cynical
+		custom_tooltip = underdeep_tt_why_cynical
+		custom_tooltip = underdeep_tt_spared
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_chronicle_effect = { LINE = 1141_y }
+		add_minor_progress = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1141.e
+		flavor = underdeep.1141.e.flavor
+		trigger = {
+			has_trait = brave
+		}
+		trait = brave
+		custom_tooltip = underdeep_tt_why_brave
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1141.e
+			left_icon = root
+			add_prestige = 50
+			add_stress = -10
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_chronicle_effect = { LINE = 1141_b }
+		}
+		add_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+}
+
+# 1142: The Last Basin
+underdeep.1142 = {
+	type = activity_event
+	title = underdeep.1142.t
+	desc = underdeep.1142.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	weight_multiplier = { modifier = { factor = 0.02 underdeep_seen_before = { ID = 1142 } } }
+	left_portrait = { character = root animation = worry }
+	right_portrait = {
+		character = scope:tfw_ud_turned
+		trigger = { exists = scope:tfw_ud_turned }
+		animation = pain
+	}
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = fear
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = fear
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = fear
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+		underdeep_not_seen = { ID = 1142 }
+		# Each character frees at most one Moriondor.
+		NOT = { has_character_flag = tfw_ud_freed_moriondor }
+	}
+	immediate = {
+		underdeep_mark_seen_effect = { ID = 1142 }
+		underdeep_scene_cast_effect = yes
+		# One of the first Orcs, never finished. It joins the court if saved and is removed otherwise.
+		create_character = {
+			age = 40
+			culture = culture:adlantrim
+			faith = faith:faith_unbowed
+			location = root.location
+			dynasty = none
+			trait = orc_father
+			save_scope_as = tfw_ud_turned
+		}
+	}
+	option = {
+		name = underdeep.1142.a
+		flavor = underdeep.1142.a.flavor
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1142.a
+			left_icon = root
+			underdeep_company_stress_effect = { AMOUNT = 20 HALF = 10 }
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_chronicle_effect = { LINE = 1142_d }
+		}
+		add_minor_progress = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1142.b
+		flavor = underdeep.1142.b.flavor
+		skill = learning
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = learning
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1142.b.success
+				add_major_progress = yes
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.1142.b.success
+					left_icon = root
+					underdeep_delver_xp_effect = { AMOUNT = 2 }
+					underdeep_chronicle_effect = { LINE = 1142_s }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1142.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1142.b.failure
+					left_icon = root
+					add_stress = 40
+					underdeep_crit_mind_effect = yes
+					underdeep_chronicle_effect = { LINE = 1142_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1142.c
+		flavor = underdeep.1142.c.flavor
+		skill = diplomacy
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = diplomacy
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1142.c.success
+				add_major_progress = yes
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.1142.c.success
+					left_icon = root
+					add_courtier = scope:tfw_ud_turned
+					hidden_effect = {
+						add_character_flag = tfw_ud_freed_moriondor
+						scope:tfw_ud_turned = { add_character_flag = tfw_ud_turned_saved }
+					}
+					underdeep_chronicle_effect = { LINE = 1142_c_s }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1142.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1142.c.failure
+					left_icon = root
+					underdeep_company_stress_effect = { AMOUNT = 30 HALF = 15 }
+					underdeep_chronicle_effect = { LINE = 1142_c_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1142.d
+		flavor = underdeep.1142.d.flavor
+		trigger = {
+			has_trait = compassionate
+		}
+		trait = compassionate
+		custom_tooltip = underdeep_tt_why_compassionate
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1142.d
+			left_icon = root
+			add_courtier = scope:tfw_ud_turned
+			hidden_effect = {
+				add_character_flag = tfw_ud_freed_moriondor
+				scope:tfw_ud_turned = { add_character_flag = tfw_ud_turned_saved }
+			}
+			add_stress = -20
+			underdeep_supplies_only_effect = { AMOUNT = -160 }
+			underdeep_chronicle_effect = { LINE = 1142_h }
+		}
+		add_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1142.e
+		flavor = underdeep.1142.e.flavor
+		trigger = {
+			is_elf = yes
+		}
+		custom_tooltip = underdeep_tt_why_is_elf
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1142.e
+			left_icon = root
+			add_stress = 20
+			underdeep_delver_xp_effect = { AMOUNT = 2 }
+			underdeep_chronicle_effect = { LINE = 1142_l }
+		}
+		add_minor_progress = yes
+		sub_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	after = {
+		scope:tfw_ud_turned ?= { if = { limit = { is_alive = yes NOT = { has_character_flag = tfw_ud_turned_saved } } silent_disappearance_effect = yes } }
+	}
+}
+
+# 1143: The Laid Table
+underdeep.1143 = {
+	type = activity_event
+	title = underdeep.1143.t
+	desc = underdeep.1143.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	weight_multiplier = { modifier = { factor = 0.02 underdeep_seen_before = { ID = 1143 } } }
+	left_portrait = { character = root animation = paranoia }
+	right_portrait = {
+		character = scope:ud_cast_1
+		trigger = { exists = scope:ud_cast_1 }
+		animation = fear
+	}
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = fear
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = fear
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = fear
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+		underdeep_not_seen = { ID = 1143 }
+	}
+	immediate = {
+		underdeep_mark_seen_effect = { ID = 1143 }
+		underdeep_scene_cast_effect = yes
+	}
+	option = {
+		name = underdeep.1143.a
+		flavor = underdeep.1143.a.flavor
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1143.a
+			left_icon = root
+			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_chronicle_effect = { LINE = 1143_d }
+		}
+		add_minor_progress = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1143.b
+		flavor = underdeep.1143.b.flavor
+		skill = intrigue
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = intrigue
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1143.b.success
+				add_major_progress = yes
+				sub_minor_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.1143.b.success
+					left_icon = root
+					underdeep_delver_xp_effect = { AMOUNT = 2 }
+					underdeep_chronicle_effect = { LINE = 1143_s }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1143.b.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1143.b.failure
+					left_icon = root
+					add_stress = 30
+					underdeep_chronicle_effect = { LINE = 1143_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1143.c
+		flavor = underdeep.1143.c.flavor
+		skill = martial
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = martial
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1143.c.success
+				add_major_progress = yes
+				underdeep_chronicle_effect = { LINE = 1143_c_s }
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1143.c.failure
+				sub_major_progress = yes
+				add_major_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1143.c.failure
+					left_icon = root
+					underdeep_company_stress_effect = { AMOUNT = 30 HALF = 15 }
+					underdeep_chronicle_effect = { LINE = 1143_c_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1143.d
+		flavor = underdeep.1143.d.flavor
+		trigger = {
+			has_trait = gluttonous
+		}
+		trait = gluttonous
+		custom_tooltip = underdeep_tt_why_gluttonous
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1143.d
+			left_icon = root
+			add_stress = -30
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_chronicle_effect = { LINE = 1143_g }
+		}
+		add_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1143.e
+		flavor = underdeep.1143.e.flavor
+		trigger = {
+			is_orc = yes
+		}
+		custom_tooltip = underdeep_tt_why_is_orc
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1143.e
+			left_icon = root
+			add_prestige = 30
+			add_dread = 10
+			underdeep_chronicle_effect = { LINE = 1143_o }
+		}
+		add_minor_progress = yes
+		add_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+}
+
+# 1144: The Empty Shackles
+underdeep.1144 = {
+	type = activity_event
+	title = underdeep.1144.t
+	desc = underdeep.1144.desc
+	theme = dread
+	override_background = { reference = fp3_cave }
+	weight_multiplier = { modifier = { factor = 0.02 underdeep_seen_before = { ID = 1144 } } }
+	left_portrait = { character = root animation = fear }
+	right_portrait = {
+		character = scope:ud_cast_1
+		trigger = { exists = scope:ud_cast_1 }
+		animation = fear
+	}
+	lower_left_portrait = {
+		character = scope:ud_cast_2
+		trigger = { exists = scope:ud_cast_2 }
+		animation = fear
+	}
+	lower_center_portrait = {
+		character = scope:ud_cast_3
+		trigger = { exists = scope:ud_cast_3 }
+		animation = fear
+	}
+	lower_right_portrait = {
+		character = scope:ud_cast_4
+		trigger = { exists = scope:ud_cast_4 }
+		animation = fear
+	}
+	widgets = {
+		widget = {
+			gui = "tfw_underdeeps"
+			container = "custom_widgets_container"
+		}
+		widget = {
+			is_shown = { is_landless_adventurer = yes }
+			gui = "tfw_event_window_widget_underdeep_status"
+			container = "custom_widgets_container"
+		}
+	}
+	trigger = {
+		exists = involved_activity
+		underdeep_not_seen = { ID = 1144 }
+	}
+	immediate = {
+		underdeep_mark_seen_effect = { ID = 1144 }
+		underdeep_scene_cast_effect = yes
+		# How many dead hang on the wall, shown through underdeep_1144_dead_count.
+		random_list = {
+			1 = { set_variable = { name = ud_1144_dead value = 7 } }
+			1 = { set_variable = { name = ud_1144_dead value = 9 } }
+			1 = { set_variable = { name = ud_1144_dead value = 11 } }
+		}
+	}
+	option = {
+		name = underdeep.1144.a
+		flavor = underdeep.1144.a.flavor
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1144.a
+			left_icon = root
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			add_stress = 10
+			underdeep_chronicle_effect = { LINE = 1144_a }
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1144.b
+		flavor = underdeep.1144.b.flavor
+		skill = learning
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = learning
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1144.b.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.1144.b.success
+					left_icon = root
+					add_stress = -30
+					add_piety = 50
+					underdeep_chronicle_effect = { LINE = 1144_b_s }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1144.b.failure
+				add_minor_peril = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1144.b.failure
+					left_icon = root
+					add_stress = 30
+					underdeep_chronicle_effect = { LINE = 1144_b_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1144.c
+		flavor = underdeep.1144.c.flavor
+		trigger = {
+			is_human = yes
+		}
+		custom_tooltip = underdeep_tt_why_is_human
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1144.c
+			left_icon = root
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			add_prestige = 30
+			underdeep_chronicle_effect = { LINE = 1144_c }
+		}
+		add_minor_progress = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1144.d
+		flavor = underdeep.1144.d.flavor
+		skill = stewardship
+		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		duel = {
+			skill = stewardship
+			value = underdeep_check_value
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = 3.5 min = -49 }
+				desc = underdeep.1144.d.success
+				send_interface_toast = {
+					type = event_toast_effect_good
+					title = underdeep.1144.d.success
+					left_icon = root
+					add_piety = 50
+					underdeep_company_opinion_effect = { MOD = good }
+					underdeep_chronicle_effect = { LINE = 1144_d_s }
+				}
+			}
+			50 = {
+				compare_modifier = { value = scope:duel_value multiplier = -3.5 min = -49 }
+				desc = underdeep.1144.d.failure
+				sub_minor_progress = yes
+				send_interface_toast = {
+					type = event_toast_effect_bad
+					title = underdeep.1144.d.failure
+					left_icon = root
+					add_stress = 20
+					underdeep_chronicle_effect = { LINE = 1144_d_f }
+				}
+			}
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1144.e
+		flavor = underdeep.1144.e.flavor
+		trigger = {
+			OR = { has_trait = lunatic_1 has_trait = lunatic_genetic }
+		}
+		if = { limit = { has_trait = lunatic_1 } custom_tooltip = underdeep_tt_why_lunatic_1 }
+		else_if = { limit = { has_trait = lunatic_genetic } custom_tooltip = underdeep_tt_why_lunatic_genetic }
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1144.e
+			left_icon = root
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			add_stress = -40
+			add_dread = 10
+			underdeep_company_opinion_effect = { MOD = bad }
+			underdeep_chronicle_effect = { LINE = 1144_e }
+		}
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1144.f
+		flavor = underdeep.1144.f.flavor
+		trigger = {
+			has_activity_intent = underdeep_cleanse_intent
+		}
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1144.f
+			left_icon = root
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			add_piety = 100
+			add_stress = 15
+			underdeep_boss_odds_effect = { AMOUNT = 20 }
+			underdeep_chronicle_effect = { LINE = 1144_f }
+		}
+		sub_minor_peril = yes
+		underdeep_next_effect = { COUNT = 1 }
+		ai_chance = { base = 10 }
+	}
+	option = {
+		name = underdeep.1144.g
+		flavor = underdeep.1144.g.flavor
+		trigger = {
+			has_activity_intent = underdeep_commune_intent
+		}
+		reason = activity_intent
+		custom_tooltip = available_because_intent_tt
+		send_interface_toast = {
+			type = event_toast_effect_neutral
+			title = underdeep.1144.g
+			left_icon = root
+			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			add_dread = 10
+			add_piety = 100
+			add_stress = 30
+			underdeep_chronicle_effect = { LINE = 1144_g }
 		}
 		sub_major_progress = yes
 		add_major_peril = yes
@@ -9630,17 +11617,17 @@ underdeep.5001 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = wrathful has_trait = arrogant } } }
-		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = wrathful has_trait = arrogant } } }
+		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		underdeep_not_seen = { ID = 5001 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 5001 }
-		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = wrathful has_trait = arrogant } } alternative_limit = { NOT = { this = root } } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
+		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = wrathful has_trait = arrogant } } alternative_limit = { NOT = { this = root } is_ai = yes } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
 		involved_activity = {
 			random_attending_character = {
-				limit = { is_adult = yes location = root.location NOT = { this = root } NOT = { this = scope:delver } }
-				alternative_limit = { NOT = { this = root } NOT = { this = scope:delver } }
+				limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
+				alternative_limit = { NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
 				save_scope_as = delver_two
 			}
 		}
@@ -9806,17 +11793,17 @@ underdeep.5002 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = compassionate } } }
-		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = compassionate } } }
+		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		underdeep_not_seen = { ID = 5002 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 5002 }
-		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = compassionate } } alternative_limit = { NOT = { this = root } } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
+		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = compassionate } } alternative_limit = { NOT = { this = root } is_ai = yes } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
 		involved_activity = {
 			random_attending_character = {
-				limit = { is_adult = yes location = root.location NOT = { this = root } NOT = { this = scope:delver } }
-				alternative_limit = { NOT = { this = root } NOT = { this = scope:delver } }
+				limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
+				alternative_limit = { NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
 				save_scope_as = delver_two
 			}
 		}
@@ -9930,18 +11917,18 @@ underdeep.5003 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } } }
-		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes } }
+		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		involved_activity = { any_attending_character = { is_adult = yes } }
 		underdeep_not_seen = { ID = 5003 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 5003 }
-		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } } alternative_limit = { NOT = { this = root } } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } modifier = { add = 100 any_secret = { NOT = { is_known_by = root } } } } save_scope_as = delver } }
+		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes } alternative_limit = { NOT = { this = root } is_ai = yes } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } modifier = { add = 100 any_secret = { NOT = { is_known_by = root } } } } save_scope_as = delver } }
 		involved_activity = {
 			random_attending_character = {
-				limit = { is_adult = yes location = root.location NOT = { this = root } NOT = { this = scope:delver } }
-				alternative_limit = { NOT = { this = root } NOT = { this = scope:delver } }
+				limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
+				alternative_limit = { NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
 				save_scope_as = delver_two
 			}
 		}
@@ -10061,17 +12048,17 @@ underdeep.5004 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = greedy has_trait = deceitful } } }
-		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = greedy has_trait = deceitful } } }
+		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		underdeep_not_seen = { ID = 5004 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 5004 }
-		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = greedy has_trait = deceitful } } alternative_limit = { NOT = { this = root } } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
+		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = greedy has_trait = deceitful } } alternative_limit = { NOT = { this = root } is_ai = yes } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
 		involved_activity = {
 			random_attending_character = {
-				limit = { is_adult = yes location = root.location NOT = { this = root } NOT = { this = scope:delver } OR = { has_trait = honest has_trait = just } }
-				alternative_limit = { NOT = { this = root } NOT = { this = scope:delver } }
+				limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes NOT = { this = scope:delver } OR = { has_trait = honest has_trait = just } }
+				alternative_limit = { NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
 				save_scope_as = delver_two
 			}
 		}
@@ -10204,17 +12191,17 @@ underdeep.5005 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = paranoid } } }
-		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = paranoid } } }
+		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		underdeep_not_seen = { ID = 5005 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 5005 }
-		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = paranoid } } alternative_limit = { NOT = { this = root } } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
+		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = paranoid } } alternative_limit = { NOT = { this = root } is_ai = yes } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
 		involved_activity = {
 			random_attending_character = {
-				limit = { is_adult = yes location = root.location NOT = { this = root } NOT = { this = scope:delver } }
-				alternative_limit = { NOT = { this = root } NOT = { this = scope:delver } }
+				limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
+				alternative_limit = { NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
 				save_scope_as = delver_two
 			}
 		}
@@ -10360,17 +12347,17 @@ underdeep.5006 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } } }
-		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes } }
+		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		underdeep_not_seen = { ID = 5006 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 5006 }
-		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } } alternative_limit = { NOT = { this = root } } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
+		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes } alternative_limit = { NOT = { this = root } is_ai = yes } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
 		involved_activity = {
 			random_attending_character = {
-				limit = { is_adult = yes location = root.location NOT = { this = root } NOT = { this = scope:delver } }
-				alternative_limit = { NOT = { this = root } NOT = { this = scope:delver } }
+				limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
+				alternative_limit = { NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
 				save_scope_as = delver_two
 			}
 		}
@@ -10501,17 +12488,17 @@ underdeep.5007 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = craven } } }
-		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = craven } } }
+		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		underdeep_not_seen = { ID = 5007 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 5007 }
-		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = craven } } alternative_limit = { NOT = { this = root } } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
+		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = craven } } alternative_limit = { NOT = { this = root } is_ai = yes } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
 		involved_activity = {
 			random_attending_character = {
-				limit = { is_adult = yes location = root.location NOT = { this = root } NOT = { this = scope:delver } OR = { has_trait = brave } }
-				alternative_limit = { NOT = { this = root } NOT = { this = scope:delver } }
+				limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes NOT = { this = scope:delver } OR = { has_trait = brave } }
+				alternative_limit = { NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
 				save_scope_as = delver_two
 			}
 		}
@@ -10638,17 +12625,17 @@ underdeep.5008 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } } }
-		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes } }
+		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		underdeep_not_seen = { ID = 5008 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 5008 }
-		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } } alternative_limit = { NOT = { this = root } } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
+		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes } alternative_limit = { NOT = { this = root } is_ai = yes } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
 		involved_activity = {
 			random_attending_character = {
-				limit = { is_adult = yes location = root.location NOT = { this = root } NOT = { this = scope:delver } }
-				alternative_limit = { NOT = { this = root } NOT = { this = scope:delver } }
+				limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
+				alternative_limit = { NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
 				save_scope_as = delver_two
 			}
 		}
@@ -10749,17 +12736,17 @@ underdeep.5009 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } } }
-		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes } }
+		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		underdeep_not_seen = { ID = 5009 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 5009 }
-		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } } alternative_limit = { NOT = { this = root } } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
+		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes } alternative_limit = { NOT = { this = root } is_ai = yes } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
 		involved_activity = {
 			random_attending_character = {
-				limit = { is_adult = yes location = root.location NOT = { this = root } NOT = { this = scope:delver } }
-				alternative_limit = { NOT = { this = root } NOT = { this = scope:delver } }
+				limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
+				alternative_limit = { NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
 				save_scope_as = delver_two
 			}
 		}
@@ -10931,17 +12918,17 @@ underdeep.5010 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = ambitious has_trait = disloyal } } }
-		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = ambitious has_trait = disloyal } } }
+		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		underdeep_not_seen = { ID = 5010 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 5010 }
-		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = ambitious has_trait = disloyal } } alternative_limit = { NOT = { this = root } } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
+		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = ambitious has_trait = disloyal } } alternative_limit = { NOT = { this = root } is_ai = yes } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
 		involved_activity = {
 			random_attending_character = {
-				limit = { is_adult = yes location = root.location NOT = { this = root } NOT = { this = scope:delver } OR = { has_trait = loyal } }
-				alternative_limit = { NOT = { this = root } NOT = { this = scope:delver } }
+				limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes NOT = { this = scope:delver } OR = { has_trait = loyal } }
+				alternative_limit = { NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
 				save_scope_as = delver_two
 			}
 		}
@@ -11126,17 +13113,17 @@ underdeep.5011 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = zealous has_trait = honest has_trait = stubborn } } }
-		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = zealous has_trait = honest has_trait = stubborn } } }
+		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		underdeep_not_seen = { ID = 5011 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 5011 }
-		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = zealous has_trait = honest has_trait = stubborn } } alternative_limit = { NOT = { this = root } } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
+		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = zealous has_trait = honest has_trait = stubborn } } alternative_limit = { NOT = { this = root } is_ai = yes } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
 		involved_activity = {
 			random_attending_character = {
-				limit = { is_adult = yes location = root.location NOT = { this = root } NOT = { this = scope:delver } OR = { has_trait = cynical has_trait = greedy } }
-				alternative_limit = { NOT = { this = root } NOT = { this = scope:delver } }
+				limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes NOT = { this = scope:delver } OR = { has_trait = cynical has_trait = greedy } }
+				alternative_limit = { NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
 				save_scope_as = delver_two
 			}
 		}
@@ -11310,17 +13297,17 @@ underdeep.5012 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = arrogant has_trait = ambitious } } }
-		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = arrogant has_trait = ambitious } } }
+		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		underdeep_not_seen = { ID = 5012 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 5012 }
-		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = arrogant has_trait = ambitious } } alternative_limit = { NOT = { this = root } } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
+		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = arrogant has_trait = ambitious } } alternative_limit = { NOT = { this = root } is_ai = yes } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
 		involved_activity = {
 			random_attending_character = {
-				limit = { is_adult = yes location = root.location NOT = { this = root } NOT = { this = scope:delver } OR = { has_trait = humble has_trait = shy } }
-				alternative_limit = { NOT = { this = root } NOT = { this = scope:delver } }
+				limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes NOT = { this = scope:delver } OR = { has_trait = humble has_trait = shy } }
+				alternative_limit = { NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
 				save_scope_as = delver_two
 			}
 		}
@@ -11490,17 +13477,17 @@ underdeep.5013 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = vengeful } } }
-		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = vengeful } } }
+		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		underdeep_not_seen = { ID = 5013 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 5013 }
-		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = vengeful } } alternative_limit = { NOT = { this = root } } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
+		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = vengeful } } alternative_limit = { NOT = { this = root } is_ai = yes } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
 		involved_activity = {
 			random_attending_character = {
-				limit = { is_adult = yes location = root.location NOT = { this = root } NOT = { this = scope:delver } OR = { has_trait = delver } }
-				alternative_limit = { NOT = { this = root } NOT = { this = scope:delver } }
+				limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes NOT = { this = scope:delver } OR = { has_trait = delver } }
+				alternative_limit = { NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
 				save_scope_as = delver_two
 			}
 		}
@@ -11705,17 +13692,17 @@ underdeep.5014 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = brave has_trait = compassionate has_trait = loyal } } }
-		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = brave has_trait = compassionate has_trait = loyal } } }
+		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		underdeep_not_seen = { ID = 5014 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 5014 }
-		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = brave has_trait = compassionate has_trait = loyal } } alternative_limit = { NOT = { this = root } } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
+		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = brave has_trait = compassionate has_trait = loyal } } alternative_limit = { NOT = { this = root } is_ai = yes } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
 		involved_activity = {
 			random_attending_character = {
-				limit = { is_adult = yes location = root.location NOT = { this = root } NOT = { this = scope:delver } OR = { has_trait = delver } }
-				alternative_limit = { NOT = { this = root } NOT = { this = scope:delver } }
+				limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes NOT = { this = scope:delver } OR = { has_trait = delver } }
+				alternative_limit = { NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
 				save_scope_as = delver_two
 			}
 		}
@@ -11895,17 +13882,17 @@ underdeep.5015 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } } }
-		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes } }
+		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		underdeep_not_seen = { ID = 5015 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 5015 }
-		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } } alternative_limit = { NOT = { this = root } } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
+		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes } alternative_limit = { NOT = { this = root } is_ai = yes } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
 		involved_activity = {
 			random_attending_character = {
-				limit = { is_adult = yes location = root.location NOT = { this = root } NOT = { this = scope:delver } }
-				alternative_limit = { NOT = { this = root } NOT = { this = scope:delver } }
+				limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
+				alternative_limit = { NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
 				save_scope_as = delver_two
 			}
 		}
@@ -12105,17 +14092,17 @@ underdeep.5016 = {
 	}
 	trigger = {
 		exists = involved_activity
-		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = content has_trait = lazy has_trait = depressed_1 } } }
-		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = content has_trait = lazy has_trait = depressed_1 } } }
+		involved_activity = { any_attending_character = { count >= 2 NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		underdeep_not_seen = { ID = 5016 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 5016 }
-		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } OR = { has_trait = content has_trait = lazy has_trait = depressed_1 } } alternative_limit = { NOT = { this = root } } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
+		involved_activity = { random_attending_character = { limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes OR = { has_trait = content has_trait = lazy has_trait = depressed_1 } } alternative_limit = { NOT = { this = root } is_ai = yes } weight = { base = 1 modifier = { add = 20 has_activity_intent = underdeep_prove_intent } } save_scope_as = delver } }
 		involved_activity = {
 			random_attending_character = {
-				limit = { is_adult = yes location = root.location NOT = { this = root } NOT = { this = scope:delver } OR = { has_trait = brave has_trait = gregarious has_trait = diligent has_trait = delver } }
-				alternative_limit = { NOT = { this = root } NOT = { this = scope:delver } }
+				limit = { is_adult = yes location = root.location NOT = { this = root } is_ai = yes NOT = { this = scope:delver } OR = { has_trait = brave has_trait = gregarious has_trait = diligent has_trait = delver } }
+				alternative_limit = { NOT = { this = root } is_ai = yes NOT = { this = scope:delver } }
 				save_scope_as = delver_two
 			}
 		}
@@ -12248,23 +14235,23 @@ underdeep.6001 = {
 	override_background = { reference = fp3_cave }
 	left_portrait = { character = root animation = anger }
 	right_portrait = {
+		character = scope:ud_boss
+		trigger = { exists = scope:ud_boss }
+		animation = disapproval
+	}
+	lower_left_portrait = {
 		character = scope:ud_cast_1
 		trigger = { exists = scope:ud_cast_1 }
 		animation = fear
 	}
-	lower_left_portrait = {
+	lower_center_portrait = {
 		character = scope:ud_cast_2
 		trigger = { exists = scope:ud_cast_2 }
 		animation = fear
 	}
-	lower_center_portrait = {
+	lower_right_portrait = {
 		character = scope:ud_cast_3
 		trigger = { exists = scope:ud_cast_3 }
-		animation = fear
-	}
-	lower_right_portrait = {
-		character = scope:ud_cast_4
-		trigger = { exists = scope:ud_cast_4 }
 		animation = fear
 	}
 	widgets = {
@@ -12283,6 +14270,12 @@ underdeep.6001 = {
 	}
 	immediate = {
 		underdeep_scene_cast_effect = yes
+		# The Warlord is created here so that he stands in the portrait. underdeep_boss_duel_effect reuses him.
+		hidden_effect = {
+			scope:ud_boss ?= { if = { limit = { is_alive = yes } silent_disappearance_effect = yes } }
+			underdeep_boss_duelist_6001_effect = yes
+			scope:ud_boss = { add_character_flag = ud_boss_shown }
+		}
 	}
 	option = {
 		name = underdeep.6001.a
@@ -12294,6 +14287,7 @@ underdeep.6001 = {
 			underdeep_retreat_free_effect = { BRAVE = 10 }
 			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
 		}
+		hidden_effect = { scope:ud_boss ?= { if = { limit = { is_alive = yes } silent_disappearance_effect = yes } } }
 		underdeep_end_with = { ENDING = 7001 }
 		ai_chance = { base = 10 }
 	}
@@ -12833,22 +14827,6 @@ underdeep.6002 = {
 				}
 			}
 		}
-		ai_chance = { base = 10 }
-	}
-	option = {
-		name = underdeep.6002.f
-		flavor = underdeep.6002.f.flavor
-		trigger = {
-			is_troll = yes
-		}
-		custom_tooltip = underdeep_tt_why_is_troll
-		send_interface_toast = {
-			type = event_toast_effect_neutral
-			title = underdeep.6002.f
-			left_icon = root
-			underdeep_loot_effect = { AMOUNT = 15 }
-		}
-		hidden_effect = { trigger_event = { id = underdeep.6102 days = 1 } }
 		ai_chance = { base = 10 }
 	}
 	option = {
@@ -14023,14 +16001,14 @@ underdeep.1202 = {
 	trigger = {
 		exists = involved_activity
 		NOT = { is_orc = yes }
-		involved_activity = { any_attending_character = { NOT = { this = root } is_adult = yes location = root.location } }
+		involved_activity = { any_attending_character = { NOT = { this = root } is_ai = yes is_adult = yes location = root.location } }
 		involved_activity = { NOT = { has_variable = underdeep_doppel } }
 		underdeep_not_seen = { ID = 1202 }
 	}
 	immediate = {
 		underdeep_mark_seen_effect = { ID = 1202 }
 		underdeep_scene_cast_effect = yes
-		involved_activity = { random_attending_character = { limit = { NOT = { this = root } is_adult = yes location = root.location } save_scope_as = ud_copy } }
+		involved_activity = { random_attending_character = { limit = { NOT = { this = root } is_ai = yes is_adult = yes location = root.location } save_scope_as = ud_copy } }
 	}
 	option = {
 		name = underdeep.1202.a

@@ -10,14 +10,6 @@ activity_underdeep_delve = {
 	can_start_showing_failures_only = {
 		is_available_adult = yes
 		is_at_war = no
-		#custom_tooltip = {
-		#	text = underdeep_no_entrances
-		#	any_sub_realm_county = {
-		#		any_county_province = {
-		#			has_province_modifier = underdeep_entrance_modifier
-		#		}
-		#	}
-		#}
 	}
 
 	is_valid = {
@@ -196,27 +188,45 @@ activity_underdeep_delve = {
 	}
 
 	is_single_location = yes
-	province_filter = domicile_realm
+	# Any marked entrance anywhere in the world (apply_underdeep_entrance_modifiers_effect).
+	# With the debug Quick Start decision the host's own domain and current province are allowed too.
+	province_filter = all
 	ai_province_filter = domicile_domain
-
+	max_province_icons = 20
 
 	province_description = { desc = activity_underdeep_delve_province_desc }
 
 	is_location_valid = {
-		#custom_tooltip = {
-		#	text = activity_underdeep_delve_location_check
-		#	geographical_region = underdeep_entrances
-		#}
-		#
-		#custom_tooltip = {
-		#	text = activity_underdeep_delve_existing_chasm
-		#	has_province_modifier = underdeep_entrance_modifier
-		#}
-		always = yes
+		trigger_if = {
+			limit = { scope:host = { has_variable = underdeep_debug_quickstart } }
+			OR = {
+				has_province_modifier = underdeep_entrance_modifier
+				this = scope:host.location
+				county ?= { holder = scope:host }
+			}
+		}
+		trigger_else = {
+			custom_tooltip = {
+				text = activity_underdeep_delve_existing_chasm
+				has_province_modifier = underdeep_entrance_modifier
+			}
+		}
+		custom_tooltip = {
+			text = activity_underdeep_delve_location_busy
+			NOT = { has_variable = active_underdeep_delve }
+		}
 	}
 
 	province_score = {
 		value = 10
+		# Quick Start puts the host's own province at the top of the list.
+		if = {
+			limit = {
+				scope:host = { has_variable = underdeep_debug_quickstart }
+				this = scope:host.location
+			}
+			add = 100
+		}
 	}
 
 	options = {
@@ -347,7 +357,19 @@ activity_underdeep_delve = {
 	}
 
 	on_start = {
-		scope:host = { remove_variable = underdeep_cooldown_waived }
+		# Quick Start keeps the cooldown waived until the debug decision turns it off.
+		if = {
+			limit = { scope:host = { NOT = { has_variable = underdeep_debug_quickstart } } }
+			scope:host = { remove_variable = underdeep_cooldown_waived }
+		}
+		# Quick Start away from a real entrance: let the entrance rooms fire anyway, as the test list does.
+		if = {
+			limit = {
+				scope:host = { has_variable = underdeep_debug_quickstart }
+				activity_location = { NOT = { has_province_modifier = underdeep_entrance_modifier } }
+			}
+			set_variable = { name = underdeep_debug_on value = yes }
+		}
 		# What was paid to set out, refunded if the company turns back at the entrance.
 		scope:host = { save_scope_value_as = { name = ud_cost value = underdeep_activity_cost } }
 		set_variable = { name = underdeep_paid value = scope:ud_cost }

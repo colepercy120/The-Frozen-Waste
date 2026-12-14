@@ -214,6 +214,82 @@ UnderdeepChron1 = {
 	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1133_d } localization_key = underdeep_chr_1133_d }
 	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1133_e } localization_key = underdeep_chr_1133_e }
 	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1133_i } localization_key = underdeep_chr_1133_i }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1134_c_f } localization_key = underdeep_chr_1134_c_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1134_c_s } localization_key = underdeep_chr_1134_c_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1134_d } localization_key = underdeep_chr_1134_d }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1134_f } localization_key = underdeep_chr_1134_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1134_s } localization_key = underdeep_chr_1134_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1135_c_f } localization_key = underdeep_chr_1135_c_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1135_c_s } localization_key = underdeep_chr_1135_c_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1135_d } localization_key = underdeep_chr_1135_d }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1135_e } localization_key = underdeep_chr_1135_e }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1135_f } localization_key = underdeep_chr_1135_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1135_s } localization_key = underdeep_chr_1135_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1136_c_f } localization_key = underdeep_chr_1136_c_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1136_c_s } localization_key = underdeep_chr_1136_c_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1136_d } localization_key = underdeep_chr_1136_d }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1136_e } localization_key = underdeep_chr_1136_e }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1136_f } localization_key = underdeep_chr_1136_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1136_h } localization_key = underdeep_chr_1136_h }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1136_s } localization_key = underdeep_chr_1136_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1137_c_f } localization_key = underdeep_chr_1137_c_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1137_c_s } localization_key = underdeep_chr_1137_c_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1137_d } localization_key = underdeep_chr_1137_d }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1137_e } localization_key = underdeep_chr_1137_e }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1137_f } localization_key = underdeep_chr_1137_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1137_j } localization_key = underdeep_chr_1137_j }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1137_s } localization_key = underdeep_chr_1137_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1138_c_f } localization_key = underdeep_chr_1138_c_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1138_c_s } localization_key = underdeep_chr_1138_c_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1138_d } localization_key = underdeep_chr_1138_d }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1138_e } localization_key = underdeep_chr_1138_e }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1138_f } localization_key = underdeep_chr_1138_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1138_i } localization_key = underdeep_chr_1138_i }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1138_s } localization_key = underdeep_chr_1138_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1139_c_f } localization_key = underdeep_chr_1139_c_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1139_c_s } localization_key = underdeep_chr_1139_c_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1139_d } localization_key = underdeep_chr_1139_d }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1139_f } localization_key = underdeep_chr_1139_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1139_g } localization_key = underdeep_chr_1139_g }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1139_p } localization_key = underdeep_chr_1139_p }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1139_s } localization_key = underdeep_chr_1139_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1140_c_f } localization_key = underdeep_chr_1140_c_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1140_c_s } localization_key = underdeep_chr_1140_c_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1140_d } localization_key = underdeep_chr_1140_d }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1140_e } localization_key = underdeep_chr_1140_e }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1140_f } localization_key = underdeep_chr_1140_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1140_p } localization_key = underdeep_chr_1140_p }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1140_s } localization_key = underdeep_chr_1140_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1141_b } localization_key = underdeep_chr_1141_b }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1141_c_f } localization_key = underdeep_chr_1141_c_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1141_c_s } localization_key = underdeep_chr_1141_c_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1141_d } localization_key = underdeep_chr_1141_d }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1141_f } localization_key = underdeep_chr_1141_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1141_s } localization_key = underdeep_chr_1141_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1141_y } localization_key = underdeep_chr_1141_y }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1142_c_f } localization_key = underdeep_chr_1142_c_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1142_c_s } localization_key = underdeep_chr_1142_c_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1142_d } localization_key = underdeep_chr_1142_d }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1142_f } localization_key = underdeep_chr_1142_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1142_h } localization_key = underdeep_chr_1142_h }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1142_l } localization_key = underdeep_chr_1142_l }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1142_s } localization_key = underdeep_chr_1142_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1143_c_f } localization_key = underdeep_chr_1143_c_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1143_c_s } localization_key = underdeep_chr_1143_c_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1143_d } localization_key = underdeep_chr_1143_d }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1143_f } localization_key = underdeep_chr_1143_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1143_g } localization_key = underdeep_chr_1143_g }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1143_o } localization_key = underdeep_chr_1143_o }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1144_a } localization_key = underdeep_chr_1144_a }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1144_b_f } localization_key = underdeep_chr_1144_b_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1144_b_s } localization_key = underdeep_chr_1144_b_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1144_c } localization_key = underdeep_chr_1144_c }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1144_d_f } localization_key = underdeep_chr_1144_d_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1144_d_s } localization_key = underdeep_chr_1144_d_s }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1144_e } localization_key = underdeep_chr_1144_e }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1144_f } localization_key = underdeep_chr_1144_f }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1144_g } localization_key = underdeep_chr_1144_g }
+	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1143_s } localization_key = underdeep_chr_1143_s }
 	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1201_d } localization_key = underdeep_chr_1201_d }
 	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1201_f } localization_key = underdeep_chr_1201_f }
 	text = { trigger = { var:underdeep_chron_1 = flag:ud_chr_1201_s } localization_key = underdeep_chr_1201_s }
@@ -518,6 +594,82 @@ UnderdeepChron2 = {
 	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1133_d } localization_key = underdeep_chr_1133_d }
 	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1133_e } localization_key = underdeep_chr_1133_e }
 	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1133_i } localization_key = underdeep_chr_1133_i }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1134_c_f } localization_key = underdeep_chr_1134_c_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1134_c_s } localization_key = underdeep_chr_1134_c_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1134_d } localization_key = underdeep_chr_1134_d }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1134_f } localization_key = underdeep_chr_1134_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1134_s } localization_key = underdeep_chr_1134_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1135_c_f } localization_key = underdeep_chr_1135_c_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1135_c_s } localization_key = underdeep_chr_1135_c_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1135_d } localization_key = underdeep_chr_1135_d }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1135_e } localization_key = underdeep_chr_1135_e }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1135_f } localization_key = underdeep_chr_1135_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1135_s } localization_key = underdeep_chr_1135_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1136_c_f } localization_key = underdeep_chr_1136_c_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1136_c_s } localization_key = underdeep_chr_1136_c_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1136_d } localization_key = underdeep_chr_1136_d }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1136_e } localization_key = underdeep_chr_1136_e }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1136_f } localization_key = underdeep_chr_1136_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1136_h } localization_key = underdeep_chr_1136_h }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1136_s } localization_key = underdeep_chr_1136_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1137_c_f } localization_key = underdeep_chr_1137_c_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1137_c_s } localization_key = underdeep_chr_1137_c_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1137_d } localization_key = underdeep_chr_1137_d }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1137_e } localization_key = underdeep_chr_1137_e }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1137_f } localization_key = underdeep_chr_1137_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1137_j } localization_key = underdeep_chr_1137_j }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1137_s } localization_key = underdeep_chr_1137_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1138_c_f } localization_key = underdeep_chr_1138_c_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1138_c_s } localization_key = underdeep_chr_1138_c_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1138_d } localization_key = underdeep_chr_1138_d }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1138_e } localization_key = underdeep_chr_1138_e }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1138_f } localization_key = underdeep_chr_1138_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1138_i } localization_key = underdeep_chr_1138_i }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1138_s } localization_key = underdeep_chr_1138_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1139_c_f } localization_key = underdeep_chr_1139_c_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1139_c_s } localization_key = underdeep_chr_1139_c_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1139_d } localization_key = underdeep_chr_1139_d }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1139_f } localization_key = underdeep_chr_1139_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1139_g } localization_key = underdeep_chr_1139_g }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1139_p } localization_key = underdeep_chr_1139_p }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1139_s } localization_key = underdeep_chr_1139_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1140_c_f } localization_key = underdeep_chr_1140_c_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1140_c_s } localization_key = underdeep_chr_1140_c_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1140_d } localization_key = underdeep_chr_1140_d }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1140_e } localization_key = underdeep_chr_1140_e }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1140_f } localization_key = underdeep_chr_1140_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1140_p } localization_key = underdeep_chr_1140_p }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1140_s } localization_key = underdeep_chr_1140_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1141_b } localization_key = underdeep_chr_1141_b }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1141_c_f } localization_key = underdeep_chr_1141_c_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1141_c_s } localization_key = underdeep_chr_1141_c_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1141_d } localization_key = underdeep_chr_1141_d }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1141_f } localization_key = underdeep_chr_1141_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1141_s } localization_key = underdeep_chr_1141_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1141_y } localization_key = underdeep_chr_1141_y }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1142_c_f } localization_key = underdeep_chr_1142_c_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1142_c_s } localization_key = underdeep_chr_1142_c_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1142_d } localization_key = underdeep_chr_1142_d }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1142_f } localization_key = underdeep_chr_1142_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1142_h } localization_key = underdeep_chr_1142_h }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1142_l } localization_key = underdeep_chr_1142_l }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1142_s } localization_key = underdeep_chr_1142_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1143_c_f } localization_key = underdeep_chr_1143_c_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1143_c_s } localization_key = underdeep_chr_1143_c_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1143_d } localization_key = underdeep_chr_1143_d }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1143_f } localization_key = underdeep_chr_1143_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1143_g } localization_key = underdeep_chr_1143_g }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1143_o } localization_key = underdeep_chr_1143_o }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1144_a } localization_key = underdeep_chr_1144_a }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1144_b_f } localization_key = underdeep_chr_1144_b_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1144_b_s } localization_key = underdeep_chr_1144_b_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1144_c } localization_key = underdeep_chr_1144_c }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1144_d_f } localization_key = underdeep_chr_1144_d_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1144_d_s } localization_key = underdeep_chr_1144_d_s }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1144_e } localization_key = underdeep_chr_1144_e }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1144_f } localization_key = underdeep_chr_1144_f }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1144_g } localization_key = underdeep_chr_1144_g }
+	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1143_s } localization_key = underdeep_chr_1143_s }
 	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1201_d } localization_key = underdeep_chr_1201_d }
 	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1201_f } localization_key = underdeep_chr_1201_f }
 	text = { trigger = { var:underdeep_chron_2 = flag:ud_chr_1201_s } localization_key = underdeep_chr_1201_s }
@@ -822,6 +974,82 @@ UnderdeepChron3 = {
 	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1133_d } localization_key = underdeep_chr_1133_d }
 	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1133_e } localization_key = underdeep_chr_1133_e }
 	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1133_i } localization_key = underdeep_chr_1133_i }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1134_c_f } localization_key = underdeep_chr_1134_c_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1134_c_s } localization_key = underdeep_chr_1134_c_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1134_d } localization_key = underdeep_chr_1134_d }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1134_f } localization_key = underdeep_chr_1134_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1134_s } localization_key = underdeep_chr_1134_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1135_c_f } localization_key = underdeep_chr_1135_c_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1135_c_s } localization_key = underdeep_chr_1135_c_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1135_d } localization_key = underdeep_chr_1135_d }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1135_e } localization_key = underdeep_chr_1135_e }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1135_f } localization_key = underdeep_chr_1135_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1135_s } localization_key = underdeep_chr_1135_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1136_c_f } localization_key = underdeep_chr_1136_c_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1136_c_s } localization_key = underdeep_chr_1136_c_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1136_d } localization_key = underdeep_chr_1136_d }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1136_e } localization_key = underdeep_chr_1136_e }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1136_f } localization_key = underdeep_chr_1136_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1136_h } localization_key = underdeep_chr_1136_h }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1136_s } localization_key = underdeep_chr_1136_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1137_c_f } localization_key = underdeep_chr_1137_c_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1137_c_s } localization_key = underdeep_chr_1137_c_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1137_d } localization_key = underdeep_chr_1137_d }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1137_e } localization_key = underdeep_chr_1137_e }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1137_f } localization_key = underdeep_chr_1137_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1137_j } localization_key = underdeep_chr_1137_j }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1137_s } localization_key = underdeep_chr_1137_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1138_c_f } localization_key = underdeep_chr_1138_c_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1138_c_s } localization_key = underdeep_chr_1138_c_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1138_d } localization_key = underdeep_chr_1138_d }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1138_e } localization_key = underdeep_chr_1138_e }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1138_f } localization_key = underdeep_chr_1138_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1138_i } localization_key = underdeep_chr_1138_i }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1138_s } localization_key = underdeep_chr_1138_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1139_c_f } localization_key = underdeep_chr_1139_c_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1139_c_s } localization_key = underdeep_chr_1139_c_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1139_d } localization_key = underdeep_chr_1139_d }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1139_f } localization_key = underdeep_chr_1139_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1139_g } localization_key = underdeep_chr_1139_g }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1139_p } localization_key = underdeep_chr_1139_p }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1139_s } localization_key = underdeep_chr_1139_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1140_c_f } localization_key = underdeep_chr_1140_c_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1140_c_s } localization_key = underdeep_chr_1140_c_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1140_d } localization_key = underdeep_chr_1140_d }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1140_e } localization_key = underdeep_chr_1140_e }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1140_f } localization_key = underdeep_chr_1140_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1140_p } localization_key = underdeep_chr_1140_p }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1140_s } localization_key = underdeep_chr_1140_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1141_b } localization_key = underdeep_chr_1141_b }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1141_c_f } localization_key = underdeep_chr_1141_c_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1141_c_s } localization_key = underdeep_chr_1141_c_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1141_d } localization_key = underdeep_chr_1141_d }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1141_f } localization_key = underdeep_chr_1141_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1141_s } localization_key = underdeep_chr_1141_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1141_y } localization_key = underdeep_chr_1141_y }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1142_c_f } localization_key = underdeep_chr_1142_c_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1142_c_s } localization_key = underdeep_chr_1142_c_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1142_d } localization_key = underdeep_chr_1142_d }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1142_f } localization_key = underdeep_chr_1142_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1142_h } localization_key = underdeep_chr_1142_h }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1142_l } localization_key = underdeep_chr_1142_l }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1142_s } localization_key = underdeep_chr_1142_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1143_c_f } localization_key = underdeep_chr_1143_c_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1143_c_s } localization_key = underdeep_chr_1143_c_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1143_d } localization_key = underdeep_chr_1143_d }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1143_f } localization_key = underdeep_chr_1143_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1143_g } localization_key = underdeep_chr_1143_g }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1143_o } localization_key = underdeep_chr_1143_o }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1144_a } localization_key = underdeep_chr_1144_a }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1144_b_f } localization_key = underdeep_chr_1144_b_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1144_b_s } localization_key = underdeep_chr_1144_b_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1144_c } localization_key = underdeep_chr_1144_c }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1144_d_f } localization_key = underdeep_chr_1144_d_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1144_d_s } localization_key = underdeep_chr_1144_d_s }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1144_e } localization_key = underdeep_chr_1144_e }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1144_f } localization_key = underdeep_chr_1144_f }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1144_g } localization_key = underdeep_chr_1144_g }
+	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1143_s } localization_key = underdeep_chr_1143_s }
 	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1201_d } localization_key = underdeep_chr_1201_d }
 	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1201_f } localization_key = underdeep_chr_1201_f }
 	text = { trigger = { var:underdeep_chron_3 = flag:ud_chr_1201_s } localization_key = underdeep_chr_1201_s }
@@ -1126,6 +1354,82 @@ UnderdeepChron4 = {
 	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1133_d } localization_key = underdeep_chr_1133_d }
 	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1133_e } localization_key = underdeep_chr_1133_e }
 	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1133_i } localization_key = underdeep_chr_1133_i }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1134_c_f } localization_key = underdeep_chr_1134_c_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1134_c_s } localization_key = underdeep_chr_1134_c_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1134_d } localization_key = underdeep_chr_1134_d }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1134_f } localization_key = underdeep_chr_1134_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1134_s } localization_key = underdeep_chr_1134_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1135_c_f } localization_key = underdeep_chr_1135_c_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1135_c_s } localization_key = underdeep_chr_1135_c_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1135_d } localization_key = underdeep_chr_1135_d }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1135_e } localization_key = underdeep_chr_1135_e }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1135_f } localization_key = underdeep_chr_1135_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1135_s } localization_key = underdeep_chr_1135_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1136_c_f } localization_key = underdeep_chr_1136_c_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1136_c_s } localization_key = underdeep_chr_1136_c_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1136_d } localization_key = underdeep_chr_1136_d }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1136_e } localization_key = underdeep_chr_1136_e }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1136_f } localization_key = underdeep_chr_1136_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1136_h } localization_key = underdeep_chr_1136_h }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1136_s } localization_key = underdeep_chr_1136_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1137_c_f } localization_key = underdeep_chr_1137_c_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1137_c_s } localization_key = underdeep_chr_1137_c_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1137_d } localization_key = underdeep_chr_1137_d }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1137_e } localization_key = underdeep_chr_1137_e }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1137_f } localization_key = underdeep_chr_1137_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1137_j } localization_key = underdeep_chr_1137_j }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1137_s } localization_key = underdeep_chr_1137_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1138_c_f } localization_key = underdeep_chr_1138_c_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1138_c_s } localization_key = underdeep_chr_1138_c_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1138_d } localization_key = underdeep_chr_1138_d }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1138_e } localization_key = underdeep_chr_1138_e }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1138_f } localization_key = underdeep_chr_1138_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1138_i } localization_key = underdeep_chr_1138_i }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1138_s } localization_key = underdeep_chr_1138_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1139_c_f } localization_key = underdeep_chr_1139_c_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1139_c_s } localization_key = underdeep_chr_1139_c_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1139_d } localization_key = underdeep_chr_1139_d }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1139_f } localization_key = underdeep_chr_1139_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1139_g } localization_key = underdeep_chr_1139_g }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1139_p } localization_key = underdeep_chr_1139_p }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1139_s } localization_key = underdeep_chr_1139_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1140_c_f } localization_key = underdeep_chr_1140_c_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1140_c_s } localization_key = underdeep_chr_1140_c_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1140_d } localization_key = underdeep_chr_1140_d }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1140_e } localization_key = underdeep_chr_1140_e }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1140_f } localization_key = underdeep_chr_1140_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1140_p } localization_key = underdeep_chr_1140_p }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1140_s } localization_key = underdeep_chr_1140_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1141_b } localization_key = underdeep_chr_1141_b }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1141_c_f } localization_key = underdeep_chr_1141_c_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1141_c_s } localization_key = underdeep_chr_1141_c_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1141_d } localization_key = underdeep_chr_1141_d }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1141_f } localization_key = underdeep_chr_1141_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1141_s } localization_key = underdeep_chr_1141_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1141_y } localization_key = underdeep_chr_1141_y }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1142_c_f } localization_key = underdeep_chr_1142_c_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1142_c_s } localization_key = underdeep_chr_1142_c_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1142_d } localization_key = underdeep_chr_1142_d }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1142_f } localization_key = underdeep_chr_1142_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1142_h } localization_key = underdeep_chr_1142_h }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1142_l } localization_key = underdeep_chr_1142_l }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1142_s } localization_key = underdeep_chr_1142_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1143_c_f } localization_key = underdeep_chr_1143_c_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1143_c_s } localization_key = underdeep_chr_1143_c_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1143_d } localization_key = underdeep_chr_1143_d }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1143_f } localization_key = underdeep_chr_1143_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1143_g } localization_key = underdeep_chr_1143_g }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1143_o } localization_key = underdeep_chr_1143_o }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1144_a } localization_key = underdeep_chr_1144_a }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1144_b_f } localization_key = underdeep_chr_1144_b_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1144_b_s } localization_key = underdeep_chr_1144_b_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1144_c } localization_key = underdeep_chr_1144_c }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1144_d_f } localization_key = underdeep_chr_1144_d_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1144_d_s } localization_key = underdeep_chr_1144_d_s }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1144_e } localization_key = underdeep_chr_1144_e }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1144_f } localization_key = underdeep_chr_1144_f }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1144_g } localization_key = underdeep_chr_1144_g }
+	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1143_s } localization_key = underdeep_chr_1143_s }
 	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1201_d } localization_key = underdeep_chr_1201_d }
 	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1201_f } localization_key = underdeep_chr_1201_f }
 	text = { trigger = { var:underdeep_chron_4 = flag:ud_chr_1201_s } localization_key = underdeep_chr_1201_s }
@@ -1430,6 +1734,82 @@ UnderdeepChron5 = {
 	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1133_d } localization_key = underdeep_chr_1133_d }
 	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1133_e } localization_key = underdeep_chr_1133_e }
 	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1133_i } localization_key = underdeep_chr_1133_i }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1134_c_f } localization_key = underdeep_chr_1134_c_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1134_c_s } localization_key = underdeep_chr_1134_c_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1134_d } localization_key = underdeep_chr_1134_d }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1134_f } localization_key = underdeep_chr_1134_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1134_s } localization_key = underdeep_chr_1134_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1135_c_f } localization_key = underdeep_chr_1135_c_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1135_c_s } localization_key = underdeep_chr_1135_c_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1135_d } localization_key = underdeep_chr_1135_d }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1135_e } localization_key = underdeep_chr_1135_e }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1135_f } localization_key = underdeep_chr_1135_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1135_s } localization_key = underdeep_chr_1135_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1136_c_f } localization_key = underdeep_chr_1136_c_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1136_c_s } localization_key = underdeep_chr_1136_c_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1136_d } localization_key = underdeep_chr_1136_d }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1136_e } localization_key = underdeep_chr_1136_e }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1136_f } localization_key = underdeep_chr_1136_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1136_h } localization_key = underdeep_chr_1136_h }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1136_s } localization_key = underdeep_chr_1136_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1137_c_f } localization_key = underdeep_chr_1137_c_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1137_c_s } localization_key = underdeep_chr_1137_c_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1137_d } localization_key = underdeep_chr_1137_d }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1137_e } localization_key = underdeep_chr_1137_e }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1137_f } localization_key = underdeep_chr_1137_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1137_j } localization_key = underdeep_chr_1137_j }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1137_s } localization_key = underdeep_chr_1137_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1138_c_f } localization_key = underdeep_chr_1138_c_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1138_c_s } localization_key = underdeep_chr_1138_c_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1138_d } localization_key = underdeep_chr_1138_d }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1138_e } localization_key = underdeep_chr_1138_e }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1138_f } localization_key = underdeep_chr_1138_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1138_i } localization_key = underdeep_chr_1138_i }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1138_s } localization_key = underdeep_chr_1138_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1139_c_f } localization_key = underdeep_chr_1139_c_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1139_c_s } localization_key = underdeep_chr_1139_c_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1139_d } localization_key = underdeep_chr_1139_d }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1139_f } localization_key = underdeep_chr_1139_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1139_g } localization_key = underdeep_chr_1139_g }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1139_p } localization_key = underdeep_chr_1139_p }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1139_s } localization_key = underdeep_chr_1139_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1140_c_f } localization_key = underdeep_chr_1140_c_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1140_c_s } localization_key = underdeep_chr_1140_c_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1140_d } localization_key = underdeep_chr_1140_d }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1140_e } localization_key = underdeep_chr_1140_e }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1140_f } localization_key = underdeep_chr_1140_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1140_p } localization_key = underdeep_chr_1140_p }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1140_s } localization_key = underdeep_chr_1140_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1141_b } localization_key = underdeep_chr_1141_b }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1141_c_f } localization_key = underdeep_chr_1141_c_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1141_c_s } localization_key = underdeep_chr_1141_c_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1141_d } localization_key = underdeep_chr_1141_d }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1141_f } localization_key = underdeep_chr_1141_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1141_s } localization_key = underdeep_chr_1141_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1141_y } localization_key = underdeep_chr_1141_y }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1142_c_f } localization_key = underdeep_chr_1142_c_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1142_c_s } localization_key = underdeep_chr_1142_c_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1142_d } localization_key = underdeep_chr_1142_d }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1142_f } localization_key = underdeep_chr_1142_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1142_h } localization_key = underdeep_chr_1142_h }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1142_l } localization_key = underdeep_chr_1142_l }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1142_s } localization_key = underdeep_chr_1142_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1143_c_f } localization_key = underdeep_chr_1143_c_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1143_c_s } localization_key = underdeep_chr_1143_c_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1143_d } localization_key = underdeep_chr_1143_d }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1143_f } localization_key = underdeep_chr_1143_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1143_g } localization_key = underdeep_chr_1143_g }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1143_o } localization_key = underdeep_chr_1143_o }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1144_a } localization_key = underdeep_chr_1144_a }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1144_b_f } localization_key = underdeep_chr_1144_b_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1144_b_s } localization_key = underdeep_chr_1144_b_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1144_c } localization_key = underdeep_chr_1144_c }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1144_d_f } localization_key = underdeep_chr_1144_d_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1144_d_s } localization_key = underdeep_chr_1144_d_s }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1144_e } localization_key = underdeep_chr_1144_e }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1144_f } localization_key = underdeep_chr_1144_f }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1144_g } localization_key = underdeep_chr_1144_g }
+	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1143_s } localization_key = underdeep_chr_1143_s }
 	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1201_d } localization_key = underdeep_chr_1201_d }
 	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1201_f } localization_key = underdeep_chr_1201_f }
 	text = { trigger = { var:underdeep_chron_5 = flag:ud_chr_1201_s } localization_key = underdeep_chr_1201_s }
@@ -1734,6 +2114,82 @@ UnderdeepChron6 = {
 	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1133_d } localization_key = underdeep_chr_1133_d }
 	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1133_e } localization_key = underdeep_chr_1133_e }
 	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1133_i } localization_key = underdeep_chr_1133_i }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1134_c_f } localization_key = underdeep_chr_1134_c_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1134_c_s } localization_key = underdeep_chr_1134_c_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1134_d } localization_key = underdeep_chr_1134_d }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1134_f } localization_key = underdeep_chr_1134_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1134_s } localization_key = underdeep_chr_1134_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1135_c_f } localization_key = underdeep_chr_1135_c_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1135_c_s } localization_key = underdeep_chr_1135_c_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1135_d } localization_key = underdeep_chr_1135_d }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1135_e } localization_key = underdeep_chr_1135_e }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1135_f } localization_key = underdeep_chr_1135_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1135_s } localization_key = underdeep_chr_1135_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1136_c_f } localization_key = underdeep_chr_1136_c_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1136_c_s } localization_key = underdeep_chr_1136_c_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1136_d } localization_key = underdeep_chr_1136_d }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1136_e } localization_key = underdeep_chr_1136_e }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1136_f } localization_key = underdeep_chr_1136_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1136_h } localization_key = underdeep_chr_1136_h }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1136_s } localization_key = underdeep_chr_1136_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1137_c_f } localization_key = underdeep_chr_1137_c_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1137_c_s } localization_key = underdeep_chr_1137_c_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1137_d } localization_key = underdeep_chr_1137_d }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1137_e } localization_key = underdeep_chr_1137_e }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1137_f } localization_key = underdeep_chr_1137_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1137_j } localization_key = underdeep_chr_1137_j }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1137_s } localization_key = underdeep_chr_1137_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1138_c_f } localization_key = underdeep_chr_1138_c_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1138_c_s } localization_key = underdeep_chr_1138_c_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1138_d } localization_key = underdeep_chr_1138_d }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1138_e } localization_key = underdeep_chr_1138_e }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1138_f } localization_key = underdeep_chr_1138_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1138_i } localization_key = underdeep_chr_1138_i }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1138_s } localization_key = underdeep_chr_1138_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1139_c_f } localization_key = underdeep_chr_1139_c_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1139_c_s } localization_key = underdeep_chr_1139_c_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1139_d } localization_key = underdeep_chr_1139_d }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1139_f } localization_key = underdeep_chr_1139_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1139_g } localization_key = underdeep_chr_1139_g }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1139_p } localization_key = underdeep_chr_1139_p }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1139_s } localization_key = underdeep_chr_1139_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1140_c_f } localization_key = underdeep_chr_1140_c_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1140_c_s } localization_key = underdeep_chr_1140_c_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1140_d } localization_key = underdeep_chr_1140_d }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1140_e } localization_key = underdeep_chr_1140_e }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1140_f } localization_key = underdeep_chr_1140_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1140_p } localization_key = underdeep_chr_1140_p }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1140_s } localization_key = underdeep_chr_1140_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1141_b } localization_key = underdeep_chr_1141_b }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1141_c_f } localization_key = underdeep_chr_1141_c_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1141_c_s } localization_key = underdeep_chr_1141_c_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1141_d } localization_key = underdeep_chr_1141_d }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1141_f } localization_key = underdeep_chr_1141_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1141_s } localization_key = underdeep_chr_1141_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1141_y } localization_key = underdeep_chr_1141_y }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1142_c_f } localization_key = underdeep_chr_1142_c_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1142_c_s } localization_key = underdeep_chr_1142_c_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1142_d } localization_key = underdeep_chr_1142_d }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1142_f } localization_key = underdeep_chr_1142_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1142_h } localization_key = underdeep_chr_1142_h }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1142_l } localization_key = underdeep_chr_1142_l }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1142_s } localization_key = underdeep_chr_1142_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1143_c_f } localization_key = underdeep_chr_1143_c_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1143_c_s } localization_key = underdeep_chr_1143_c_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1143_d } localization_key = underdeep_chr_1143_d }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1143_f } localization_key = underdeep_chr_1143_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1143_g } localization_key = underdeep_chr_1143_g }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1143_o } localization_key = underdeep_chr_1143_o }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1144_a } localization_key = underdeep_chr_1144_a }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1144_b_f } localization_key = underdeep_chr_1144_b_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1144_b_s } localization_key = underdeep_chr_1144_b_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1144_c } localization_key = underdeep_chr_1144_c }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1144_d_f } localization_key = underdeep_chr_1144_d_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1144_d_s } localization_key = underdeep_chr_1144_d_s }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1144_e } localization_key = underdeep_chr_1144_e }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1144_f } localization_key = underdeep_chr_1144_f }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1144_g } localization_key = underdeep_chr_1144_g }
+	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1143_s } localization_key = underdeep_chr_1143_s }
 	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1201_d } localization_key = underdeep_chr_1201_d }
 	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1201_f } localization_key = underdeep_chr_1201_f }
 	text = { trigger = { var:underdeep_chron_6 = flag:ud_chr_1201_s } localization_key = underdeep_chr_1201_s }
@@ -2038,6 +2494,82 @@ UnderdeepChron7 = {
 	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1133_d } localization_key = underdeep_chr_1133_d }
 	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1133_e } localization_key = underdeep_chr_1133_e }
 	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1133_i } localization_key = underdeep_chr_1133_i }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1134_c_f } localization_key = underdeep_chr_1134_c_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1134_c_s } localization_key = underdeep_chr_1134_c_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1134_d } localization_key = underdeep_chr_1134_d }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1134_f } localization_key = underdeep_chr_1134_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1134_s } localization_key = underdeep_chr_1134_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1135_c_f } localization_key = underdeep_chr_1135_c_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1135_c_s } localization_key = underdeep_chr_1135_c_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1135_d } localization_key = underdeep_chr_1135_d }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1135_e } localization_key = underdeep_chr_1135_e }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1135_f } localization_key = underdeep_chr_1135_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1135_s } localization_key = underdeep_chr_1135_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1136_c_f } localization_key = underdeep_chr_1136_c_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1136_c_s } localization_key = underdeep_chr_1136_c_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1136_d } localization_key = underdeep_chr_1136_d }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1136_e } localization_key = underdeep_chr_1136_e }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1136_f } localization_key = underdeep_chr_1136_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1136_h } localization_key = underdeep_chr_1136_h }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1136_s } localization_key = underdeep_chr_1136_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1137_c_f } localization_key = underdeep_chr_1137_c_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1137_c_s } localization_key = underdeep_chr_1137_c_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1137_d } localization_key = underdeep_chr_1137_d }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1137_e } localization_key = underdeep_chr_1137_e }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1137_f } localization_key = underdeep_chr_1137_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1137_j } localization_key = underdeep_chr_1137_j }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1137_s } localization_key = underdeep_chr_1137_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1138_c_f } localization_key = underdeep_chr_1138_c_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1138_c_s } localization_key = underdeep_chr_1138_c_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1138_d } localization_key = underdeep_chr_1138_d }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1138_e } localization_key = underdeep_chr_1138_e }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1138_f } localization_key = underdeep_chr_1138_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1138_i } localization_key = underdeep_chr_1138_i }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1138_s } localization_key = underdeep_chr_1138_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1139_c_f } localization_key = underdeep_chr_1139_c_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1139_c_s } localization_key = underdeep_chr_1139_c_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1139_d } localization_key = underdeep_chr_1139_d }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1139_f } localization_key = underdeep_chr_1139_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1139_g } localization_key = underdeep_chr_1139_g }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1139_p } localization_key = underdeep_chr_1139_p }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1139_s } localization_key = underdeep_chr_1139_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1140_c_f } localization_key = underdeep_chr_1140_c_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1140_c_s } localization_key = underdeep_chr_1140_c_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1140_d } localization_key = underdeep_chr_1140_d }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1140_e } localization_key = underdeep_chr_1140_e }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1140_f } localization_key = underdeep_chr_1140_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1140_p } localization_key = underdeep_chr_1140_p }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1140_s } localization_key = underdeep_chr_1140_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1141_b } localization_key = underdeep_chr_1141_b }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1141_c_f } localization_key = underdeep_chr_1141_c_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1141_c_s } localization_key = underdeep_chr_1141_c_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1141_d } localization_key = underdeep_chr_1141_d }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1141_f } localization_key = underdeep_chr_1141_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1141_s } localization_key = underdeep_chr_1141_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1141_y } localization_key = underdeep_chr_1141_y }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1142_c_f } localization_key = underdeep_chr_1142_c_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1142_c_s } localization_key = underdeep_chr_1142_c_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1142_d } localization_key = underdeep_chr_1142_d }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1142_f } localization_key = underdeep_chr_1142_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1142_h } localization_key = underdeep_chr_1142_h }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1142_l } localization_key = underdeep_chr_1142_l }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1142_s } localization_key = underdeep_chr_1142_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1143_c_f } localization_key = underdeep_chr_1143_c_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1143_c_s } localization_key = underdeep_chr_1143_c_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1143_d } localization_key = underdeep_chr_1143_d }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1143_f } localization_key = underdeep_chr_1143_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1143_g } localization_key = underdeep_chr_1143_g }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1143_o } localization_key = underdeep_chr_1143_o }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1144_a } localization_key = underdeep_chr_1144_a }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1144_b_f } localization_key = underdeep_chr_1144_b_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1144_b_s } localization_key = underdeep_chr_1144_b_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1144_c } localization_key = underdeep_chr_1144_c }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1144_d_f } localization_key = underdeep_chr_1144_d_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1144_d_s } localization_key = underdeep_chr_1144_d_s }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1144_e } localization_key = underdeep_chr_1144_e }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1144_f } localization_key = underdeep_chr_1144_f }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1144_g } localization_key = underdeep_chr_1144_g }
+	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1143_s } localization_key = underdeep_chr_1143_s }
 	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1201_d } localization_key = underdeep_chr_1201_d }
 	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1201_f } localization_key = underdeep_chr_1201_f }
 	text = { trigger = { var:underdeep_chron_7 = flag:ud_chr_1201_s } localization_key = underdeep_chr_1201_s }
@@ -2342,6 +2874,82 @@ UnderdeepChron8 = {
 	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1133_d } localization_key = underdeep_chr_1133_d }
 	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1133_e } localization_key = underdeep_chr_1133_e }
 	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1133_i } localization_key = underdeep_chr_1133_i }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1134_c_f } localization_key = underdeep_chr_1134_c_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1134_c_s } localization_key = underdeep_chr_1134_c_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1134_d } localization_key = underdeep_chr_1134_d }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1134_f } localization_key = underdeep_chr_1134_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1134_s } localization_key = underdeep_chr_1134_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1135_c_f } localization_key = underdeep_chr_1135_c_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1135_c_s } localization_key = underdeep_chr_1135_c_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1135_d } localization_key = underdeep_chr_1135_d }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1135_e } localization_key = underdeep_chr_1135_e }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1135_f } localization_key = underdeep_chr_1135_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1135_s } localization_key = underdeep_chr_1135_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1136_c_f } localization_key = underdeep_chr_1136_c_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1136_c_s } localization_key = underdeep_chr_1136_c_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1136_d } localization_key = underdeep_chr_1136_d }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1136_e } localization_key = underdeep_chr_1136_e }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1136_f } localization_key = underdeep_chr_1136_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1136_h } localization_key = underdeep_chr_1136_h }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1136_s } localization_key = underdeep_chr_1136_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1137_c_f } localization_key = underdeep_chr_1137_c_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1137_c_s } localization_key = underdeep_chr_1137_c_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1137_d } localization_key = underdeep_chr_1137_d }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1137_e } localization_key = underdeep_chr_1137_e }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1137_f } localization_key = underdeep_chr_1137_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1137_j } localization_key = underdeep_chr_1137_j }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1137_s } localization_key = underdeep_chr_1137_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1138_c_f } localization_key = underdeep_chr_1138_c_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1138_c_s } localization_key = underdeep_chr_1138_c_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1138_d } localization_key = underdeep_chr_1138_d }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1138_e } localization_key = underdeep_chr_1138_e }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1138_f } localization_key = underdeep_chr_1138_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1138_i } localization_key = underdeep_chr_1138_i }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1138_s } localization_key = underdeep_chr_1138_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1139_c_f } localization_key = underdeep_chr_1139_c_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1139_c_s } localization_key = underdeep_chr_1139_c_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1139_d } localization_key = underdeep_chr_1139_d }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1139_f } localization_key = underdeep_chr_1139_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1139_g } localization_key = underdeep_chr_1139_g }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1139_p } localization_key = underdeep_chr_1139_p }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1139_s } localization_key = underdeep_chr_1139_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1140_c_f } localization_key = underdeep_chr_1140_c_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1140_c_s } localization_key = underdeep_chr_1140_c_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1140_d } localization_key = underdeep_chr_1140_d }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1140_e } localization_key = underdeep_chr_1140_e }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1140_f } localization_key = underdeep_chr_1140_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1140_p } localization_key = underdeep_chr_1140_p }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1140_s } localization_key = underdeep_chr_1140_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1141_b } localization_key = underdeep_chr_1141_b }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1141_c_f } localization_key = underdeep_chr_1141_c_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1141_c_s } localization_key = underdeep_chr_1141_c_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1141_d } localization_key = underdeep_chr_1141_d }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1141_f } localization_key = underdeep_chr_1141_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1141_s } localization_key = underdeep_chr_1141_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1141_y } localization_key = underdeep_chr_1141_y }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1142_c_f } localization_key = underdeep_chr_1142_c_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1142_c_s } localization_key = underdeep_chr_1142_c_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1142_d } localization_key = underdeep_chr_1142_d }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1142_f } localization_key = underdeep_chr_1142_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1142_h } localization_key = underdeep_chr_1142_h }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1142_l } localization_key = underdeep_chr_1142_l }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1142_s } localization_key = underdeep_chr_1142_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1143_c_f } localization_key = underdeep_chr_1143_c_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1143_c_s } localization_key = underdeep_chr_1143_c_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1143_d } localization_key = underdeep_chr_1143_d }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1143_f } localization_key = underdeep_chr_1143_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1143_g } localization_key = underdeep_chr_1143_g }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1143_o } localization_key = underdeep_chr_1143_o }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1144_a } localization_key = underdeep_chr_1144_a }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1144_b_f } localization_key = underdeep_chr_1144_b_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1144_b_s } localization_key = underdeep_chr_1144_b_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1144_c } localization_key = underdeep_chr_1144_c }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1144_d_f } localization_key = underdeep_chr_1144_d_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1144_d_s } localization_key = underdeep_chr_1144_d_s }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1144_e } localization_key = underdeep_chr_1144_e }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1144_f } localization_key = underdeep_chr_1144_f }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1144_g } localization_key = underdeep_chr_1144_g }
+	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1143_s } localization_key = underdeep_chr_1143_s }
 	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1201_d } localization_key = underdeep_chr_1201_d }
 	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1201_f } localization_key = underdeep_chr_1201_f }
 	text = { trigger = { var:underdeep_chron_8 = flag:ud_chr_1201_s } localization_key = underdeep_chr_1201_s }
@@ -2646,6 +3254,82 @@ UnderdeepChron9 = {
 	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1133_d } localization_key = underdeep_chr_1133_d }
 	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1133_e } localization_key = underdeep_chr_1133_e }
 	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1133_i } localization_key = underdeep_chr_1133_i }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1134_c_f } localization_key = underdeep_chr_1134_c_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1134_c_s } localization_key = underdeep_chr_1134_c_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1134_d } localization_key = underdeep_chr_1134_d }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1134_f } localization_key = underdeep_chr_1134_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1134_s } localization_key = underdeep_chr_1134_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1135_c_f } localization_key = underdeep_chr_1135_c_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1135_c_s } localization_key = underdeep_chr_1135_c_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1135_d } localization_key = underdeep_chr_1135_d }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1135_e } localization_key = underdeep_chr_1135_e }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1135_f } localization_key = underdeep_chr_1135_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1135_s } localization_key = underdeep_chr_1135_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1136_c_f } localization_key = underdeep_chr_1136_c_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1136_c_s } localization_key = underdeep_chr_1136_c_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1136_d } localization_key = underdeep_chr_1136_d }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1136_e } localization_key = underdeep_chr_1136_e }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1136_f } localization_key = underdeep_chr_1136_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1136_h } localization_key = underdeep_chr_1136_h }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1136_s } localization_key = underdeep_chr_1136_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1137_c_f } localization_key = underdeep_chr_1137_c_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1137_c_s } localization_key = underdeep_chr_1137_c_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1137_d } localization_key = underdeep_chr_1137_d }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1137_e } localization_key = underdeep_chr_1137_e }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1137_f } localization_key = underdeep_chr_1137_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1137_j } localization_key = underdeep_chr_1137_j }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1137_s } localization_key = underdeep_chr_1137_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1138_c_f } localization_key = underdeep_chr_1138_c_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1138_c_s } localization_key = underdeep_chr_1138_c_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1138_d } localization_key = underdeep_chr_1138_d }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1138_e } localization_key = underdeep_chr_1138_e }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1138_f } localization_key = underdeep_chr_1138_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1138_i } localization_key = underdeep_chr_1138_i }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1138_s } localization_key = underdeep_chr_1138_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1139_c_f } localization_key = underdeep_chr_1139_c_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1139_c_s } localization_key = underdeep_chr_1139_c_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1139_d } localization_key = underdeep_chr_1139_d }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1139_f } localization_key = underdeep_chr_1139_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1139_g } localization_key = underdeep_chr_1139_g }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1139_p } localization_key = underdeep_chr_1139_p }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1139_s } localization_key = underdeep_chr_1139_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1140_c_f } localization_key = underdeep_chr_1140_c_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1140_c_s } localization_key = underdeep_chr_1140_c_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1140_d } localization_key = underdeep_chr_1140_d }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1140_e } localization_key = underdeep_chr_1140_e }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1140_f } localization_key = underdeep_chr_1140_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1140_p } localization_key = underdeep_chr_1140_p }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1140_s } localization_key = underdeep_chr_1140_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1141_b } localization_key = underdeep_chr_1141_b }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1141_c_f } localization_key = underdeep_chr_1141_c_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1141_c_s } localization_key = underdeep_chr_1141_c_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1141_d } localization_key = underdeep_chr_1141_d }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1141_f } localization_key = underdeep_chr_1141_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1141_s } localization_key = underdeep_chr_1141_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1141_y } localization_key = underdeep_chr_1141_y }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1142_c_f } localization_key = underdeep_chr_1142_c_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1142_c_s } localization_key = underdeep_chr_1142_c_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1142_d } localization_key = underdeep_chr_1142_d }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1142_f } localization_key = underdeep_chr_1142_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1142_h } localization_key = underdeep_chr_1142_h }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1142_l } localization_key = underdeep_chr_1142_l }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1142_s } localization_key = underdeep_chr_1142_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1143_c_f } localization_key = underdeep_chr_1143_c_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1143_c_s } localization_key = underdeep_chr_1143_c_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1143_d } localization_key = underdeep_chr_1143_d }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1143_f } localization_key = underdeep_chr_1143_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1143_g } localization_key = underdeep_chr_1143_g }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1143_o } localization_key = underdeep_chr_1143_o }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1144_a } localization_key = underdeep_chr_1144_a }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1144_b_f } localization_key = underdeep_chr_1144_b_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1144_b_s } localization_key = underdeep_chr_1144_b_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1144_c } localization_key = underdeep_chr_1144_c }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1144_d_f } localization_key = underdeep_chr_1144_d_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1144_d_s } localization_key = underdeep_chr_1144_d_s }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1144_e } localization_key = underdeep_chr_1144_e }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1144_f } localization_key = underdeep_chr_1144_f }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1144_g } localization_key = underdeep_chr_1144_g }
+	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1143_s } localization_key = underdeep_chr_1143_s }
 	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1201_d } localization_key = underdeep_chr_1201_d }
 	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1201_f } localization_key = underdeep_chr_1201_f }
 	text = { trigger = { var:underdeep_chron_9 = flag:ud_chr_1201_s } localization_key = underdeep_chr_1201_s }
@@ -2950,6 +3634,82 @@ UnderdeepChron10 = {
 	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1133_d } localization_key = underdeep_chr_1133_d }
 	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1133_e } localization_key = underdeep_chr_1133_e }
 	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1133_i } localization_key = underdeep_chr_1133_i }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1134_c_f } localization_key = underdeep_chr_1134_c_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1134_c_s } localization_key = underdeep_chr_1134_c_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1134_d } localization_key = underdeep_chr_1134_d }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1134_f } localization_key = underdeep_chr_1134_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1134_s } localization_key = underdeep_chr_1134_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1135_c_f } localization_key = underdeep_chr_1135_c_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1135_c_s } localization_key = underdeep_chr_1135_c_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1135_d } localization_key = underdeep_chr_1135_d }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1135_e } localization_key = underdeep_chr_1135_e }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1135_f } localization_key = underdeep_chr_1135_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1135_s } localization_key = underdeep_chr_1135_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1136_c_f } localization_key = underdeep_chr_1136_c_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1136_c_s } localization_key = underdeep_chr_1136_c_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1136_d } localization_key = underdeep_chr_1136_d }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1136_e } localization_key = underdeep_chr_1136_e }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1136_f } localization_key = underdeep_chr_1136_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1136_h } localization_key = underdeep_chr_1136_h }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1136_s } localization_key = underdeep_chr_1136_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1137_c_f } localization_key = underdeep_chr_1137_c_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1137_c_s } localization_key = underdeep_chr_1137_c_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1137_d } localization_key = underdeep_chr_1137_d }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1137_e } localization_key = underdeep_chr_1137_e }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1137_f } localization_key = underdeep_chr_1137_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1137_j } localization_key = underdeep_chr_1137_j }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1137_s } localization_key = underdeep_chr_1137_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1138_c_f } localization_key = underdeep_chr_1138_c_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1138_c_s } localization_key = underdeep_chr_1138_c_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1138_d } localization_key = underdeep_chr_1138_d }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1138_e } localization_key = underdeep_chr_1138_e }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1138_f } localization_key = underdeep_chr_1138_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1138_i } localization_key = underdeep_chr_1138_i }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1138_s } localization_key = underdeep_chr_1138_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1139_c_f } localization_key = underdeep_chr_1139_c_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1139_c_s } localization_key = underdeep_chr_1139_c_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1139_d } localization_key = underdeep_chr_1139_d }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1139_f } localization_key = underdeep_chr_1139_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1139_g } localization_key = underdeep_chr_1139_g }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1139_p } localization_key = underdeep_chr_1139_p }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1139_s } localization_key = underdeep_chr_1139_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1140_c_f } localization_key = underdeep_chr_1140_c_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1140_c_s } localization_key = underdeep_chr_1140_c_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1140_d } localization_key = underdeep_chr_1140_d }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1140_e } localization_key = underdeep_chr_1140_e }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1140_f } localization_key = underdeep_chr_1140_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1140_p } localization_key = underdeep_chr_1140_p }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1140_s } localization_key = underdeep_chr_1140_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1141_b } localization_key = underdeep_chr_1141_b }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1141_c_f } localization_key = underdeep_chr_1141_c_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1141_c_s } localization_key = underdeep_chr_1141_c_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1141_d } localization_key = underdeep_chr_1141_d }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1141_f } localization_key = underdeep_chr_1141_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1141_s } localization_key = underdeep_chr_1141_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1141_y } localization_key = underdeep_chr_1141_y }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1142_c_f } localization_key = underdeep_chr_1142_c_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1142_c_s } localization_key = underdeep_chr_1142_c_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1142_d } localization_key = underdeep_chr_1142_d }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1142_f } localization_key = underdeep_chr_1142_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1142_h } localization_key = underdeep_chr_1142_h }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1142_l } localization_key = underdeep_chr_1142_l }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1142_s } localization_key = underdeep_chr_1142_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1143_c_f } localization_key = underdeep_chr_1143_c_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1143_c_s } localization_key = underdeep_chr_1143_c_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1143_d } localization_key = underdeep_chr_1143_d }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1143_f } localization_key = underdeep_chr_1143_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1143_g } localization_key = underdeep_chr_1143_g }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1143_o } localization_key = underdeep_chr_1143_o }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1144_a } localization_key = underdeep_chr_1144_a }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1144_b_f } localization_key = underdeep_chr_1144_b_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1144_b_s } localization_key = underdeep_chr_1144_b_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1144_c } localization_key = underdeep_chr_1144_c }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1144_d_f } localization_key = underdeep_chr_1144_d_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1144_d_s } localization_key = underdeep_chr_1144_d_s }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1144_e } localization_key = underdeep_chr_1144_e }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1144_f } localization_key = underdeep_chr_1144_f }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1144_g } localization_key = underdeep_chr_1144_g }
+	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1143_s } localization_key = underdeep_chr_1143_s }
 	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1201_d } localization_key = underdeep_chr_1201_d }
 	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1201_f } localization_key = underdeep_chr_1201_f }
 	text = { trigger = { var:underdeep_chron_10 = flag:ud_chr_1201_s } localization_key = underdeep_chr_1201_s }
@@ -3051,10 +3811,7 @@ underdeep_enemy_name = {
 
 	text = {
 		trigger = {
-			OR = {
-				is_orc = yes
-				is_troll = yes
-			}
+			is_orc = yes
 			NOT = { faith_is_good = yes }
 		}
 		localization_key = underdeep_enemy_first_master
@@ -3079,4 +3836,12 @@ underdeep_enemy_name = {
 		trigger = { always = yes }
 		localization_key = underdeep_enemy_dark_lord_of_old
 	}
+}
+
+# How many dead hang on the wall in 1144. Set by underdeep.1144 immediate.
+underdeep_1144_dead_count = {
+	type = character
+	text = { trigger = { var:ud_1144_dead ?= 7 } localization_key = underdeep_1144_dead_seven }
+	text = { trigger = { var:ud_1144_dead ?= 11 } localization_key = underdeep_1144_dead_eleven }
+	text = { localization_key = underdeep_1144_dead_nine }
 }

@@ -86,6 +86,7 @@ underdeep_wound_effect = {
 				any_attending_character = {
 					has_activity_intent = underdeep_watch_intent
 					NOT = { this = root }
+					is_ai = yes
 				}
 			}
 		}
@@ -96,6 +97,7 @@ underdeep_wound_effect = {
 						limit = {
 							has_activity_intent = underdeep_watch_intent
 							NOT = { this = root }
+							is_ai = yes
 						}
 						increase_wounds_effect = { REASON = fight }
 						complete_activity_intent = yes
@@ -783,7 +785,7 @@ underdeep_random_member_wound_effect = {
 	hidden_effect = {
 		involved_activity = {
 			random_attending_character = {
-				limit = { NOT = { this = root } }
+				limit = { NOT = { this = root } is_ai = yes }
 				increase_wounds_effect = { REASON = fight }
 			}
 		}
@@ -890,7 +892,11 @@ underdeep_boss_duel_effect = {
 	save_scope_value_as = { name = ud_duel_fight value = event_id:underdeep.$FIGHT$ }
 	save_scope_value_as = { name = ud_boss_prowess value = underdeep_duel_value_$BOSS$ }
 	hidden_effect = {
-		underdeep_boss_duelist_$BOSS$_effect = yes
+		# A boss shown in its opening event already exists and is flagged ud_boss_shown. Any other is created now.
+		if = {
+			limit = { NOT = { scope:ud_boss ?= { is_alive = yes has_character_flag = ud_boss_shown } } }
+			underdeep_boss_duelist_$BOSS$_effect = yes
+		}
 		scope:ud_boss = { add_prowess_skill = scope:ud_boss_prowess }
 		# The duel is set up in its own event: tooltips would otherwise check it before the boss exists.
 		trigger_event = underdeep.6403

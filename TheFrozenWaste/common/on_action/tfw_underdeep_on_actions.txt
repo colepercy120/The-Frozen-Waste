@@ -127,6 +127,17 @@ underdeep_rooms_f1_any = {
 		300 = underdeep.1131
 		300 = underdeep.1132
 		300 = underdeep.1133
+		100 = underdeep.1134
+		100 = underdeep.1135
+		100 = underdeep.1136
+		100 = underdeep.1137
+		100 = underdeep.1138
+		100 = underdeep.1139
+		100 = underdeep.1140
+		100 = underdeep.1141
+		100 = underdeep.1142
+		100 = underdeep.1143
+		100 = underdeep.1144
 	}
 	fallback = underdeep_retreat_fallback
 }
@@ -139,6 +150,8 @@ underdeep_rooms_f1_danger = {
 		100 = underdeep.1112
 		100 = underdeep.1119
 		100 = underdeep.1122
+		100 = underdeep.1136
+		100 = underdeep.1142
 		300 = underdeep.1127
 		300 = underdeep.1129
 		300 = underdeep.1133
@@ -154,6 +167,8 @@ underdeep_rooms_f1_rest = {
 		100 = underdeep.1117
 		100 = underdeep.1121
 		100 = underdeep.1125
+		100 = underdeep.1135
+		100 = underdeep.1140
 		300 = underdeep.1128
 		300 = underdeep.1131
 	}
@@ -168,6 +183,8 @@ underdeep_rooms_f1_treasure = {
 		100 = underdeep.1113
 		100 = underdeep.1118
 		100 = underdeep.1123
+		100 = underdeep.1137
+		100 = underdeep.1139
 		300 = underdeep.1126
 		300 = underdeep.1130
 		300 = underdeep.1132
@@ -183,6 +200,11 @@ underdeep_rooms_f1_whispers = {
 		100 = underdeep.1116
 		100 = underdeep.1120
 		100 = underdeep.1124
+		100 = underdeep.1134
+		100 = underdeep.1138
+		100 = underdeep.1141
+		100 = underdeep.1143
+		100 = underdeep.1144
 	}
 	fallback = underdeep_rooms_f1_any
 }
