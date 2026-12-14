@@ -1,6 +1,4 @@
 ﻿l_english:
-
- # LANDED TITLES
  e_annuvorodwaith: "Annuvorodwaith"
     k_everdalf: "Everdalf"
        d_everdalf_1: "Hirvijoki"
@@ -643,7 +641,6 @@
              b_thangorodrim_3: "Rhúndor"
           c_thangorodrim_4: "Anglachor"
              b_thangorodrim_4: "Anglachor"
-
  e_tormequendi: "Tormequendi"
     k_aurora_isles: "Tyll Forchalad"
        d_aurora_isles_1: "Tyll Helloth"
@@ -714,7 +711,6 @@
              b_evermist_15: "Calenwaith"
              b_evermist_16: "Nîn Calen"
              b_evermist_17: "Taur Calen"
-
  e_tol_engrin: "Tol Engrin"
     k_tol_faron: "Tol Faron"
        d_tol_faron_1: "Tol Faron"
@@ -976,7 +972,6 @@
              b_helfalas_20: "Amonad"
              b_helfalas_21: "Eryndor"
              b_helfalas_22: "Eryngûr"
-
  e_ered_rhivamar: "Ered Rhivamar"
     k_ered_rhivamar: "Ered Rhivamar"
        d_ered_rhivamar_1: "Rond Morn"
@@ -1126,7 +1121,6 @@
              b_angband_reach_2: "Rond Thauron"
           c_angband_reach_13: "Ost Raugrim"
              b_angband_reach_1: "Ost Raugrim"
-
  e_enevorodwaith: "Enevorodwaith"
     k_mosha: "Mosha"
        d_mosha_1: "Whitefen"
@@ -1856,59 +1850,3 @@
              b_eryn_halcin_17: "ForodLosslas"
              b_eryn_halcin_18: "ForodHelegbar"
              b_eryn_halcin_19: "ForodGwaewlas"
- # EXTRAS
-
- e_winter_court: "The Winter Court"
- k_emyn_nimbrith: "Rubble Mountains"
-    d_emyn_nimbrith: "Rubble Mountains"
- d_anghoth: "Anghoth"
-
-  d_beowulf_company: "Graw's Company"
- d_beowulf_company_adj: "Graw's"
-
- d_santas_elves: "The Kindly Host"
- d_santas_elves_adj: "Kindly Host"
-
- d_northern_wardens: "The Everwatch"
- d_northern_wardens_adj: "Everwatch"
-
- k_rast_losnath: "Rast Losnath"
- k_rast_losnath_adj: "Rast Losnath"
-
- k_muilfalas: "Muilfalas"
- k_muilfalas_adj: "Muilfalas"
-
- k_gaurmar: "Gaurmar"
- k_gaurmar_adj: "Gaurmar"
-
- e_fordor: "Fordor"
- e_fordor_adj: "Fordorian"
-
- e_lossoth: "Lossoth"
- e_lossoth_adj: "Lossoth"
-
- e_forochel: "Forochel"
- e_forochel_adj: "Forochelic"
-
- e_northern_territories: "Northern Territories"
- e_northern_territories_adj: "Northern"
-
- h_avari: "Avari"
- h_avari_adj: "Avarin"
-
- h_forodwaith: "Forodwaith"
- h_forodwaith_adj: "Forodwaith"
-
- h_winter: "The Endless Winter"
- h_winter_adj: "Endless Winter"
-
- e_cuind: "Cuind"
- e_cuind_adj: "Cuindi"
-
- d_eitris_expedition: "Eitri's Expedition"
- d_eitris_expedition_adj: "Eitri's"
-
-
-
- k_winter_queen_faith: "The Frozen Throne"
- k_winter_queen_faith_adj: "Winter Queen"
