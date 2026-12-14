@@ -9,6 +9,6 @@ tfw_santa_invasion.0001 = {
 	theme = elven
 	
 	override_background = {
-		reference = helecthil
+		reference = tfw_helecthil
 	}
 }

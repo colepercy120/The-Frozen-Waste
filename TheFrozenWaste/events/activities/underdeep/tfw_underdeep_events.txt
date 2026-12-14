@@ -13091,15 +13091,15 @@ underdeep.6401 = {
 	theme = dread
 	override_background = {
 		trigger = { scope:ud_boss ?= { OR = { has_character_flag = tfw_boss_giant_spider has_character_flag = tfw_boss_ungoliant } } }
-		reference = spider
+		reference = tfw_spider
 	}
 	override_background = {
 		trigger = { scope:ud_boss ?= { OR = { has_character_flag = tfw_boss_cold_drake has_character_flag = tfw_boss_fire_drake } } }
-		reference = dragon
+		reference = tfw_dragon
 	}
 	override_background = {
 		trigger = { scope:ud_boss ?= { OR = { has_character_flag = tfw_boss_watcher } } }
-		reference = monster
+		reference = tfw_monster
 	}
 	override_background = {
 		trigger = { scope:ud_boss ?= { OR = { has_character_flag = tfw_boss_balrog } } }
@@ -14883,7 +14883,7 @@ underdeep.6003 = {
 		}
 	}
 	theme = dread
-	override_background = { reference = spider }
+	override_background = { reference = tfw_spider }
 	left_portrait = { character = root animation = anger }
 	right_portrait = {
 		character = scope:ud_cast_1
@@ -15133,7 +15133,7 @@ underdeep.6103 = {
 	title = underdeep.6003.t
 	desc = underdeep.6003.win
 	theme = dread
-	override_background = { reference = spider }
+	override_background = { reference = tfw_spider }
 	left_portrait = { character = root animation = worry }
 	widgets = {
 		widget = {
@@ -15165,7 +15165,7 @@ underdeep.6203 = {
 	title = underdeep.6003.t
 	desc = underdeep.6003.lose
 	theme = dread
-	override_background = { reference = spider }
+	override_background = { reference = tfw_spider }
 	left_portrait = { character = root animation = worry }
 	widgets = {
 		widget = {
@@ -15204,7 +15204,7 @@ underdeep.6303 = {
 		desc = underdeep_fight_odds_total
 	}
 	theme = dread
-	override_background = { reference = spider }
+	override_background = { reference = tfw_spider }
 	left_portrait = { character = root animation = anger }
 	right_portrait = {
 		character = scope:ud_boss
@@ -16078,7 +16078,7 @@ underdeep.6006 = {
 		}
 	}
 	theme = dread
-	override_background = { reference = monster }
+	override_background = { reference = tfw_monster }
 	left_portrait = { character = root animation = anger }
 	right_portrait = {
 		character = scope:ud_cast_1
@@ -16328,7 +16328,7 @@ underdeep.6106 = {
 	title = underdeep.6006.t
 	desc = underdeep.6006.win
 	theme = dread
-	override_background = { reference = monster }
+	override_background = { reference = tfw_monster }
 	left_portrait = { character = root animation = worry }
 	widgets = {
 		widget = {
@@ -16359,7 +16359,7 @@ underdeep.6206 = {
 	title = underdeep.6006.t
 	desc = underdeep.6006.lose
 	theme = dread
-	override_background = { reference = monster }
+	override_background = { reference = tfw_monster }
 	left_portrait = { character = root animation = worry }
 	widgets = {
 		widget = {
@@ -16397,7 +16397,7 @@ underdeep.6306 = {
 		desc = ud_odds_total_6006
 	}
 	theme = dread
-	override_background = { reference = monster }
+	override_background = { reference = tfw_monster }
 	left_portrait = { character = root animation = anger }
 	lower_left_portrait = {
 		character = scope:ud_cast_2
@@ -16479,7 +16479,7 @@ underdeep.6007 = {
 		}
 	}
 	theme = dread
-	override_background = { reference = dragon }
+	override_background = { reference = tfw_dragon }
 	left_portrait = { character = root animation = anger }
 	right_portrait = {
 		character = scope:ud_cast_1
@@ -16729,7 +16729,7 @@ underdeep.6107 = {
 	title = underdeep.6007.t
 	desc = underdeep.6007.win
 	theme = dread
-	override_background = { reference = dragon }
+	override_background = { reference = tfw_dragon }
 	left_portrait = { character = root animation = worry }
 	widgets = {
 		widget = {
@@ -16760,7 +16760,7 @@ underdeep.6207 = {
 	title = underdeep.6007.t
 	desc = underdeep.6007.lose
 	theme = dread
-	override_background = { reference = dragon }
+	override_background = { reference = tfw_dragon }
 	left_portrait = { character = root animation = worry }
 	widgets = {
 		widget = {
@@ -16798,7 +16798,7 @@ underdeep.6307 = {
 		desc = ud_odds_total_6007
 	}
 	theme = dread
-	override_background = { reference = dragon }
+	override_background = { reference = tfw_dragon }
 	left_portrait = { character = root animation = anger }
 	lower_left_portrait = {
 		character = scope:ud_cast_2
@@ -16880,7 +16880,7 @@ underdeep.6008 = {
 		}
 	}
 	theme = dread
-	override_background = { reference = dragon }
+	override_background = { reference = tfw_dragon }
 	left_portrait = { character = root animation = anger }
 	right_portrait = {
 		character = scope:ud_cast_1
@@ -17130,7 +17130,7 @@ underdeep.6108 = {
 	title = underdeep.6008.t
 	desc = underdeep.6008.win
 	theme = dread
-	override_background = { reference = dragon }
+	override_background = { reference = tfw_dragon }
 	left_portrait = { character = root animation = worry }
 	widgets = {
 		widget = {
@@ -17161,7 +17161,7 @@ underdeep.6208 = {
 	title = underdeep.6008.t
 	desc = underdeep.6008.lose
 	theme = dread
-	override_background = { reference = dragon }
+	override_background = { reference = tfw_dragon }
 	left_portrait = { character = root animation = worry }
 	widgets = {
 		widget = {
@@ -17199,7 +17199,7 @@ underdeep.6308 = {
 		desc = ud_odds_total_6008
 	}
 	theme = dread
-	override_background = { reference = dragon }
+	override_background = { reference = tfw_dragon }
 	left_portrait = { character = root animation = anger }
 	lower_left_portrait = {
 		character = scope:ud_cast_2
@@ -17682,7 +17682,7 @@ underdeep.6010 = {
 		}
 	}
 	theme = dread
-	override_background = { reference = spider }
+	override_background = { reference = tfw_spider }
 	left_portrait = { character = root animation = anger }
 	right_portrait = {
 		character = scope:ud_cast_1
@@ -17932,7 +17932,7 @@ underdeep.6110 = {
 	title = underdeep.6010.t
 	desc = underdeep.6010.win
 	theme = dread
-	override_background = { reference = spider }
+	override_background = { reference = tfw_spider }
 	left_portrait = { character = root animation = worry }
 	widgets = {
 		widget = {
@@ -17963,7 +17963,7 @@ underdeep.6210 = {
 	title = underdeep.6010.t
 	desc = underdeep.6010.lose
 	theme = dread
-	override_background = { reference = spider }
+	override_background = { reference = tfw_spider }
 	left_portrait = { character = root animation = worry }
 	widgets = {
 		widget = {
@@ -18001,7 +18001,7 @@ underdeep.6310 = {
 		desc = ud_odds_total_6010
 	}
 	theme = dread
-	override_background = { reference = spider }
+	override_background = { reference = tfw_spider }
 	left_portrait = { character = root animation = anger }
 	lower_left_portrait = {
 		character = scope:ud_cast_2

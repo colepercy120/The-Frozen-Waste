@@ -68,7 +68,7 @@ tfw_intro.003 = { # Taurethon introduction
 	theme = elven
 
 	override_background = {
-		reference = helecthil
+		reference = tfw_helecthil
 	}
 
 	left_portrait = {
