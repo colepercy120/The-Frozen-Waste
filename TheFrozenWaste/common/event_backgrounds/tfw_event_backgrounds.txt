@@ -25,15 +25,16 @@ tfw_spider = {
 	}
 }
 
-# Temporary Underdeep scenes. Replace each DDS reference when its artwork is ready.
+# Underdeep dragon scene.
 tfw_dragon = {
 	background = {
-		reference = "gfx/interface/illustrations/event_scenes/tfw_helecthil.dds"
+		reference = "gfx/interface/illustrations/event_scenes/tfw_dragon.dds"
 		environment = "environment_event_study_physician" # added because it is expected in events
 		ambience = "event:/DLC/FP2/SFX/UI/fp2_struggle_end_loop_hostility"
 	}
 }
 
+# Temporary Underdeep monster scene. Replace DDS reference when artwork is ready.
 tfw_monster = {
 	background = {
 		reference = "gfx/interface/illustrations/event_scenes/tfw_helecthil.dds"
