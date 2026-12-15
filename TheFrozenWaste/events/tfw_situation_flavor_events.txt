@@ -261,3 +261,236 @@ tfw_situation_flavor.0006 = {
 		add_prestige = -45
 	}
 }
+
+tfw_situation_flavor.0007 = {
+	type = character_event
+	title = tfw_situation_flavor.0007.t
+	desc = tfw_situation_flavor.0007.desc
+	theme = realm
+	override_background = { reference = forodwaith }
+	trigger = { any_sub_realm_county = { title_province = { geographical_region = middleearth_forodwaith } } }
+	immediate = {
+		random_sub_realm_county = { limit = { title_province = { geographical_region = middleearth_forodwaith } } save_scope_as = flavor_county }
+	}
+	option = {
+		name = tfw_situation_flavor.0007.a
+		add_gold = -60
+		scope:flavor_county = { add_county_modifier = { modifier = tfw_flavor_resettlement years = 3 } }
+	}
+	option = {
+		name = tfw_situation_flavor.0007.b
+		add_prestige = -25
+		scope:flavor_county = { add_county_modifier = { modifier = tfw_flavor_abandonment years = 3 } }
+	}
+}
+
+tfw_situation_flavor.0008 = {
+	type = character_event
+	title = tfw_situation_flavor.0008.t
+	desc = tfw_situation_flavor.0008.desc
+	theme = realm
+	override_background = { reference = forodwaith }
+	trigger = { any_sub_realm_county = { title_province = { geographical_region = middleearth_forodwaith } } }
+	immediate = {
+		random_sub_realm_county = { limit = { title_province = { geographical_region = middleearth_forodwaith } } save_scope_as = flavor_county }
+	}
+	option = {
+		name = tfw_situation_flavor.0008.a
+		add_gold = -65
+		add_piety = 50
+		scope:flavor_county = { add_county_modifier = { modifier = tfw_flavor_resettlement years = 4 } }
+	}
+	option = {
+		name = tfw_situation_flavor.0008.b
+		add_gold = -25
+		add_piety = 20
+	}
+	option = {
+		name = tfw_situation_flavor.0008.c
+		add_piety = -40
+	}
+}
+
+tfw_situation_flavor.0009 = {
+	type = character_event
+	title = tfw_situation_flavor.0009.t
+	desc = tfw_situation_flavor.0009.desc
+	theme = realm
+	override_background = { reference = forodwaith }
+	trigger = { any_sub_realm_county = { title_province = { geographical_region = middleearth_forodwaith } } }
+	immediate = {
+		random_sub_realm_county = { limit = { title_province = { geographical_region = middleearth_forodwaith } } save_scope_as = flavor_county }
+	}
+	option = {
+		name = tfw_situation_flavor.0009.a
+		add_gold = -50
+		add_prestige = 40
+		scope:flavor_county = { add_county_modifier = { modifier = tfw_flavor_relief years = 2 } }
+	}
+	option = {
+		name = tfw_situation_flavor.0009.b
+		add_prestige = -30
+		scope:flavor_county = { add_county_modifier = { modifier = tfw_flavor_relief years = 2 } }
+	}
+	option = {
+		name = tfw_situation_flavor.0009.c
+		scope:flavor_county = { add_county_modifier = { modifier = tfw_flavor_abandonment years = 2 } }
+	}
+}
+
+tfw_situation_flavor.0010 = {
+	type = character_event
+	title = tfw_situation_flavor.0010.t
+	desc = tfw_situation_flavor.0010.desc
+	theme = realm
+	override_background = { reference = forodwaith }
+	trigger = { any_sub_realm_county = { title_province = { geographical_region = middleearth_forodwaith } } character:tfw_lineofnixni_001 ?= { is_alive = yes } NOT = { this = character:tfw_lineofnixni_001 } }
+	immediate = {
+		random_sub_realm_county = { limit = { title_province = { geographical_region = middleearth_forodwaith } } save_scope_as = flavor_county }
+	}
+	option = {
+		name = tfw_situation_flavor.0010.a
+		add_piety = -45
+		scope:flavor_county = { add_county_modifier = { modifier = tfw_flavor_relief years = 2 } }
+	}
+	option = {
+		name = tfw_situation_flavor.0010.b
+		add_gold = -40
+		add_piety = 50
+		scope:flavor_county = { add_county_modifier = { modifier = tfw_flavor_relief years = 2 } }
+	}
+	option = {
+		name = tfw_situation_flavor.0010.c
+		add_prestige = -20
+	}
+}
+
+tfw_situation_flavor.0011 = {
+	type = character_event
+	title = tfw_situation_flavor.0011.t
+	desc = tfw_situation_flavor.0011.desc
+	theme = realm
+	override_background = { reference = forodwaith }
+	trigger = { any_neighboring_independent_ruler = { is_landed = yes is_wastelands = no } }
+	immediate = {
+		random_neighboring_independent_ruler = { limit = { is_landed = yes is_wastelands = no } save_scope_as = hunting_neighbor }
+	}
+	option = {
+		name = tfw_situation_flavor.0011.a
+		add_gold = -35
+		add_prestige = 25
+	}
+	option = {
+		name = tfw_situation_flavor.0011.b
+		duel = { skills = { diplomacy } value = 14 50 = { compare_modifier = { value = scope:duel_value multiplier = 2 } add_prestige = 80 } 50 = { compare_modifier = { value = scope:duel_value multiplier = -2 } add_prestige = -60 } }
+	}
+	option = {
+		name = tfw_situation_flavor.0011.c
+		add_prestige = -35
+	}
+}
+
+tfw_situation_flavor.0012 = {
+	type = character_event
+	title = tfw_situation_flavor.0012.t
+	desc = tfw_situation_flavor.0012.desc
+	theme = realm
+	override_background = { reference = forodwaith }
+	trigger = { any_sub_realm_county = { title_province = { geographical_region = middleearth_forodwaith } } }
+	immediate = {
+		random_sub_realm_county = { limit = { title_province = { geographical_region = middleearth_forodwaith } } save_scope_as = flavor_county }
+	}
+	option = {
+		name = tfw_situation_flavor.0012.a
+		add_gold = -75
+		scope:flavor_county = { add_county_modifier = { modifier = tfw_flavor_trade years = 5 } }
+	}
+	option = {
+		name = tfw_situation_flavor.0012.b
+		add_gold = -25
+		scope:flavor_county = { add_county_modifier = { modifier = tfw_flavor_trade years = 2 } }
+	}
+	option = {
+		name = tfw_situation_flavor.0012.c
+		scope:flavor_county = { add_county_modifier = { modifier = tfw_flavor_abandonment years = 2 } }
+	}
+}
+
+tfw_situation_flavor.0013 = {
+	type = character_event
+	title = tfw_situation_flavor.0013.t
+	desc = tfw_situation_flavor.0013.desc
+	theme = realm
+	override_background = { reference = forodwaith }
+	trigger = { any_sub_realm_county = { title_province = { geographical_region = middleearth_forodwaith } } }
+	immediate = {
+		random_sub_realm_county = { limit = { title_province = { geographical_region = middleearth_forodwaith } } save_scope_as = flavor_county }
+	}
+	option = {
+		name = tfw_situation_flavor.0013.a
+		add_prestige = 30
+	}
+	option = {
+		name = tfw_situation_flavor.0013.b
+		add_prestige = 15
+		add_stress = 10
+	}
+	option = {
+		name = tfw_situation_flavor.0013.c
+		add_gold = -45
+		add_prestige = 60
+	}
+}
+
+tfw_situation_flavor.0014 = {
+	type = character_event
+	title = tfw_situation_flavor.0014.t
+	desc = tfw_situation_flavor.0014.desc
+	theme = realm
+	override_background = { reference = forodwaith }
+	trigger = { any_sub_realm_county = { title_province = { geographical_region = middleearth_forodwaith } } }
+	immediate = {
+		random_sub_realm_county = { limit = { title_province = { geographical_region = middleearth_forodwaith } } save_scope_as = flavor_county }
+	}
+	option = {
+		name = tfw_situation_flavor.0014.a
+		add_gold = -65
+		add_piety = 80
+	}
+	option = {
+		name = tfw_situation_flavor.0014.b
+		add_piety = -25
+		add_prestige = 25
+	}
+	option = {
+		name = tfw_situation_flavor.0014.c
+		add_piety = 45
+		add_stress = 15
+	}
+}
+
+tfw_situation_flavor.0015 = {
+	type = character_event
+	title = tfw_situation_flavor.0015.t
+	desc = tfw_situation_flavor.0015.desc
+	theme = realm
+	override_background = { reference = forodwaith }
+	trigger = { any_sub_realm_county = { title_province = { geographical_region = middleearth_forodwaith } } }
+	immediate = {
+		random_sub_realm_county = { limit = { title_province = { geographical_region = middleearth_forodwaith } } save_scope_as = flavor_county }
+	}
+	option = {
+		name = tfw_situation_flavor.0015.a
+		add_gold = -65
+		scope:flavor_county = { add_county_modifier = { modifier = tfw_flavor_watch years = 4 } }
+	}
+	option = {
+		name = tfw_situation_flavor.0015.b
+		scope:flavor_county = { add_county_modifier = { modifier = tfw_flavor_local_defense years = 3 } }
+	}
+	option = {
+		name = tfw_situation_flavor.0015.c
+		add_prestige = 40
+		scope:flavor_county = { add_county_modifier = { modifier = tfw_flavor_abandonment years = 2 } }
+	}
+}
