@@ -187,3 +187,26 @@ tfw_misc.010 = { # Nixni proclaims the Eternal Winter
 		name = tfw_misc.010.a
 	}
 }
+
+tfw_misc.011 = { # Initiation into skinchanging
+	type = character_event
+	title = tfw_misc.011.t
+	desc = tfw_misc.011.desc
+	theme = stewardship_duty_focus
+	override_background = {
+		reference = forodwaith
+	}
+
+	left_portrait = {
+		character = root
+		animation = celebrate_sword
+	}
+
+	option = {
+		name = tfw_misc.011.a
+		if = {
+			limit = { NOT = { has_trait = skinchanger } }
+			add_trait = skinchanger
+		}
+	}
+}

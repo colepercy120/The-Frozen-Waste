@@ -155,3 +155,8 @@ l_english:
   decision_tfw_angmar_integrate_emyn_nimbrith_desc: "With the Rubble Mountains wholly under our rule, the authority of the Iron Crown shall extend across their peaks and passes. Let Emyn Nimbrith be recognized as an integral part of Angmar."
   decision_tfw_angmar_integrate_emyn_nimbrith_confirm: "Extend the rule of the Iron Crown"
   decision_tfw_angmar_integrate_emyn_nimbrith_tooltip: "Make the Rubble Mountains a de jure kingdom of Angmar."
+
+ decision_tfw_learn_skinchanging: "Learn the Ways of the Wolf"
+ decision_tfw_learn_skinchanging_desc: "The wolf-skinchangers of the North preserve an ancient art. Through devotion, discipline, and communion with the wild, I shall seek to master their teachings and learn to take the shape of a wolf."
+ decision_tfw_learn_skinchanging_tooltip: "Learn the ancient art of skinchanging."
+ decision_tfw_learn_skinchanging_confirm: "Walk the path of the wolf"

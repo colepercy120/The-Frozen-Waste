@@ -204,3 +204,7 @@ l_english:
  tfw_situation.0010.t: "Our Prayers Are Complete"
  tfw_situation.0010.desc: "Our long labor of devotion is finally complete. Together, the [adlantrim|e] have raised their voices to [eruiluvatar|e], beseeching him to lift the ancient curse laid upon our people. We have done all that mortal hands can do. Now we must wait, and trust that the One will answer."
  tfw_situation.0010.a: "We have done our part. Now we wait."
+
+ tfw_misc.011.t: "The Ways of the Wolf"
+ tfw_misc.011.desc: "For many nights I have walked beneath the stars, learning to quiet my thoughts and heed the voices of the wild. At last, the teachings of the old skinchangers have borne fruit. I feel the shape of the wolf as surely as I feel my own. The ancient art is mine to wield."
+ tfw_misc.011.a: "I shall run with the wolves."

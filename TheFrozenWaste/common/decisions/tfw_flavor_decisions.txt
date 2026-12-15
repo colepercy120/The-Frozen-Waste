@@ -150,3 +150,52 @@ decision_tfw_restore_anghoth = {
 		province:8701 = { add_special_building = wonder_bernastath_anghoth }
 	}
 }
+
+decision_tfw_learn_skinchanging = {
+	title = decision_tfw_learn_skinchanging
+	desc = decision_tfw_learn_skinchanging_desc
+	selection_tooltip = decision_tfw_learn_skinchanging_tooltip
+	confirm_text = decision_tfw_learn_skinchanging_confirm
+	picture = {
+		reference = "gfx/interface/illustrations/decisions/decision_angmar_03.dds"
+	}
+	decision_group_type = realms_in_exile_minor
+	ai_check_interval_by_tier = {
+		barony = 50
+		county = 50
+		duchy = 50
+		kingdom = 50
+		empire = 50
+		hegemony = 50
+	}
+	ai_potential = { always = yes }
+	ai_will_do = { base = 100 }
+
+	is_shown = {
+		faith = { has_doctrine = tenet_werewolves }
+		NOT = { has_trait = skinchanger }
+	}
+
+	is_valid = {
+		piety_level >= 4
+		OR = {
+			has_trait = lifestyle_hunter
+			learning >= 15
+			prowess >= 15
+		}
+	}
+
+	is_valid_showing_failures_only = {
+		is_lotr_adult = yes
+		is_imprisoned = no
+	}
+
+	cost = {
+		piety = 500
+	}
+
+	effect = {
+		show_as_tooltip = { add_trait = skinchanger }
+		trigger_event = { id = tfw_misc.011 }
+	}
+}
