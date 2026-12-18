@@ -186,3 +186,11 @@
 
  elven_hall_holding_concept_key: "[elven_refuge|e]"
  elven_hall_holding: "Elven Hall"
+
+ # Cavern blockers
+ building_type_virgin_cavern: "Virgin Cavern"
+ building_type_virgin_cavern_desc: "$building_virgin_cavern_desc$"
+ building_virgin_cavern: "Virgin Cavern"
+ building_virgin_cavern_desc: "These untouched caverns have never been prepared for habitation. The passages must be surveyed, secured, and made safe before a settlement can thrive here."
+ building_virgin_cavern_cleared: "Cleared Cavern"
+ building_virgin_cavern_cleared_desc: "The caverns have been surveyed and the dangerous passages secured, making them suitable for settlement."

@@ -1,0 +1,74 @@
+# Untouched cavern obstacle
+
+virgin_cavern = {
+	# This is automatically spawned, so AI should ignore this
+	can_construct = {
+		always = no
+	}
+
+	can_construct_potential = {
+		always = no
+	}
+
+	county_modifier = {
+		development_growth_factor = -0.6
+		supply_limit_mult = -0.6
+		tax_mult = -0.2
+		travel_danger = 30
+	}
+
+	next_building = virgin_cavern_cleared
+
+	type_icon = "icon_building_generic_03.dds"
+
+	flag = obstacle
+
+	# This is automatically spawned, so AI should ignore this
+	ai_value = {
+		base = -100
+	}
+}
+
+virgin_cavern_cleared = {
+	construction_time = 5000
+
+	can_construct = {
+		NOT = {
+			is_wastelands = yes
+		}
+	}
+
+	can_construct_potential = {
+		NOT = {
+			is_wastelands = yes
+		}
+	}
+
+	type_icon = "icon_building_generic_03.dds"
+
+	ai_value = {
+		base = 1000
+		modifier = {
+			factor = 0
+			culture = culture:wastelands
+		}
+	}
+
+	flag = obstacle
+	flag = obstacle_cleared
+
+	on_complete = {
+		save_scope_as = obstacle_province
+		hidden_effect = {
+			county.holder = {
+				random_list = {
+					3 = { trigger_event = wastelands.2201 }
+					1 = { trigger_event = wastelands.2202 }
+					1 = { trigger_event = wastelands.2203 }
+					12 = { root = { remove_cleaned_blockers_effect = yes } }
+				}
+			}
+		}
+		delayed_blockers_cleanup_effect = { DAYS = 2 }
+	}
+}

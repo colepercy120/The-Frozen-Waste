@@ -27,6 +27,7 @@ wastelands_holding = {
 		smaug_desolation
 		smaug
 		collapsed_ceiling
+		virgin_cavern
 		flooded_tunnels
 		flooded_tunnels_nogrod
 		stale_air
@@ -69,6 +70,7 @@ settlement_holding = {
 		smaug_desolation
 		smaug
 		collapsed_ceiling
+		virgin_cavern
 		flooded_tunnels
 		flooded_tunnels_nogrod
 		stale_air
@@ -96,6 +98,7 @@ settlement_holding = {
 		smaug_desolation_cleared
 		smaug_cleared
 		collapsed_ceiling_cleared
+		virgin_cavern_cleared
 		flooded_tunnels_cleared
 		flooded_tunnels_nogrod_cleared
 		stale_air_cleared
