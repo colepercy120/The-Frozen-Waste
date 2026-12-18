@@ -1487,3 +1487,43 @@ create_artifact_tfw_fragment_of_illuin_effect = {
 		save_scope_as = epic
 	}
 }
+
+# Maegdaes artifact creation
+create_artifact_maegdaes_effect = {
+	# Get the character the artifact is being made for.
+	$OWNER$ = { save_scope_as = owner }
+	# Not really used, but if we don't set the scopes we get errors in the feature selection
+	set_artifact_rarity_illustrious = yes
+
+	# Create the artifact
+	create_artifact = {
+		name = maegdaes_name
+		description = {
+			desc = maegdaes_description
+			
+		}
+		type = sword
+		visuals = orcrist
+		wealth = scope:wealth
+		quality = scope:quality
+		history = {
+			type = created
+			date = 118.1.1
+			recipient = character:lineoffeanor10 #Turgon
+		}
+		modifier = orcrist_modifier
+		save_scope_as = newly_created_artifact
+		decaying = no
+	}
+
+	scope:newly_created_artifact ?= {
+		equip_artifact_to_owner_replace = yes
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = orcrist
+		set_variable = elven
+		elven_artifact_reclaimed_effect = yes
+		set_variable = relic 
+		save_scope_as = epic
+		
+	}
+}
