@@ -140,6 +140,10 @@ tfw_intro.005 = { # Eitri - Exibition to the Southern Bleak Mountains
 
 	option = {
 		name = tfw_intro.005.a
+		add_character_modifier = {
+			modifier = tfw_eitri_build_modifier
+			years = 200
+		}
 	}
 }
 

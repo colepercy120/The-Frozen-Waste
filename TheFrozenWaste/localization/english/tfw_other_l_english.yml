@@ -431,3 +431,5 @@ l_english:
  TFW_SANTA_HOST_LANDING_CB_NAME: "Arrival of the Gift Lord"
  tfw_santa_invasion_victory_desc: "The Gift Lord takes the lands of the defeated realm in the far North, drawing aligned rulers into his new order and replacing those who resist."
  tfw_santa_invasion_defeat_desc: "The Gift Lord's invasion is repelled, and his captured lands return to the victorious defender."
+ tfw_eitri_build_modifier: "Build!"
+ tfw_eitri_build_modifier_desc: "Eitri is determined to carve a new home for his people and will spare no effort in building it."
