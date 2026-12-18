@@ -4158,3 +4158,10 @@
  tfw_landless_northern_wardens_001_name: "Aracáno"
  tfw_landless_santas_elves_001_name: "Hirilas"
  tfw_vanyar_vorondil_001_name: "Vorondil"
+
+# Forochel salvage story (adapted from shared EE/WED localization)
+ tfw_palantiri_iceboy_name: "Helcion"
+ tfw_palantiri_iceboy_name_2: "Ârûbên"
+
+# Annahir, the Gift Lord
+ tfw_santa_001_name: "Annahir"

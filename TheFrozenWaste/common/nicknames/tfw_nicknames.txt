@@ -17,4 +17,5 @@
 	nick_beowulf = {}
 	nick_tareg = {}
 
-
+# Sunset invasion nickname
+nick_tfw_father_christmas = {}

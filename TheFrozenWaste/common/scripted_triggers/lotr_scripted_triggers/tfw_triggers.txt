@@ -197,3 +197,77 @@ tfw_frostwood_player = {
 	is_ai = no
 	any_sub_realm_county = { title_province = { geographical_region = middleearth_forodwaith_rhuvorodwaith_frostwood } }
 }
+
+# War declaration triggers
+lotr_can_declare_war = {
+	NOR = {
+		has_culture = culture:wastelands
+		AND = {
+			exists = primary_title.empire
+			primary_title.empire = title:e_valinor
+		}
+	}
+	# The Necromancer is hidden
+	NOT = { has_character_flag = unknown_sauron_flag } # LOTR
+	NOT = { has_character_flag = nixni_distracted_flag } # LOTR
+}
+
+# Grond artifact eligibility
+tfw_can_wield_grond = {
+	faith_is_evil = yes
+	OR = {
+		has_trait = maiar
+		is_elf = yes
+	}
+}
+
+# Frozen Waste situation flavor triggers
+tfw_flavor_can_start_lost_child = {
+	is_elf = no
+	any_child = { tfw_flavor_missing_child_candidate = { PARENT = prev } }
+	any_independent_ruler = { tfw_flavor_finder_candidate = { PARENT = prev } }
+}
+
+tfw_flavor_can_start_hunt = {
+	any_sub_realm_county = { title_province = { geographical_region = middleearth_forodwaith } }
+}
+
+tfw_flavor_can_start_ensnare = {
+	character:tfw_lineofnixni_001 ?= { is_alive = yes is_landed = yes is_imprisoned = no }
+	any_courtier = {
+		is_adult = yes
+		is_imprisoned = no
+		location = prev.location
+	}
+}
+
+tfw_flavor_can_start_feud = {
+	any_courtier = {
+		count >= 2
+		is_adult = yes
+		is_imprisoned = no
+		location = prev.location
+		is_lowborn = no
+	}
+}
+
+tfw_flavor_missing_child_candidate = {
+	NOT = { any_parent = { is_alive = yes is_elf = yes } }
+	is_alive = yes
+	is_adult = no
+	age >= 4
+	is_imprisoned = no
+	employer = $PARENT$
+	location = $PARENT$.location
+}
+
+tfw_flavor_finder_candidate = {
+	is_landed = yes
+	is_adult = yes
+	is_imprisoned = no
+	is_wastelands = no
+	NOT = { this = character:tfw_lineofnixni_001 }
+	NOT = { this = $PARENT$ }
+	capital_province = { geographical_region = middleearth_forodwaith }
+	location = capital_province
+}

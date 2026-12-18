@@ -413,3 +413,21 @@ l_english:
  great_project_type_tfw_frostwood_cleansing_contribution_frostwood_rite_desc: "Contribute 1000 piety to sing the songs of renewal."
  great_project_type_tfw_frostwood_cleansing_contribution_frostwood_tear: "Contribute a Tear of Yavanna"
  great_project_type_tfw_frostwood_cleansing_contribution_frostwood_tear_desc: "Consume one Tear of Yavanna from your inventory to fund this contribution."
+
+# Forochel salvage story (adapted from shared EE/WED localization)
+ nick_tfw_palantiri_iceborn: "Helcion"
+ nick_tfw_palantiri_iceborn_desc: "[CHARACTER.GetShortUINameNoTooltipNoFormat|U] was the nephew of [pharazon|e] during the [downfallofnumenor|e]. Considered a failure for taking after Tar-Palantir, his uncle sent him away on an expidition to Forochel, his ship was destoryed but miraculously [CHARACTER.GetShortUINameNoTooltipNoFormat|U] was pulled from the ice by Arnorian salvagers in the late [thirdage|e]."
+
+# Annahir, the Gift Lord
+ nick_tfw_father_christmas: "Father Christmas"
+ nick_tfw_father_christmas_desc: "Annahir, the lord of gifts, is a Maiar who resides in the uttermost north, known to travel south every Yule delivering gifts to the virtuous, his name and reputation were used by [sauroncharacter|e] to deceive the elves into forging the rings of power"
+ tfw_santa_intervention: "Annahir, Father Christmas"
+ setting_tfw_santa_intervention: "Annahir, Father Christmas"
+ setting_tfw_santa_intervention_desc: "If an evil ruler comes to dominate Middle-earth, Annahir arrives from the uttermost North with gifts for the virtuous and an army to challenge the Shadow."
+ tfw_santa_landing_modifier: "Arrival of the Gift Lord"
+ tfw_santa_landing_modifier_desc: "The Gift Lord's followers have brought supplies, craftspeople and renewed prosperity to this landing place."
+ tfw_santa_invasion_army_name: "The Gift Lord's Host"
+ TFW_SANTA_HOST_LANDING_WAR_NAME: "The Arrival of Father Christmas"
+ TFW_SANTA_HOST_LANDING_CB_NAME: "Arrival of the Gift Lord"
+ tfw_santa_invasion_victory_desc: "The Gift Lord takes the lands of the defeated realm in the far North, drawing aligned rulers into his new order and replacing those who resist."
+ tfw_santa_invasion_defeat_desc: "The Gift Lord's invasion is repelled, and his captured lands return to the victorious defender."

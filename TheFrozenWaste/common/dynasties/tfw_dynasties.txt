@@ -1139,3 +1139,11 @@ snoworc_red_maw = {
 	culture = snow_orcs
 	motto = dynn_snoworc_red_maw_motto
 }
+
+# Annahir's invasion dynasty
+### Father Christmas's dynasty, founded by the spawned invader only.
+dynasty_tfw_santa = {
+	name = "dynn_tfw_santa"
+	culture = "maiar"
+	motto = dynn_tfw_santa_motto
+}

@@ -160,3 +160,10 @@ l_english:
  decision_tfw_learn_skinchanging_desc: "The wolf-skinchangers of the North preserve an ancient art. Through devotion, discipline, and communion with the wild, I shall seek to master their teachings and learn to take the shape of a wolf."
  decision_tfw_learn_skinchanging_tooltip: "Learn the ancient art of skinchanging."
  decision_tfw_learn_skinchanging_confirm: "Walk the path of the wolf"
+
+# Forochel salvage story (adapted from shared EE/WED localization)
+ tfw_palantiri_salvage: "Attempt to Salvage the Palantíri"
+ tfw_palantiri_salvage_desc: "The frozen shores of Forochel lie beneath our banner at last, and with them, the faintest hope of reclaiming what was thought lost to the depths. Long ago, in the dark days of our kingdom’s decline, the palantíri of Annúminas and Amon Sûl were lost to the icy seas. Treasures beyond price, our birthright swallowed by the cruel northern waters. Yet now, with mastery over these lands, we may dare what none before have dared: to scour the frozen waves and sunken wrecks for our lost seeing-stones. It is a perilous task, one fit only for the desperate or the bold. But if even one of the palantíri is found, it may light a beacon for Arnor’s renewal and bind the sundered North-kingdom whole once more."
+ tfw_palantiri_salvage_confirm: "Send a salvage team."
+ tfw_palantiri_salvage_tooltip: "Send a salvage team to find the wreck of Arvedui and reclaim the lost Palantíri."
+ tfw_palantiri_salvage_effect: "Send a salvage team to find the wreck of Arvedui in the wastes of Forochel and reclaim the lost Palantíri - Warning this will take time!"
