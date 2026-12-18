@@ -716,7 +716,67 @@ create_artifact_tfw_last_fountain_of_gondolin_effect = {
 	}
 }
 
+create_artifact_tfw_eitri_crown_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_masterwork = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_eitri_crown_name
+		description = tfw_eitri_crown_description
+		creator = character:tfw_lineofsindri_002
+		type = helmet
+		visuals = crown
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_eitri_crown_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		equip_artifact_to_owner_replace = yes
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_eitri_crown
+		save_scope_as = epic
+	}
+}
+
+create_artifact_tfw_eitri_axe_effect = {
+	$OWNER$ = { save_scope_as = owner }
+	set_artifact_rarity_masterwork = yes
+	create_artifact = {
+		owner = scope:owner
+		name = tfw_eitri_axe_name
+		description = tfw_eitri_axe_description
+		creator = character:tfw_lineofsindri_002
+		type = axe
+		visuals = axe_faderda
+		wealth = scope:wealth
+		quality = scope:quality
+		modifier = tfw_eitri_axe_modifier
+		decaying = no
+		save_scope_as = newly_created_artifact
+	}
+	scope:newly_created_artifact ?= {
+		equip_artifact_to_owner_replace = yes
+		set_variable = { name = historical_unique_artifact value = yes }
+		set_variable = tfw_eitri_axe
+		save_scope_as = epic
+	}
+}
+
 tfw_grant_starting_regalia = {
+	character:tfw_lineofsindri_002 ?= {
+		if = {
+			limit = {
+				game_start_date = 6787.1.1
+				is_alive = yes
+				NOT = { has_character_flag = tfw_received_starting_regalia }
+			}
+			create_artifact_tfw_eitri_crown_effect = { OWNER = this }
+			create_artifact_tfw_eitri_axe_effect = { OWNER = this }
+			add_character_flag = tfw_received_starting_regalia
+		}
+	}
 	title:k_tol_faron.holder ?= {
 		if = {
 			limit = {

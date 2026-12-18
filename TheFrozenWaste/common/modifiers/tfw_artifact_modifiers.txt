@@ -322,3 +322,12 @@ tfw_fragment_of_illuin_modifier = {
 	learning = 1
 	monthly_piety = 0.25
 }
+
+tfw_eitri_crown_modifier = {
+	stewardship = 1
+	monthly_prestige = 0.2
+}
+
+tfw_eitri_axe_modifier = {
+	prowess = 3
+}
