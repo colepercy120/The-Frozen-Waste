@@ -194,3 +194,4 @@
  building_virgin_cavern_desc: "There is no cavern here, only solid, unhewn rock. Every passage and chamber must be hewn from the living stone before a settlement can take shape."
  building_virgin_cavern_cleared: "Cleared Cavern"
  building_virgin_cavern_cleared_desc: "The first chambers and passages have been hewn from the solid rock and secured, laying the foundations of a new underground settlement."
+ tfw_special_building_established_holding_tt: "Requires a fully established holding (not wilderness or a settlement)"
