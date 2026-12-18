@@ -777,6 +777,18 @@ tfw_grant_starting_regalia = {
 			add_character_flag = tfw_received_starting_regalia
 		}
 	}
+	title:k_nidavellir.holder ?= {
+		if = {
+			limit = {
+				game_start_date >= 6796.4.12
+				dynasty = dynasty:dynasty_sindri
+				NOT = { has_character_flag = tfw_received_starting_regalia }
+			}
+			create_artifact_tfw_eitri_crown_effect = { OWNER = this }
+			create_artifact_tfw_eitri_axe_effect = { OWNER = this }
+			add_character_flag = tfw_received_starting_regalia
+		}
+	}
 	title:k_tol_faron.holder ?= {
 		if = {
 			limit = {
