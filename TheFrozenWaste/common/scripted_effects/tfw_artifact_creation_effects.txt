@@ -725,6 +725,10 @@ tfw_grant_starting_regalia = {
 			}
 			create_artifact_tfw_faron_skull_effect = { OWNER = this }
 			create_artifact_tfw_oathstone_of_the_north_effect = { OWNER = this }
+			if = {
+				limit = { NOT = { has_global_variable = tfw_maegdaes_created } }
+				create_artifact_maegdaes_effect = { OWNER = this }
+			}
 		}
 	}
 	if = {
@@ -762,7 +766,7 @@ tfw_grant_starting_regalia = {
 	if = {
 		limit = {
 			title:k_durnost.holder ?= {
-				this = character:tfw_lineofsnoworc_black_fang_002
+				game_start_date >= 6767.1.1
 				NOT = { has_character_flag = tfw_received_starting_regalia }
 			}
 		}
@@ -818,7 +822,7 @@ tfw_grant_starting_regalia = {
 	if = {
 		limit = {
 			title:k_northern_iron_mountains.holder ?= {
-				this = character:tfw_lineofadlantrim_macaglor_013
+				game_start_date >= 6766.3.23
 				NOT = { has_character_flag = tfw_received_starting_regalia }
 			}
 		}
@@ -831,7 +835,7 @@ tfw_grant_starting_regalia = {
 	if = {
 		limit = {
 			title:k_angband_reach.holder ?= {
-				this = character:tfw_lineofadlantrim_saelrond_029
+				game_start_date >= 6766.1.11
 				NOT = { has_character_flag = tfw_received_starting_regalia }
 			}
 		}
@@ -844,7 +848,7 @@ tfw_grant_starting_regalia = {
 	if = {
 		limit = {
 			title:k_komi.holder ?= {
-				this = character:tfw_lineofumli_motsognir_005
+				game_start_date >= 6775.2.5
 				NOT = { has_character_flag = tfw_received_starting_regalia }
 			}
 		}
@@ -1497,6 +1501,7 @@ create_artifact_maegdaes_effect = {
 
 	# Create the artifact
 	create_artifact = {
+		owner = scope:owner
 		name = maegdaes_name
 		description = {
 			desc = maegdaes_description
@@ -1519,6 +1524,7 @@ create_artifact_maegdaes_effect = {
 	scope:newly_created_artifact ?= {
 		equip_artifact_to_owner_replace = yes
 		set_variable = { name = historical_unique_artifact value = yes }
+		set_global_variable = { name = tfw_maegdaes_created value = yes }
 		set_variable = orcrist
 		set_variable = elven
 		elven_artifact_reclaimed_effect = yes
