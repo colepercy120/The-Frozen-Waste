@@ -100,7 +100,8 @@ tfw_santa_landing_modifier = {
 # Eitri's expedition construction bonus
 tfw_eitri_build_modifier = {
 	icon = stewardship_positive
-	character_capital_county_monthly_development_growth_add = 0.5
+	development_growth = 0.5
+	monthly_income_mult = 0.25
 	build_speed = -0.5
 	build_gold_cost = -0.5
 	holding_build_speed = -0.5
