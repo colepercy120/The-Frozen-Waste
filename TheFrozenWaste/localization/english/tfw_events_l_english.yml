@@ -116,6 +116,7 @@ l_english:
  tfw_intro.005.t: "Eitri of the Ironfists"
  tfw_intro.005.desc: "[ROOT.Char.GetFirstName] was the second son of [GetScriptedCharacterByHistoryID('lineofsindriVI').GetName]. Unwilling to spend his long life in his father's hold, he sought a site for a [dwarf|e]-hold that might one day rival [belegost|e], [nogrod|e], Mablâd-dûm, or even [khazaddum|e] itself.\n\nThat search led him to the Utter North. Others saw the Ered Muil and Ered Rhivamar as shattered remnants of the Iron Mountains, but [ROOT.Char.GetFirstName] saw opportunity. The upheavals of the [warofwrath|e] and the [roundingofworld|e] had subjected the broken crust to immense heat and pressure, creating precious gemstones while leaving the mountains riddled with caves. There might also be artifacts left behind by the [firstdarklord|e].\n\nWith his destination chosen, he gathered a company of like-minded Dwarves and set out north. What will become of them, no one yet knows."
  tfw_intro.005.a: "Let's get digging."
+ tfw_eitri_company_army_name: "Etri's Company"
 
  # ============================================================
  # Nixni

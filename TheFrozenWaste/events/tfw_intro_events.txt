@@ -144,6 +144,16 @@ tfw_intro.005 = { # Eitri - Exibition to the Southern Bleak Mountains
 			modifier = tfw_eitri_build_modifier
 			years = 200
 		}
+		spawn_army = {
+			levies = 1000
+			men_at_arms = { type = ironfist_heavy_infantry stacks = 2 }
+			men_at_arms = { type = ironfist_skirmishers stacks = 3 }
+			location = root.capital_province
+			origin = root.capital_province
+			inheritable = no
+			uses_supply = yes
+			name = tfw_eitri_company_army_name
+		}
 	}
 }
 
