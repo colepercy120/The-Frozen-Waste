@@ -17,6 +17,10 @@ wonder_taregs_corpse = {
 		always = no
 	}
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		always = no
 	}
 	is_enabled = { }
@@ -51,6 +55,10 @@ wonder_ribs_of_ancalagon = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -91,6 +99,10 @@ wonder_frozen_numenorean_fleet = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -130,6 +142,10 @@ wonder_whitehaven = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -169,6 +185,10 @@ wonder_forodain_whaling_city = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -205,6 +225,10 @@ wonder_morgoths_well = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -245,6 +269,10 @@ wonder_wolfmere = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -288,6 +316,10 @@ wonder_faron_dragon_site = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -332,6 +364,10 @@ wonder_evermist_01 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -376,6 +412,10 @@ wonder_evermist_02 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		building_requirement_elven = yes
 		culture = {
 			has_innovation = innovation_hoardings
@@ -423,6 +463,10 @@ wonder_evermist_03 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		building_requirement_elven = yes
 		culture = {
 			has_innovation = innovation_hoardings
@@ -469,6 +513,10 @@ wonder_helloth_01 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -503,6 +551,10 @@ wonder_helloth_02 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -537,6 +589,10 @@ wonder_helloth_03 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -612,6 +668,13 @@ wonder_evermist_falls = {
 		monthly_income = 0.3
 	}
 
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 	flag = travel_point_of_interest_natural_feature # waterfall
 }
@@ -632,6 +695,13 @@ wonder_vale_of_evermist = {
 		health = 1
 	}
 
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 	flag = travel_point_of_interest_natural_feature
 }
@@ -650,6 +720,13 @@ wonder_tol_ely = {
 		monthly_learning_lifestyle_xp_gain_mult = 0.1
 		monthly_piety = 0.5
 		stress_gain_mult = -0.1
+	}
+
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 	}
 
 	type = special
@@ -674,6 +751,13 @@ wonder_gardens_of_lospindel = {
 		development_growth_factor = 0.25
 	}
 
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 }
 
@@ -690,6 +774,13 @@ wonder_lindrund = {
 		monthly_prestige = 0.5
 		diplomacy = 1
 		stress_loss_mult = 0.15
+	}
+
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 	}
 
 	type = special
@@ -712,6 +803,13 @@ wonder_dol_cembereth = {
 	county_modifier = {
 		county_opinion_add = 10
 		development_growth_factor = 0.15
+	}
+
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 	}
 
 	type = special
@@ -739,6 +837,13 @@ wonder_ei_missa = {
 		development_growth_factor = 0.10
 	}
 
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 	flag = travel_point_of_interest_religious
 }
@@ -760,6 +865,13 @@ wonder_kylmatalo = {
 		development_growth_factor = 0.1
 	}
 
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 }
 
@@ -779,6 +891,13 @@ wonder_pieni_satama = {
 
 	character_modifier = {
 		monthly_piety = 0.25
+	}
+
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 	}
 
 	type = special
@@ -803,6 +922,13 @@ wonder_homela = {
 		development_growth_factor = 0.2
 	}
 
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 }
 
@@ -819,6 +945,13 @@ wonder_ruskea_vene = {
 		monthly_income = 0.75
 		travel_danger = -10
 		supply_limit_mult = 0.15
+	}
+
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 	}
 
 	type = special
@@ -842,6 +975,13 @@ wonder_veistyt_muurit = {
 		development_growth_factor = 0.1
 	}
 
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 }
 
@@ -863,6 +1003,13 @@ wonder_hyvat_kalat = {
 		development_growth_factor = 0.1
 	}
 
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 }
 
@@ -874,6 +1021,10 @@ wonder_rond_naur_01 = {
 	cost_gold = 500
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		scope:holder ?= {
 			OR = {
 				culture = culture:adlantrim
@@ -917,6 +1068,10 @@ wonder_rond_naur_02 = {
 	cost_gold = 1000
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		scope:holder ?= {
 			OR = {
 				culture = culture:adlantrim
@@ -962,6 +1117,10 @@ wonder_rond_naur_03 = {
 	cost_gold = 1500
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		scope:holder ?= {
 			OR = {
 				culture = culture:adlantrim
@@ -1006,6 +1165,10 @@ wonder_parth_angband_01 = {
 	cost_gold = 500
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		scope:holder ?= {
 			OR = {
 				culture = culture:adlantrim
@@ -1050,6 +1213,10 @@ wonder_parth_angband_02 = {
 	cost_gold = 750
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		scope:holder ?= {
 			OR = {
 				culture = culture:adlantrim
@@ -1094,6 +1261,10 @@ wonder_parth_angband_03 = {
 	cost_gold = 1250
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		scope:holder ?= {
 			OR = {
 				culture = culture:adlantrim
@@ -1150,6 +1321,13 @@ wonder_ia_yrch = {
 		stress_loss_mult = 0.2
 	}
 
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 	flag = travel_point_of_interest_religious
 
@@ -1166,6 +1344,10 @@ wonder_ia_lhuig_01 = {
 	cost_gold = 500
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		scope:holder ?= {
 			OR = {
 				culture = culture:adlantrim
@@ -1210,6 +1392,10 @@ wonder_ia_lhuig_02 = {
 	cost_gold = 1000
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		scope:holder ?= {
 			OR = {
 				culture = culture:adlantrim
@@ -1253,6 +1439,10 @@ wonder_nin_angband_01 = {
 	cost_gold = 500
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		scope:holder ?= {
 			OR = {
 				culture = culture:adlantrim
@@ -1300,6 +1490,10 @@ wonder_nin_angband_02 = {
 	cost_gold = 1000
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		scope:holder ?= {
 			OR = {
 				culture = culture:adlantrim
@@ -1355,6 +1549,13 @@ wonder_orod_certhas = {
 		monthly_piety = 0.5
 	}
 
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 	flag = travel_point_of_interest_religious
 
@@ -1379,6 +1580,13 @@ wonder_aeglir_arvethed_01 = {
 	}
 
 	next_building = wonder_aeglir_arvethed_02
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 	flag = travel_point_of_interest_economic
 
@@ -1405,6 +1613,13 @@ wonder_aeglir_arvethed_02 = {
 	}
 
 	next_building = wonder_aeglir_arvethed_03
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 	flag = travel_point_of_interest_economic
 
@@ -1434,6 +1649,13 @@ wonder_aeglir_arvethed_03 = {
 		monthly_prestige = 0.25
 	}
 
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 	flag = travel_point_of_interest_economic
 
@@ -1459,6 +1681,13 @@ wonder_amon_anlug_01 = {
 	}
 
 	next_building = wonder_amon_anlug_02
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 
 	ai_value = {
@@ -1483,6 +1712,13 @@ wonder_amon_anlug_02 = {
 		defender_holding_advantage = 10
 	}
 
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 
 	ai_value = {
@@ -1502,6 +1738,13 @@ wonder_pendrath_na_udun = {
 
 	character_modifier = {
 		monthly_prestige = 0.25
+	}
+
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 	}
 
 	type = special
@@ -1528,6 +1771,13 @@ wonder_cirith_i_nudevyn = {
 		learning = 1
 	}
 
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 	flag = travel_point_of_interest_natural_feature
 
@@ -1544,6 +1794,10 @@ wonder_torogmar_01 = {
 	cost_gold = 500
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		scope:holder ?= {
 			is_orc = yes
 		}
@@ -1580,6 +1834,10 @@ wonder_torogmar_02 = {
 	cost_gold = 750
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		scope:holder ?= {
 			is_orc = yes
 		}
@@ -1617,6 +1875,10 @@ wonder_torogmar_03 = {
 	cost_gold = 1250
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		scope:holder ?= {
 			is_orc = yes
 		}
@@ -1659,6 +1921,10 @@ wonder_boiling_lake = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -1692,7 +1958,12 @@ wonder_forges_of_the_winden = {
 	cost_prestige = 500
 	cost_piety = 500
 	can_construct_potential = {}
-	can_construct = {}
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
 	is_enabled = { }
 	character_modifier = {
 		stewardship = 1
@@ -1726,6 +1997,10 @@ wonder_forges_of_the_winden_02 = {
 	cost_piety = 500
 	can_construct_potential = {}
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		building_requirement_elven = yes
 	}
 	is_enabled = { }
@@ -1761,6 +2036,10 @@ wonder_forges_of_the_winden_03 = {
 	cost_piety = 500
 	can_construct_potential = {}
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		building_requirement_elven = yes
 	}
 	is_enabled = { }
@@ -1799,6 +2078,10 @@ wonder_vasaran_ahjo_01 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -1841,6 +2124,10 @@ wonder_vasaran_ahjo_02 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -1884,6 +2171,10 @@ wonder_vasaran_ahjo_03 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -1926,6 +2217,10 @@ wonder_puolihmisten_satama_01 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -1965,6 +2260,10 @@ wonder_puolihmisten_satama_02 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -2005,6 +2304,10 @@ wonder_hwenti_halls = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -2051,6 +2354,10 @@ wonder_hwenti_halls_02 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		building_requirement_elven = yes
 		culture = {
 			has_innovation = innovation_hoardings
@@ -2100,6 +2407,10 @@ wonder_hwenti_halls_03 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		building_requirement_elven = yes
 		culture = {
 			has_innovation = innovation_hoardings
@@ -2148,6 +2459,10 @@ wonder_carasthon_01 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -2189,6 +2504,10 @@ wonder_carasthon_02 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		scope:holder ?= {
 			is_elf = yes
 		}
@@ -2236,6 +2555,10 @@ wonder_carasthon_03 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		scope:holder ?= {
 			is_elf = yes
 		}
@@ -2284,6 +2607,10 @@ wonder_halls_of_talanthir_01 = {
 	}
 
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 
 	}
 
@@ -2362,6 +2689,13 @@ wonder_halls_of_talanthir_02 = {
 	}
 
 	next_building = wonder_halls_of_talanthir_03
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 
 	ai_value = {
@@ -2410,6 +2744,13 @@ wonder_halls_of_talanthir_03 = {
 		development_growth_factor = 0.15
 	}
 
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
+
 	type = special
 
 	ai_value = {
@@ -2420,6 +2761,10 @@ wonder_halls_of_talanthir_03 = {
 dragon_lair = {
 	# This is automatically spawned, so AI should ignore this
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		always = no
 	}
 
@@ -2450,7 +2795,13 @@ wonder_bleak_diamond_01 = {
 	type_icon = "elven_hall_icon.dds"
 	# Natural geological site, placed in province history.
 	can_construct_potential = { always = no }
-	can_construct = { always = no }
+	can_construct = {
+		always = no
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
 	is_enabled = { }
 	province_modifier = {
 		monthly_income = 0.5
@@ -2472,6 +2823,10 @@ wonder_bleak_diamond_02 = {
 		has_building = wonder_bleak_diamond_01
 	}
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		OR = {
 			has_building_or_higher = dwarven_depths_02
 			has_building_or_higher = elven_hall_02
@@ -2500,6 +2855,10 @@ wonder_bleak_diamond_03 = {
 		has_building = wonder_bleak_diamond_02
 	}
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		OR = {
 			has_building_or_higher = dwarven_depths_04
 			has_building_or_higher = elven_hall_04
@@ -2524,7 +2883,13 @@ wonder_bleak_mithril_01 = {
 	type_icon = "icon_structure_mines.dds"
 	# Unique deposit, initially present in province history.
 	can_construct_potential = { always = no }
-	can_construct = { always = no }
+	can_construct = {
+		always = no
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
 	is_enabled = { }
 	province_modifier = { monthly_income = 0.5 }
 	type = special
@@ -2543,6 +2908,10 @@ wonder_bleak_mithril_02 = {
 		has_building = wonder_bleak_mithril_01
 	}
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		OR = {
 			has_building_or_higher = dwarven_depths_02
 			has_building_or_higher = elven_hall_02
@@ -2572,6 +2941,10 @@ wonder_bleak_mithril_03 = {
 		has_building = wonder_bleak_mithril_02
 	}
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		OR = {
 			has_building_or_higher = dwarven_depths_04
 			has_building_or_higher = elven_hall_04
@@ -2673,6 +3046,10 @@ wonder_nidavillir_t2 = { # Nidavillir (Ironfist Capital)
 	type_icon = "nidavellir_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		is_dwarf = yes
 		has_building_or_higher = dwarven_depths_02
 		lotr_dwarven_underground_buildings_requirement_terrain = yes
@@ -2753,6 +3130,10 @@ wonder_nidavillir_t3 = { # Nidavillir (Ironfist Capital)
 	type_icon = "nidavellir_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		is_dwarf = yes
 		has_building_or_higher = dwarven_depths_04
 		lotr_dwarven_underground_buildings_requirement_terrain = yes
@@ -2833,6 +3214,10 @@ wonder_nidavillir_t4 = { # Nidavillir (Ironfist Capital)
 	type_icon = "nidavellir_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		is_dwarf = yes
 		has_building_or_higher = dwarven_depths_06
 		lotr_dwarven_underground_buildings_requirement_terrain = yes
@@ -2913,6 +3298,10 @@ wonder_nidavillir_t5 = { # Nidavillir (Ironfist Capital)
 	type_icon = "nidavellir_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		is_dwarf = yes
 		has_building_or_higher = dwarven_depths_08
 		lotr_dwarven_underground_buildings_requirement_terrain = yes
@@ -3062,6 +3451,10 @@ wonder_nidavillir_military_02 = { # Nidavillir (Military Great Project)
 	type_icon = "nidavellir_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		is_dwarf = yes
 		has_building_or_higher = dwarven_depths_02
 		lotr_dwarven_underground_buildings_requirement_terrain = yes
@@ -3142,6 +3535,10 @@ wonder_nidavillir_military_03 = { # Nidavillir (Military Great Project)
 	type_icon = "nidavellir_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		is_dwarf = yes
 		has_building_or_higher = dwarven_depths_04
 		lotr_dwarven_underground_buildings_requirement_terrain = yes
@@ -3222,6 +3619,10 @@ wonder_nidavillir_military_04 = { # Nidavillir (Military Great Project)
 	type_icon = "nidavellir_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		is_dwarf = yes
 		has_building_or_higher = dwarven_depths_06
 		lotr_dwarven_underground_buildings_requirement_terrain = yes
@@ -3302,6 +3703,10 @@ wonder_nidavillir_military_05 = { # Nidavillir (Military Great Project)
 	type_icon = "nidavellir_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		is_dwarf = yes
 		has_building_or_higher = dwarven_depths_08
 		lotr_dwarven_underground_buildings_requirement_terrain = yes
@@ -3447,6 +3852,10 @@ wonder_nidavillir_glory_02 = { # Nidavillir (Glory Great Project)
 	type_icon = "nidavellir_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		is_dwarf = yes
 		has_building_or_higher = dwarven_depths_02
 		lotr_dwarven_underground_buildings_requirement_terrain = yes
@@ -3526,6 +3935,10 @@ wonder_nidavillir_glory_03 = { # Nidavillir (Glory Great Project)
 	type_icon = "nidavellir_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		is_dwarf = yes
 		has_building_or_higher = dwarven_depths_04
 		lotr_dwarven_underground_buildings_requirement_terrain = yes
@@ -3606,6 +4019,10 @@ wonder_nidavillir_glory_04 = { # Nidavillir (Glory Great Project)
 	type_icon = "nidavellir_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		is_dwarf = yes
 		has_building_or_higher = dwarven_depths_06
 		lotr_dwarven_underground_buildings_requirement_terrain = yes
@@ -3687,6 +4104,10 @@ wonder_nidavillir_glory_05 = { # Nidavillir (Glory Great Project)
 	type_icon = "nidavellir_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		is_dwarf = yes
 		has_building_or_higher = dwarven_depths_08
 		lotr_dwarven_underground_buildings_requirement_terrain = yes
@@ -3841,6 +4262,10 @@ wonder_angband_02 = { # Angband - Tier 2
 	type_icon = "thangorodrim_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		has_building = wonder_angband_01
 	}
 
@@ -3917,6 +4342,10 @@ wonder_angband_03 = { # Angband - Tier 3
 	type_icon = "thangorodrim_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		has_building = wonder_angband_02
 	}
 
@@ -3995,6 +4424,10 @@ wonder_angband_04 = { # Angband - Tier 4
 	type_icon = "thangorodrim_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		has_building = wonder_angband_03
 	}
 
@@ -4075,6 +4508,10 @@ wonder_angband_05 = { # Angband - Tier 5
 	type_icon = "thangorodrim_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		has_building = wonder_angband_04
 	}
 
@@ -4218,6 +4655,10 @@ wonder_durnost_02 = { # Durnost - Tier 2
 	type_icon = "durnost_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		has_building = wonder_durnost_01
 	}
 
@@ -4287,6 +4728,10 @@ wonder_durnost_03 = { # Durnost - Tier 3
 	type_icon = "durnost_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		has_building = wonder_durnost_02
 	}
 
@@ -4357,6 +4802,10 @@ wonder_durnost_04 = { # Durnost - Tier 4
 	type_icon = "durnost_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		has_building = wonder_durnost_03
 	}
 
@@ -4429,6 +4878,10 @@ wonder_durnost_05 = { # Durnost - Tier 5
 	type_icon = "durnost_icon.dds"
 
 	can_construct_potential = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		has_building = wonder_durnost_04
 	}
 
@@ -4508,6 +4961,10 @@ wonder_frostwood_first_encampment = {
 		always = no
 	}
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		always = no
 	}
 	is_enabled = { }
@@ -4534,7 +4991,12 @@ wonder_frostwood_wardens_citadel_01 = {
 	cost_prestige = 500
 	cost_piety = 500
 	can_construct_potential = {}
-	can_construct = {}
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
 	is_enabled = { }
 	character_modifier = {
 		monthly_prestige = 0.25
@@ -4564,6 +5026,10 @@ wonder_frostwood_wardens_citadel_02 = {
 	cost_piety = 500
 	can_construct_potential = {}
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		building_requirement_elven = yes
 	}
 	is_enabled = { }
@@ -4595,6 +5061,10 @@ wonder_frostwood_wardens_citadel_03 = {
 	cost_piety = 500
 	can_construct_potential = {}
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		building_requirement_elven = yes
 	}
 	is_enabled = { }
@@ -4627,6 +5097,10 @@ wonder_frostwood_cascade_01 = {
 		always = no
 	}
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		always = no
 	}
 	is_enabled = { }
@@ -4659,6 +5133,10 @@ wonder_frostwood_cascade_02 = {
 	cost_piety = 500
 	can_construct_potential = {}
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		global_var:tfw_frostwood_cleansed = 1
 	}
 	is_enabled = { }
@@ -4690,7 +5168,12 @@ wonder_bernastath_01 = {
 	cost_prestige = 500
 	cost_piety = 500
 	can_construct_potential = {}
-	can_construct = {}
+	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
 	is_enabled = {}
 	province_modifier = {
 		fort_level = 1
@@ -4709,6 +5192,10 @@ wonder_bernastath_anghoth = {
 	cost_piety = 500
 	can_construct_potential = {}
 	can_construct = {
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
 		scope:holder ?= { culture = culture:angmarrim }
 	}
 	is_enabled = {}
@@ -4736,7 +5223,13 @@ wonder_bernastath_restored = {
 	cost_prestige = 500
 	cost_piety = 500
 	can_construct_potential = { always = no }
-	can_construct = { always = no }
+	can_construct = {
+		always = no
+		custom_tooltip = {
+			text = is_not_wastelands_trigger_tooltip
+			is_wastelands = no
+		}
+	}
 	is_enabled = {}
 	province_modifier = {
 		fort_level = 4
