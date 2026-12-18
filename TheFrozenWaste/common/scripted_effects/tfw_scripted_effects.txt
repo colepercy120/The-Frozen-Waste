@@ -851,6 +851,12 @@ tfw_trigger_intro_events = {
 			limit = {
 				is_alive = yes
 			}
+			if = {
+				limit = {
+					game_start_date = 6787.1.1
+				}
+				add_gold = 1000
+			}
 			trigger_event = {
 				id = tfw_intro.005
 				days = 1
