@@ -60,11 +60,19 @@ virgin_cavern_cleared = {
 	on_complete = {
 		save_scope_as = obstacle_province
 		hidden_effect = {
+			# Explicitly remove the new cleared stage before any setback adds a blocker.
+			if = {
+				limit = { has_building = virgin_cavern_cleared }
+				remove_building = virgin_cavern_cleared
+			}
 			county.holder = {
 				random_list = {
-					3 = { trigger_event = wastelands.2201 }
-					1 = { trigger_event = wastelands.2202 }
-					1 = { trigger_event = wastelands.2203 }
+					1 = { trigger_event = tfw_blocker_effects.001 }
+					1 = { trigger_event = tfw_blocker_effects.002 }
+					1 = { trigger_event = tfw_blocker_effects.003 }
+					1 = { trigger_event = tfw_blocker_effects.004 }
+					1 = { trigger_event = tfw_blocker_effects.005 }
+					1 = { trigger_event = tfw_blocker_effects.006 }
 					12 = { root = { remove_cleaned_blockers_effect = yes } }
 				}
 			}

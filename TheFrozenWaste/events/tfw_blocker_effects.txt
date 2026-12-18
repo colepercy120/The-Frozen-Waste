@@ -1,0 +1,203 @@
+namespace = tfw_blocker_effects
+
+# Virgin Cavern clearing: discoveries
+
+tfw_blocker_effects.001 = { # A Vein of Silver
+	type = character_event
+	title = tfw_blocker_effects.001.t
+	desc = tfw_blocker_effects.001.desc
+	theme = realm
+
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+
+	override_background = {
+		reference = wilderness_underground
+	}
+
+	option = {
+		name = tfw_blocker_effects.001.a
+		add_short_term_gold = 150
+		ai_chance = { base = 50 }
+	}
+
+	option = {
+		name = tfw_blocker_effects.001.b
+		add_short_term_gold = 60
+		scope:obstacle_province.county = { change_development_progress = 75 }
+		ai_chance = { base = 50 }
+	}
+}
+
+tfw_blocker_effects.002 = { # Stone Fit for a King
+	type = character_event
+	title = tfw_blocker_effects.002.t
+	desc = tfw_blocker_effects.002.desc
+	theme = realm
+
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+
+	override_background = {
+		reference = wilderness_underground
+	}
+
+	option = {
+		name = tfw_blocker_effects.002.a
+		scope:obstacle_province.county = { change_development_progress = 100 }
+		add_prestige = 50
+		ai_chance = { base = 70 }
+	}
+
+	option = {
+		name = tfw_blocker_effects.002.b
+		add_short_term_gold = 100
+		ai_chance = { base = 30 }
+	}
+}
+
+tfw_blocker_effects.003 = { # A Spring Beneath the Rock
+	type = character_event
+	title = tfw_blocker_effects.003.t
+	desc = tfw_blocker_effects.003.desc
+	theme = realm
+
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+
+	override_background = {
+		reference = wilderness_underground
+	}
+
+	option = {
+		name = tfw_blocker_effects.003.a
+		remove_short_term_gold = 75
+		scope:obstacle_province.county = { change_development_progress = 100 }
+		ai_chance = { base = 60 }
+	}
+
+	option = {
+		name = tfw_blocker_effects.003.b
+		scope:obstacle_province.county = { change_development_progress = 40 }
+		add_prestige = 40
+		ai_chance = { base = 40 }
+	}
+}
+
+# Virgin Cavern clearing: setbacks
+
+tfw_blocker_effects.004 = { # The Mountain Shifts
+	type = character_event
+	title = tfw_blocker_effects.004.t
+	desc = tfw_blocker_effects.004.desc
+	theme = disaster
+
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+
+	override_background = {
+		reference = wilderness_underground
+	}
+
+	option = {
+		name = tfw_blocker_effects.004.a
+		remove_short_term_gold = 150
+		ai_chance = { base = 70 }
+	}
+
+	option = {
+		name = tfw_blocker_effects.004.b
+		skill = stewardship
+		remove_short_term_gold = 50
+		duel = {
+			skill = stewardship
+			value = 10
+			50 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = 2
+					min = -25
+				}
+				desc = tfw_blocker_effects.004.success
+				add_prestige = 50
+			}
+			50 = {
+				compare_modifier = {
+					value = scope:duel_value
+					multiplier = -2
+					min = -25
+				}
+				desc = tfw_blocker_effects.004.failure
+				add_prestige = -100
+				scope:obstacle_province = { add_building = collapsed_ceiling }
+			}
+		}
+		ai_chance = { base = 30 }
+	}
+}
+
+tfw_blocker_effects.005 = { # Water Under Pressure
+	type = character_event
+	title = tfw_blocker_effects.005.t
+	desc = tfw_blocker_effects.005.desc
+	theme = disaster
+
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+
+	override_background = {
+		reference = wilderness_underground
+	}
+
+	option = {
+		name = tfw_blocker_effects.005.a
+		remove_short_term_gold = 120
+		ai_chance = { base = 70 }
+	}
+
+	option = {
+		name = tfw_blocker_effects.005.b
+		scope:obstacle_province = { add_building = flooded_tunnels }
+		scope:obstacle_province.county = { change_development_progress = -50 }
+		ai_chance = { base = 30 }
+	}
+}
+
+tfw_blocker_effects.006 = { # Air That Will Not Move
+	type = character_event
+	title = tfw_blocker_effects.006.t
+	desc = tfw_blocker_effects.006.desc
+	theme = disaster
+
+	left_portrait = {
+		character = root
+		animation = personality_rational
+	}
+
+	override_background = {
+		reference = wilderness_underground
+	}
+
+	option = {
+		name = tfw_blocker_effects.006.a
+		remove_short_term_gold = 100
+		ai_chance = { base = 70 }
+	}
+
+	option = {
+		name = tfw_blocker_effects.006.b
+		scope:obstacle_province = { add_building = stale_air }
+		add_prestige = -50
+		ai_chance = { base = 30 }
+	}
+}
