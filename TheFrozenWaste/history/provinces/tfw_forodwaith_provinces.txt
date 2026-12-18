@@ -2773,6 +2773,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_1 | Province 9208
 9208 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -2824,6 +2827,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_2 | Province 9209
 9209 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -2863,6 +2869,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_3 | Province 9210
 9210 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -2902,6 +2911,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_5 | Province 9212
 9212 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -2941,6 +2953,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_6 | Province 9213
 9213 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -2974,6 +2989,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_7 | Province 9214
 9214 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3007,6 +3025,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_10 | Province 9217
 9217 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3040,6 +3061,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_11 | Province 9218
 9218 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3077,6 +3101,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_4 | Province 9211
 9211 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3110,6 +3137,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_8 | Province 9215
 9215 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3143,6 +3173,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_9 | Province 9216
 9216 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3176,6 +3209,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_18 | Province 9225
 9225 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3209,6 +3245,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_19 | Province 9226
 9226 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3242,6 +3281,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_20 | Province 9227
 9227 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3275,6 +3317,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_21 | Province 9228
 9228 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3302,6 +3347,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_22 | Province 9229
 9229 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3329,6 +3377,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_23 | Province 9230
 9230 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3360,6 +3411,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_12 | Province 9219
 9219 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3387,6 +3441,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_13 | Province 9220
 9220 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3414,6 +3471,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_14 | Province 9221
 9221 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3441,6 +3501,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_15 | Province 9222
 9222 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3468,6 +3531,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_16 | Province 9223
 9223 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3495,6 +3561,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_17 | Province 9224
 9224 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
@@ -3522,6 +3591,9 @@ holding = wastelands_holding
 # CAPITAL BARONY: b_nidavellir_24 | Province 9272
 9272 = {
 holding = wastelands_holding
+	buildings = {
+		virgin_cavern
+	}
 	religion = faith_wastelands_pagan
 	culture = wastelands
 
