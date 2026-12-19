@@ -425,8 +425,8 @@ underdeep_debug.0014 = {
 	}
 	option = {
 		name = underdeep_debug_pick_1142
-		trigger = { NOT = { has_character_flag = tfw_ud_freed_moriondor } }
-		show_as_unavailable = { always = yes }
+		# Clear the once-per-character flag so the room can be tested again.
+		hidden_effect = { remove_character_flag = tfw_ud_freed_moriondor }
 		underdeep_debug_fire_effect = { ID = 1142 }
 		ai_chance = { base = 0 }
 	}

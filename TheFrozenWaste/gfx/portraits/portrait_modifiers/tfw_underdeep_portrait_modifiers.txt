@@ -9,7 +9,7 @@
 			accessory = {
 				mode = add
 				gene = clothes
-				template = western_prison
+				template = prison_clothes # Realms in Exile name for the prison rags
 				range = { 0 1 }
 			}
 			accessory = {

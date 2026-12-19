@@ -27,7 +27,7 @@ underdeep_seen_before = {
 
 underdeep_tear_reward_is_rare = {
 	OR = {
-		NOT = { any_situation = { situation_type = frozen_waste } }
+		NOT = { any_character_situation = { situation_type = frozen_waste } }
 		any_artifact = {
 			count >= 2
 			has_variable = tfw_tear_of_yavanna
