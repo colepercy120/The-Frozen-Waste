@@ -2531,6 +2531,7 @@ underdeep.1113 = {
 		underdeep_mark_seen_effect = { ID = 1113 }
 		create_character = {
 			age = 38
+			gender_female_chance = 50
 			culture = root.culture
 			faith = root.faith
 			location = root.location
@@ -2540,6 +2541,7 @@ underdeep.1113 = {
 		}
 		create_character = {
 			age = 27
+			gender_female_chance = 50
 			culture = root.culture
 			faith = root.faith
 			location = root.location
@@ -2549,6 +2551,7 @@ underdeep.1113 = {
 		}
 		create_character = {
 			age = 44
+			gender_female_chance = 50
 			culture = root.culture
 			faith = root.faith
 			location = root.location
@@ -2558,6 +2561,7 @@ underdeep.1113 = {
 		}
 		create_character = {
 			age = 32
+			gender_female_chance = 50
 			culture = root.culture
 			faith = root.faith
 			location = root.location
@@ -4535,6 +4539,7 @@ underdeep.1121 = {
 		underdeep_scene_cast_effect = yes
 		create_character = {
 			age = 54
+			gender_female_chance = 50
 			culture = root.culture
 			faith = root.faith
 			location = root.location
@@ -6482,6 +6487,7 @@ underdeep.1128 = {
 		underdeep_scene_cast_effect = yes
 		create_character = {
 			age = 33
+			gender_female_chance = 50
 			culture = culture:lossoth
 			faith = faith:faith_lossoth
 			location = root.location
@@ -9536,12 +9542,18 @@ underdeep.1142 = {
 		# One of the first Orcs, never finished. It joins the court if saved and is removed otherwise.
 		create_character = {
 			age = 40
-			culture = culture:adlantrim
+			gender_female_chance = 50
+			culture = culture:angband_orcs
 			faith = faith:faith_unbowed
 			location = root.location
 			dynasty = none
 			trait = orc_father
 			save_scope_as = tfw_ud_turned
+		}
+		# Made as an Angband Orc for the Orc face, then given its own culture. The flag dresses it in rags.
+		scope:tfw_ud_turned = {
+			set_culture = culture:adlantrim
+			add_character_flag = tfw_ud_rags
 		}
 	}
 	option = {
@@ -10461,6 +10473,7 @@ underdeep.1205 = {
 		underdeep_scene_cast_effect = yes
 		create_character = {
 			age = 85
+			gender_female_chance = 50
 			culture = culture:ironfists
 			faith = faith:faith_ironfists
 			location = root.location
@@ -10643,6 +10656,7 @@ underdeep.1206 = {
 		underdeep_scene_cast_effect = yes
 		create_character = {
 			age = 24
+			gender_female_chance = 50
 			culture = culture:noldor
 			faith = faith:faith_eternal_vigil
 			location = root.location

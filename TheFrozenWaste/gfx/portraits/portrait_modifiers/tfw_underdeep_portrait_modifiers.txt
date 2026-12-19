@@ -1,0 +1,37 @@
+﻿tfw_underdeep_clothes = {
+	usage = game
+	selection_behavior = weighted_random
+	priority = 30
+
+	# Rags, no cloak and no headgear for characters taken from the Underdeep, such as the thing in the last basin (underdeep.1142).
+	tfw_ud_rags_modifier = {
+		dna_modifiers = {
+			accessory = {
+				mode = add
+				gene = clothes
+				template = western_prison
+				range = { 0 1 }
+			}
+			accessory = {
+				mode = add
+				gene = cloaks
+				template = no_cloak
+				range = { 0 1 }
+			}
+			accessory = {
+				mode = add
+				gene = headgear
+				template = no_headgear
+				range = { 0 1 }
+			}
+		}
+		outfit_tags = { beggar_rags }
+		weight = {
+			base = 0
+			modifier = {
+				add = 5000
+				has_character_flag = tfw_ud_rags
+			}
+		}
+	}
+}

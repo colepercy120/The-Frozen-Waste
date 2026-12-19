@@ -2,14 +2,10 @@
 # Thangorodrim, Morgoth's Well, Durnost, Grey Mountains (Vale of Drakes)
 underdeep_entrances = {
 	provinces = {
-		8105 8075 5038
+		8105 8075
 		5120 # Carn Dûm
-		47 # Glittering Caves
-		19 # Paths of the Dead
 		620 # Barad-dûr
 		3338 # Amon Lanc
-		3210 # Gundabad
-		4937 # Amrad Azahal
 	}
 	regions = {
 		middleearth_mountains_blue

@@ -1694,7 +1694,7 @@
 
  # 1142: The Last Basin
  underdeep.1142.t: "The Last Basin"
- underdeep.1142.desc: "The chamber was low and warmer than the passage. Stone basins ran down both sides of it, each the length of a man. Iron bands crossed every basin at the chest and the ankles. Frost lay in all of them but the last. In that one a grey shape lay under the bands and breathed. Its hands were an Elf's hands. Its face was not."
+ underdeep.1142.desc: "The chamber was low and warmer than the passage. Stone basins ran down both sides of it, each the length of a man. Iron bands crossed every basin at the chest and the ankles. Frost lay in all of them but the last. In that one a grey shape lay under the bands and breathed. Its hands were those of an Elf. Its face, however, bore the features of an Orc."
  underdeep.1142.a: "Walk on down the middle and do not stop."
  underdeep.1142.a.flavor: "You keep the company in the middle of the floor and your own eyes ahead."
  underdeep.1142.b: "Look into the basin."
