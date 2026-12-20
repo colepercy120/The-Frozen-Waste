@@ -577,6 +577,9 @@ on_character_faith_change = {
 				id = race.0001
 			}
 		}
+
+		# TFW - Reevaluate alignment modifiers using the character's new faith.
+		tfw_assign_racial_alignment_modifiers_effect = yes
 	}
 	events = {
 		faith_conversion.0002 # Remove obsolete modifiers
