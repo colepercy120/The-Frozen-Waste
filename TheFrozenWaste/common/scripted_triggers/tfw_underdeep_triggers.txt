@@ -35,25 +35,10 @@ underdeep_tear_reward_is_rare = {
 	}
 }
 
-# A province with an entrance to the Underdeep. A fixed list, so it works in any save,
-# including campaigns started before the entrances existed. Keep it in step with
-# apply_underdeep_entrance_modifiers_effect, which only marks the map at game start.
+# A province with an entrance to the Underdeep (province scope). The list is the region
+# underdeep_entrances, so it works in any save, including campaigns started before the entrances existed.
 underdeep_is_entrance = {
-	OR = {
-		this = province:8105 # the first four have their own entrance rooms
-		this = province:8075
-		this = province:9191
-		this = province:5038
-		this = province:8149 # Pendrath na-Udun
-		this = province:9231 # Cirith-i-Nudevyn
-		this = province:5120 # Carn Dûm
-		this = province:47 # Glittering Caves
-		this = province:19 # Paths of the Dead
-		this = province:620 # Barad-dûr
-		this = province:3338 # Amon Lanc
-		this = province:3210 # Gundabad
-		this = province:4937 # Amrad Azahal
-	}
+	geographical_region = underdeep_entrances
 }
 
 # Debug Quick Start (character scope). Only while the game runs in debug mode.

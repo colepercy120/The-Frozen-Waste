@@ -1,7 +1,6 @@
 ﻿# Dungeon Delver. The run itself is driven by the events in events/activities/underdeep.
 activity_underdeep_delve = {
 	is_shown = {
-		is_ai = no # Player only for now
 		is_playable_character = yes
 		lotr_is_shown_basic_activity_trigger = yes
 		
@@ -191,7 +190,9 @@ activity_underdeep_delve = {
 	# Any entrance anywhere in the world (underdeep_is_entrance).
 	# In debug mode the Quick Start decision also allows the host's own domain and current province.
 	province_filter = all
-	ai_province_filter = domicile_domain
+	# The AI only looks at the entrances.
+	ai_province_filter = geographical_region
+	province_filter_target = underdeep_entrances
 	max_province_icons = 20
 
 	province_description = { desc = activity_underdeep_delve_province_desc }
@@ -301,14 +302,29 @@ activity_underdeep_delve = {
 		}
 	}
 
-	ai_check_interval = 0
+	# The AI only delves when underdeep_ai_consider_delve (yearly) has picked it. It then scores 100,
+	# above the define ACTIVITY_SCORE_THRESHOLD (20), so it plans the delve at its next check.
+	ai_check_interval = 3
 
 	ai_will_do = {
 		value = 0
+		if = {
+			limit = { has_variable = underdeep_ai_wants_delve }
+			value = 100
+		}
 	}
 
+	# Nearer entrances are far more likely.
 	ai_will_select_province = {
 		value = 1
+		if = {
+			limit = { "scope:host.location.squared_distance(root)" <= squared_distance_large }
+			add = 20
+		}
+		if = {
+			limit = { "scope:host.location.squared_distance(root)" <= squared_distance_medium }
+			add = 80
+		}
 	}
 
 	guest_invite_rules = {
@@ -361,6 +377,7 @@ activity_underdeep_delve = {
 	}
 
 	on_start = {
+		scope:host = { remove_variable = underdeep_ai_wants_delve }
 		# Quick Start keeps the cooldown waived until the debug decision turns it off.
 		if = {
 			limit = { scope:host = { NOT = { underdeep_quickstart_on = yes } } }

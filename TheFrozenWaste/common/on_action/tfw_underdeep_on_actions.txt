@@ -220,3 +220,36 @@ underdeep_specials_f1 = {
 underdeep_retreat_fallback = {
 	effect = { underdeep_end_with = { ENDING = 7001 } }
 }
+
+# AI delves. Once a year an AI character may decide to go down: 0.5% a year,
+# about 2.5% more for each of Brave, Greedy and Lunatic, a quarter as likely if Craven.
+# The wish lasts a year; the activity's ai_will_do acts on it.
+yearly_playable_pulse = {
+	on_actions = { underdeep_ai_consider_delve }
+}
+
+underdeep_ai_consider_delve = {
+	trigger = {
+		is_ai = yes
+		is_adult = yes
+		age < 60
+		is_at_war = no
+		is_imprisoned = no
+		NOT = { has_trait = wounded }
+		NOT = { has_trait = incapable }
+		NOT = { exists = involved_activity }
+		lotr_is_shown_basic_activity_trigger = yes
+	}
+	effect = {
+		random_list = {
+			5 = {
+				modifier = { add = 25 has_trait = brave }
+				modifier = { add = 25 has_trait = greedy }
+				modifier = { add = 25 OR = { has_trait = lunatic_1 has_trait = lunatic_genetic } }
+				modifier = { factor = 0.25 has_trait = craven }
+				set_variable = { name = underdeep_ai_wants_delve value = yes years = 1 }
+			}
+			995 = {}
+		}
+	}
+}

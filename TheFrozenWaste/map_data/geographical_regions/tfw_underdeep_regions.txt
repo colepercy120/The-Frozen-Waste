@@ -1,18 +1,16 @@
-﻿# Entrances to the ruins of Utumno. Province IDs come from The Frozen Waste map.
-# Thangorodrim, Morgoth's Well, Durnost, Grey Mountains (Vale of Drakes)
+﻿# The entrances to the Underdeep. underdeep_is_entrance and the AI's search for an entrance both read this list.
+# apply_underdeep_entrance_modifiers_effect marks the same provinces on the map at game start: keep the two in step.
 underdeep_entrances = {
 	provinces = {
-		8105 8075
+		8105 8075 9191 5038 # the first four have their own entrance rooms
+		8149 # Pendrath na-Udun
+		9231 # Cirith-i-Nudevyn
 		5120 # Carn Dûm
+		47 # Glittering Caves
+		19 # Paths of the Dead
 		620 # Barad-dûr
 		3338 # Amon Lanc
-	}
-	regions = {
-		middleearth_mountains_blue
-		middleearth_mountains_misty
-		middleearth_mountains_iron
-		middleearth_mountains_white
-		middleearth_mountains_bleak
-		middleearth_mountains_rhivamar
+		3210 # Gundabad
+		4937 # Amrad Azahal
 	}
 }
