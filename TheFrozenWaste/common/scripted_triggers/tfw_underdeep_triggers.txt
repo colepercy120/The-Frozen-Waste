@@ -55,3 +55,15 @@ underdeep_is_entrance = {
 		this = province:4937 # Amrad Azahal
 	}
 }
+
+# Debug Quick Start (character scope). Only while the game runs in debug mode.
+underdeep_quickstart_on = {
+	debug_only = yes
+	has_variable = underdeep_debug_quickstart
+}
+
+# Debug test run (character scope): the entrance rooms may fire away from their entrance. Only in debug mode.
+underdeep_debug_run = {
+	debug_only = yes
+	involved_activity = { has_variable = underdeep_debug_on }
+}

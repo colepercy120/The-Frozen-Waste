@@ -38,7 +38,7 @@ underdeep_engine.0010 = {
 		}
 		# Test list (debug only): after each event, go back to the list instead of drawing the next one.
 		if = {
-			limit = { involved_activity = { has_variable = underdeep_debug_menu } }
+			limit = { debug_only = yes involved_activity = { has_variable = underdeep_debug_menu } }
 			if = {
 				limit = { involved_activity = { NOT = { has_variable = underdeep_debug_menu_open } } }
 				trigger_event = { id = underdeep_debug.0001 days = 1 }

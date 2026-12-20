@@ -5960,7 +5960,7 @@ underdeep.1126 = {
 	}
 	trigger = {
 		exists = involved_activity
-		OR = { involved_activity = { has_variable = underdeep_debug_on } involved_activity.activity_location = province:8105 }
+		OR = { underdeep_debug_run = yes involved_activity.activity_location = province:8105 }
 		underdeep_not_seen = { ID = 1126 }
 	}
 	immediate = {
@@ -6207,7 +6207,7 @@ underdeep.1127 = {
 	}
 	trigger = {
 		exists = involved_activity
-		OR = { involved_activity = { has_variable = underdeep_debug_on } involved_activity.activity_location = province:8105 }
+		OR = { underdeep_debug_run = yes involved_activity.activity_location = province:8105 }
 		underdeep_not_seen = { ID = 1127 }
 	}
 	immediate = {
@@ -6479,7 +6479,7 @@ underdeep.1128 = {
 	}
 	trigger = {
 		exists = involved_activity
-		OR = { involved_activity = { has_variable = underdeep_debug_on } involved_activity.activity_location = province:8075 }
+		OR = { underdeep_debug_run = yes involved_activity.activity_location = province:8075 }
 		underdeep_not_seen = { ID = 1128 }
 	}
 	immediate = {
@@ -6735,7 +6735,7 @@ underdeep.1129 = {
 	}
 	trigger = {
 		exists = involved_activity
-		OR = { involved_activity = { has_variable = underdeep_debug_on } involved_activity.activity_location = province:8075 }
+		OR = { underdeep_debug_run = yes involved_activity.activity_location = province:8075 }
 		underdeep_not_seen = { ID = 1129 }
 	}
 	immediate = {
@@ -7014,7 +7014,7 @@ underdeep.1130 = {
 	}
 	trigger = {
 		exists = involved_activity
-		OR = { involved_activity = { has_variable = underdeep_debug_on } involved_activity.activity_location = province:9191 }
+		OR = { underdeep_debug_run = yes involved_activity.activity_location = province:9191 }
 		underdeep_not_seen = { ID = 1130 }
 	}
 	immediate = {
@@ -7278,7 +7278,7 @@ underdeep.1131 = {
 	}
 	trigger = {
 		exists = involved_activity
-		OR = { involved_activity = { has_variable = underdeep_debug_on } involved_activity.activity_location = province:9191 }
+		OR = { underdeep_debug_run = yes involved_activity.activity_location = province:9191 }
 		underdeep_not_seen = { ID = 1131 }
 	}
 	immediate = {
@@ -7546,7 +7546,7 @@ underdeep.1132 = {
 	}
 	trigger = {
 		exists = involved_activity
-		OR = { involved_activity = { has_variable = underdeep_debug_on } involved_activity.activity_location = province:5038 }
+		OR = { underdeep_debug_run = yes involved_activity.activity_location = province:5038 }
 		underdeep_not_seen = { ID = 1132 }
 	}
 	immediate = {
@@ -7821,7 +7821,7 @@ underdeep.1133 = {
 	}
 	trigger = {
 		exists = involved_activity
-		OR = { involved_activity = { has_variable = underdeep_debug_on } involved_activity.activity_location = province:5038 }
+		OR = { underdeep_debug_run = yes involved_activity.activity_location = province:5038 }
 		underdeep_not_seen = { ID = 1133 }
 	}
 	immediate = {

@@ -31,7 +31,7 @@ underdeep_debug_decision = {
 }
 
 # Debug only. Quick Start: delves can start in your own domain or where you stand, with no journey to an entrance.
-# The activity reads underdeep_debug_quickstart in is_location_valid, province_score and on_start.
+# The activity reads it through underdeep_quickstart_on, which also needs debug mode.
 underdeep_quickstart_on_decision = {
 	title = underdeep_quickstart_on_decision
 	desc = underdeep_quickstart_on_decision_desc

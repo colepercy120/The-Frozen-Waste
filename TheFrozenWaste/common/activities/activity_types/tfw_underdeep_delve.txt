@@ -189,7 +189,7 @@ activity_underdeep_delve = {
 
 	is_single_location = yes
 	# Any entrance anywhere in the world (underdeep_is_entrance).
-	# With the debug Quick Start decision the host's own domain and current province are allowed too.
+	# In debug mode the Quick Start decision also allows the host's own domain and current province.
 	province_filter = all
 	ai_province_filter = domicile_domain
 	max_province_icons = 20
@@ -198,11 +198,15 @@ activity_underdeep_delve = {
 
 	is_location_valid = {
 		trigger_if = {
-			limit = { scope:host = { has_variable = underdeep_debug_quickstart } }
+			limit = { scope:host = { underdeep_quickstart_on = yes } }
 			OR = {
 				underdeep_is_entrance = yes
 				this = scope:host.location
-				county ?= { holder = scope:host }
+				trigger_if = {
+					limit = { exists = county }
+					county.holder = scope:host
+				}
+				trigger_else = { always = no }
 			}
 		}
 		trigger_else = {
@@ -222,7 +226,7 @@ activity_underdeep_delve = {
 		# Quick Start puts the host's own province at the top of the list.
 		if = {
 			limit = {
-				scope:host = { has_variable = underdeep_debug_quickstart }
+				scope:host = { underdeep_quickstart_on = yes }
 				this = scope:host.location
 			}
 			add = 100
@@ -359,13 +363,13 @@ activity_underdeep_delve = {
 	on_start = {
 		# Quick Start keeps the cooldown waived until the debug decision turns it off.
 		if = {
-			limit = { scope:host = { NOT = { has_variable = underdeep_debug_quickstart } } }
+			limit = { scope:host = { NOT = { underdeep_quickstart_on = yes } } }
 			scope:host = { remove_variable = underdeep_cooldown_waived }
 		}
 		# Quick Start away from a real entrance: let the entrance rooms fire anyway, as the test list does.
 		if = {
 			limit = {
-				scope:host = { has_variable = underdeep_debug_quickstart }
+				scope:host = { underdeep_quickstart_on = yes }
 				activity_location = { NOT = { underdeep_is_entrance = yes } }
 			}
 			set_variable = { name = underdeep_debug_on value = yes }
