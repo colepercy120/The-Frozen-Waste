@@ -1,55 +1,55 @@
-﻿on_game_start = {
-	on_actions = {
-		correct_alignment_modifier
-	}
-}
+﻿# on_game_start = {
+# 	on_actions = {
+# 		correct_alignment_modifier
+# 	}
+# }
 
-yearly_global_pulse = {
-	on_actions = {
-		percival_yearly_pulse
-	}
-}
+# yearly_global_pulse = {
+# 	on_actions = {
+# 		percival_yearly_pulse
+# 	}
+# }
 
-percival_yearly_pulse = {
-	effect = {
-		trigger_event = { on_action = correct_alignment_modifier }
-		trigger_event = { on_action = correct_alignment_modifier months = 1 }
-		trigger_event = { on_action = correct_alignment_modifier months = 2 }
-		trigger_event = { on_action = correct_alignment_modifier months = 3 }
-		trigger_event = { on_action = correct_alignment_modifier months = 4 }
-		trigger_event = { on_action = correct_alignment_modifier months = 5 }
-		trigger_event = { on_action = correct_alignment_modifier months = 6 }
-		trigger_event = { on_action = correct_alignment_modifier months = 7 }
-		trigger_event = { on_action = correct_alignment_modifier months = 8 }
-		trigger_event = { on_action = correct_alignment_modifier months = 9 }
-		trigger_event = { on_action = correct_alignment_modifier months = 10 }
-		trigger_event = { on_action = correct_alignment_modifier months = 11 }
-	}
-}
-correct_alignment_modifier = {
-	effect = {
-		# Avoid two full character traversals every month.
-		every_living_character = {
-			limit = {
-				OR = {
-					has_character_modifier = good_racial_hatred
-					has_character_modifier = evil_racial_hatred
-				}
-			}
-			if = {
-				limit = {
-					has_character_modifier = good_racial_hatred
-					faith_is_good = yes
-				}
-				remove_character_modifier = good_racial_hatred
-			}
-			if = {
-				limit = {
-					has_character_modifier = evil_racial_hatred
-					faith_is_evil = yes
-				}
-				remove_character_modifier = evil_racial_hatred
-			}
-		}
-	}
-}
+# percival_yearly_pulse = {
+# 	effect = {
+# 		trigger_event = { on_action = correct_alignment_modifier }
+# 		trigger_event = { on_action = correct_alignment_modifier months = 1 }
+# 		trigger_event = { on_action = correct_alignment_modifier months = 2 }
+# 		trigger_event = { on_action = correct_alignment_modifier months = 3 }
+# 		trigger_event = { on_action = correct_alignment_modifier months = 4 }
+# 		trigger_event = { on_action = correct_alignment_modifier months = 5 }
+# 		trigger_event = { on_action = correct_alignment_modifier months = 6 }
+# 		trigger_event = { on_action = correct_alignment_modifier months = 7 }
+# 		trigger_event = { on_action = correct_alignment_modifier months = 8 }
+# 		trigger_event = { on_action = correct_alignment_modifier months = 9 }
+# 		trigger_event = { on_action = correct_alignment_modifier months = 10 }
+# 		trigger_event = { on_action = correct_alignment_modifier months = 11 }
+# 	}
+# }
+# correct_alignment_modifier = {
+# 	effect = {
+# 		# Avoid two full character traversals every month.
+# 		every_living_character = {
+# 			limit = {
+# 				OR = {
+# 					has_character_modifier = good_racial_hatred
+# 					has_character_modifier = evil_racial_hatred
+# 				}
+# 			}
+# 			if = {
+# 				limit = {
+# 					has_character_modifier = good_racial_hatred
+# 					faith_is_good = yes
+# 				}
+# 				remove_character_modifier = good_racial_hatred
+# 			}
+# 			if = {
+# 				limit = {
+# 					has_character_modifier = evil_racial_hatred
+# 					faith_is_evil = yes
+# 				}
+# 				remove_character_modifier = evil_racial_hatred
+# 			}
+# 		}
+# 	}
+# }
