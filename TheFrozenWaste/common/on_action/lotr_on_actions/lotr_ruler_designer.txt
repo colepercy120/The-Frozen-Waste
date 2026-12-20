@@ -75,7 +75,10 @@ lotr_on_ruler_designer_finished = {
 				limit = {
 					NOT = { has_character_modifier = orcish_racial_hatred }
 				}
-				add_character_modifier = orcish_racial_hatred
+				if = {
+					limit = { has_game_rule = tfw_racial_alignment_enabled }
+					add_character_modifier = orcish_racial_hatred
+				}
 			}
 		}
 		# Setting up racial opinion modifiers
@@ -87,7 +90,10 @@ lotr_on_ruler_designer_finished = {
 				}
 				NOT = { has_character_modifier = evil_racial_hatred }
 			}
-			add_character_modifier = evil_racial_hatred
+			if = {
+				limit = { has_game_rule = tfw_racial_alignment_enabled }
+				add_character_modifier = evil_racial_hatred
+			}
 		}
 		else_if = {
 			limit = {
@@ -102,7 +108,10 @@ lotr_on_ruler_designer_finished = {
 				}
 				NOT = { has_character_modifier = good_racial_hatred }
 			}
-			add_character_modifier = good_racial_hatred
+			if = {
+				limit = { has_game_rule = tfw_racial_alignment_enabled }
+				add_character_modifier = good_racial_hatred
+			}
 		}
 
 		if = { # Noble Gondorians all know Sindarin
