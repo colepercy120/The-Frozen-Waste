@@ -1,0 +1,6 @@
+﻿l_english:
+ # Redeemed Orc government fallback
+ tfw_adopt_feudal_government_decision: "Adopt Feudal Government"
+ tfw_adopt_feudal_government_decision_desc: "We have turned away from the darkness of our forebears, but our realm still follows the old ways of Orcish rule. If our people are to build a lasting future, we must establish a new order, founded upon laws and obligations rather than fear and strength alone."
+ tfw_adopt_feudal_government_decision_tooltip: "Replace [orcish_government|E] with [feudal_government|E]."
+ tfw_adopt_feudal_government_decision_confirm: "Establish Feudal Rule"

@@ -580,6 +580,33 @@ on_character_faith_change = {
 
 		# TFW - Reevaluate alignment modifiers using the character's new faith.
 		tfw_assign_racial_alignment_modifiers_effect = yes
+
+		# TFW/WED - Reevaluate Orcish government when a landed Orc changes faith.
+		if = {
+			limit = {
+				is_landed = yes
+				is_orc = yes
+			}
+			if = {
+				limit = {
+					faith_is_good = yes
+					government_has_flag = government_is_orcish
+				}
+				change_government = feudal_government
+			}
+			else_if = {
+				limit = {
+					NOR = {
+						government_has_flag = government_is_orcish
+						government_has_flag = government_is_landless_adventurer
+						government_has_flag = government_is_mercenary
+						government_has_flag = government_is_holy_order
+						faith_is_good = yes
+					}
+				}
+				change_government = orcish_government
+			}
+		}
 	}
 	events = {
 		faith_conversion.0002 # Remove obsolete modifiers
