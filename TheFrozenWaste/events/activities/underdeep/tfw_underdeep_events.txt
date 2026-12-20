@@ -230,7 +230,7 @@ underdeep.1101 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1101.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
 			underdeep_chronicle_effect = { LINE = 1101_d }
 		}
@@ -245,7 +245,7 @@ underdeep.1101 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1101.b
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -45 GOLD = 20 }
 			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
 			underdeep_chronicle_effect = { LINE = 1101_d }
 		}
@@ -257,7 +257,7 @@ underdeep.1101 = {
 		name = underdeep.1101.c
 		flavor = underdeep.1101.c.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_hard
@@ -305,7 +305,7 @@ underdeep.1101 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1101.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1101_d }
 		}
@@ -325,7 +325,7 @@ underdeep.1101 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1101.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1101_d }
 		}
@@ -346,7 +346,7 @@ underdeep.1101 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1101.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_trait_xp_effect = { TRAIT = lifestyle_mystic VALUE = 30 }
 			underdeep_chronicle_effect = { LINE = 1101_d }
 		}
@@ -366,7 +366,7 @@ underdeep.1101 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1101.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_lifestyle_xp_effect = { TREE = learning AMOUNT = 500 }
 			add_stress = 15
 			underdeep_chronicle_effect = { LINE = 1101_d }
@@ -430,7 +430,7 @@ underdeep.1102 = {
 		name = underdeep.1102.a
 		flavor = underdeep.1102.a.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_value
@@ -472,7 +472,7 @@ underdeep.1102 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1102.b
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_treasure_loot_effect = { AMOUNT = 15 PLUNDER = 30 }
 			underdeep_chronicle_effect = { LINE = 1102_b }
 		}
@@ -484,7 +484,7 @@ underdeep.1102 = {
 		name = underdeep.1102.c
 		flavor = underdeep.1102.c.flavor
 		skill = stewardship
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = stewardship
 			value = underdeep_check_hard
@@ -511,7 +511,7 @@ underdeep.1102 = {
 					type = event_toast_effect_bad
 					title = underdeep.1102.c.failure
 					left_icon = root
-					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 					underdeep_chronicle_effect = { LINE = 1102_f }
 				}
 			}
@@ -531,7 +531,7 @@ underdeep.1102 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1102.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_treasure_loot_effect = { AMOUNT = 45 PLUNDER = 75 }
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1102_d }
@@ -552,7 +552,7 @@ underdeep.1102 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1102.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1102_d }
 		}
@@ -572,7 +572,7 @@ underdeep.1102 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1102.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_treasure_loot_effect = { AMOUNT = 75 PLUNDER = 105 }
 			underdeep_chronicle_effect = { LINE = 1102_d }
 		}
@@ -589,7 +589,7 @@ underdeep.1102 = {
 		skill = prowess
 		reason = activity_intent
 		custom_tooltip = available_because_intent_tt
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = prowess
 			value = underdeep_check_value
@@ -635,7 +635,7 @@ underdeep.1102 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1102.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1102_h }
@@ -698,7 +698,7 @@ underdeep.1103 = {
 		name = underdeep.1103.a
 		flavor = underdeep.1103.a.flavor
 		skill = prowess
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = prowess
 			value = underdeep_check_value
@@ -738,7 +738,7 @@ underdeep.1103 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1103.b
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -45 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 1103_d }
 		}
 		sub_minor_peril = yes
@@ -749,7 +749,7 @@ underdeep.1103 = {
 		name = underdeep.1103.c
 		flavor = underdeep.1103.c.flavor
 		skill = martial
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = martial
 			value = underdeep_check_value
@@ -794,7 +794,7 @@ underdeep.1103 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1103.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 100
 			underdeep_chronicle_effect = { LINE = 1103_d }
 		}
@@ -815,7 +815,7 @@ underdeep.1103 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1103.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1103_d }
 		}
@@ -835,7 +835,7 @@ underdeep.1103 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1103.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 100
 			random_list = {
 				50 = {
@@ -864,7 +864,7 @@ underdeep.1103 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1103.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_company_opinion_effect = { MOD = good }
 			random_list = {
 				50 = {
@@ -939,7 +939,7 @@ underdeep.1104 = {
 			title = underdeep.1104.a
 			left_icon = root
 			underdeep_retreat_stress_effect = { AMOUNT = 15 BRAVE = 25 HALF = 7 }
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1104_d }
 		}
 		sub_minor_peril = yes
@@ -950,7 +950,7 @@ underdeep.1104 = {
 		name = underdeep.1104.b
 		flavor = underdeep.1104.b.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_hard
@@ -990,7 +990,7 @@ underdeep.1104 = {
 		name = underdeep.1104.c
 		flavor = underdeep.1104.c.flavor
 		skill = intrigue
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = intrigue
 			value = underdeep_check_value
@@ -1037,7 +1037,7 @@ underdeep.1104 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1104.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1104_d }
 		}
@@ -1057,7 +1057,7 @@ underdeep.1104 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1104.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1104_d }
 		}
@@ -1079,7 +1079,7 @@ underdeep.1104 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1104.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_lifestyle_xp_effect = { TREE = learning AMOUNT = 200 }
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_archivist TRACK = propagandist VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1104_d }
@@ -1099,7 +1099,7 @@ underdeep.1104 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1104.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			underdeep_chronicle_effect = { LINE = 1104_d }
 		}
@@ -1119,7 +1119,7 @@ underdeep.1104 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1104.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_lifestyle_xp_effect = { TREE = learning AMOUNT = 200 }
 			add_stress = 15
 			underdeep_chronicle_effect = { LINE = 1104_d }
@@ -1141,7 +1141,7 @@ underdeep.1104 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1104.i
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			add_stress = 15
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
@@ -1163,7 +1163,7 @@ underdeep.1104 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1104.j
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -1231,7 +1231,7 @@ underdeep.1105 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1105.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -40
 			underdeep_chronicle_effect = { LINE = 1105_d }
 		}
@@ -1243,7 +1243,7 @@ underdeep.1105 = {
 		name = underdeep.1105.c
 		flavor = underdeep.1105.c.flavor
 		skill = diplomacy
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = diplomacy
 			value = underdeep_check_value
@@ -1288,7 +1288,7 @@ underdeep.1105 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1105.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -60
 			underdeep_chronicle_effect = { LINE = 1105_d }
 		}
@@ -1307,7 +1307,7 @@ underdeep.1105 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1105.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -40
 			underdeep_chronicle_effect = { LINE = 1105_d }
 		}
@@ -1370,7 +1370,7 @@ underdeep.1106 = {
 		flavor = underdeep.1106.a.flavor
 		skill = prowess
 		if = { limit = { has_trait = lifestyle_hunter } custom_tooltip = underdeep_tt_easier }
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = prowess
 			value = underdeep_check_hard_lifestyle_hunter
@@ -1410,7 +1410,7 @@ underdeep.1106 = {
 		name = underdeep.1106.b
 		flavor = underdeep.1106.b.flavor
 		skill = intrigue
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = intrigue
 			value = underdeep_check_value
@@ -1451,7 +1451,7 @@ underdeep.1106 = {
 			title = underdeep.1106.c
 			left_icon = root
 			underdeep_retreat_free_effect = { BRAVE = 10 }
-			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -45 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 1106_c }
 		}
 		sub_minor_peril = yes
@@ -1462,7 +1462,7 @@ underdeep.1106 = {
 		name = underdeep.1106.d
 		flavor = underdeep.1106.d.flavor
 		skill = martial
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = martial
 			value = underdeep_check_value
@@ -1508,7 +1508,7 @@ underdeep.1106 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1106.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_loot_effect = { AMOUNT = 15 }
 			add_prestige = 100
 			random_list = {
@@ -1583,7 +1583,7 @@ underdeep.1107 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1107.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			random_list = {
 				95 = {
 					desc = underdeep.1107.a.success
@@ -1606,7 +1606,7 @@ underdeep.1107 = {
 		name = underdeep.1107.b
 		flavor = underdeep.1107.b.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_hard
@@ -1656,7 +1656,7 @@ underdeep.1107 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1107.c
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1107_c }
 		}
 		underdeep_next_effect = { COUNT = 1 }
@@ -1666,7 +1666,7 @@ underdeep.1107 = {
 		name = underdeep.1107.d
 		flavor = underdeep.1107.d.flavor
 		skill = intrigue
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = intrigue
 			value = underdeep_check_value
@@ -1714,7 +1714,7 @@ underdeep.1107 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1107.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_treasure_loot_effect = { AMOUNT = 30 PLUNDER = 60 }
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_archivist TRACK = historian VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1107_d }
@@ -1780,7 +1780,7 @@ underdeep.1108 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1108.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -10
 			underdeep_chronicle_effect = { LINE = 1108_d }
 		}
@@ -1798,7 +1798,7 @@ underdeep.1108 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1108.b
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = 20 }
+			underdeep_supplies_only_effect = { AMOUNT = 5 }
 			underdeep_chronicle_effect = { LINE = 1108_d }
 		}
 		add_minor_progress = yes
@@ -1809,7 +1809,7 @@ underdeep.1108 = {
 		name = underdeep.1108.c
 		flavor = underdeep.1108.c.flavor
 		skill = stewardship
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = stewardship
 			value = underdeep_check_value
@@ -1821,7 +1821,7 @@ underdeep.1108 = {
 					type = event_toast_effect_good
 					title = underdeep.1108.c.success
 					left_icon = root
-					underdeep_supplies_only_effect = { AMOUNT = 150 }
+					underdeep_supplies_only_effect = { AMOUNT = 38 }
 					add_prestige = 100
 					underdeep_chronicle_effect = { LINE = 1108_s }
 				}
@@ -1855,7 +1855,7 @@ underdeep.1108 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1108.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -40
 			underdeep_chronicle_effect = { LINE = 1108_d }
 		}
@@ -1875,7 +1875,7 @@ underdeep.1108 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1108.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = 20 }
+			underdeep_supplies_only_effect = { AMOUNT = 5 }
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1108_d }
 		}
@@ -1895,7 +1895,7 @@ underdeep.1108 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1108.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = 20 }
+			underdeep_supplies_only_effect = { AMOUNT = 5 }
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1108_d }
 		}
@@ -1916,7 +1916,7 @@ underdeep.1108 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1108.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = 70 }
+			underdeep_supplies_only_effect = { AMOUNT = 18 }
 			underdeep_trait_xp_effect = { TRAIT = lifestyle_mariner VALUE = 30 }
 			underdeep_chronicle_effect = { LINE = 1108_d }
 		}
@@ -1981,7 +1981,7 @@ underdeep.1109 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1109.a
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -45 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 1109_d }
 		}
 		sub_minor_peril = yes
@@ -1992,7 +1992,7 @@ underdeep.1109 = {
 		name = underdeep.1109.b
 		flavor = underdeep.1109.b.flavor
 		skill = stewardship
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = stewardship
 			value = underdeep_check_value
@@ -2029,7 +2029,7 @@ underdeep.1109 = {
 		name = underdeep.1109.c
 		flavor = underdeep.1109.c.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_hard
@@ -2041,7 +2041,7 @@ underdeep.1109 = {
 					type = event_toast_effect_good
 					title = underdeep.1109.c.success
 					left_icon = root
-					underdeep_supplies_only_effect = { AMOUNT = 100 }
+					underdeep_supplies_only_effect = { AMOUNT = 25 }
 					underdeep_loot_effect = { AMOUNT = 30 }
 					underdeep_delver_xp_effect = { AMOUNT = 2 }
 					underdeep_trait_find_track_effect = { TRAIT = lifestyle_miner TRACK = prospector VALUE = 90 }
@@ -2078,7 +2078,7 @@ underdeep.1109 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1109.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1109_d }
 		}
@@ -2101,7 +2101,7 @@ underdeep.1109 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1109.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_hunter TRACK = hunter VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1109_d }
 		}
@@ -2122,7 +2122,7 @@ underdeep.1109 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1109.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_trait_xp_effect = { TRAIT = lifestyle_mariner VALUE = 30 }
 			underdeep_chronicle_effect = { LINE = 1109_d }
 		}
@@ -2188,7 +2188,7 @@ underdeep.1111 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1111.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 300
 			add_dread = 25
 			add_stress = 60
@@ -2206,7 +2206,7 @@ underdeep.1111 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1111.b
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_treasure_loot_effect = { AMOUNT = 15 PLUNDER = 45 }
 			underdeep_chronicle_effect = { LINE = 1111_d }
 		}
@@ -2218,7 +2218,7 @@ underdeep.1111 = {
 		name = underdeep.1111.c
 		flavor = underdeep.1111.c.flavor
 		skill = martial
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = martial
 			value = underdeep_check_value
@@ -2244,7 +2244,7 @@ underdeep.1111 = {
 					type = event_toast_effect_bad
 					title = underdeep.1111.c.failure
 					left_icon = root
-					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 					underdeep_chronicle_effect = { LINE = 1111_d }
 				}
 			}
@@ -2264,7 +2264,7 @@ underdeep.1111 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1111.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 100
 			underdeep_chronicle_effect = { LINE = 1111_d }
 		}
@@ -2326,7 +2326,7 @@ underdeep.1112 = {
 		name = underdeep.1112.a
 		flavor = underdeep.1112.a.flavor
 		skill = prowess
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = prowess
 			value = underdeep_check_value
@@ -2367,7 +2367,7 @@ underdeep.1112 = {
 			title = underdeep.1112.b
 			left_icon = root
 			underdeep_retreat_free_effect = { BRAVE = 10 }
-			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -45 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 1112_d }
 		}
 		sub_minor_peril = yes
@@ -2378,7 +2378,7 @@ underdeep.1112 = {
 		name = underdeep.1112.c
 		flavor = underdeep.1112.c.flavor
 		skill = diplomacy
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = diplomacy
 			value = underdeep_check_value
@@ -2424,7 +2424,7 @@ underdeep.1112 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1112.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1112_d }
 		}
@@ -2444,7 +2444,7 @@ underdeep.1112 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1112.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 100
 			underdeep_chronicle_effect = { LINE = 1112_d }
 		}
@@ -2464,7 +2464,7 @@ underdeep.1112 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1112.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_company_opinion_effect = { MOD = good }
 			random_list = {
 				50 = {
@@ -2577,7 +2577,7 @@ underdeep.1113 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1113.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_treasure_loot_effect = { AMOUNT = 15 PLUNDER = 45 }
 			underdeep_chronicle_effect = { LINE = 1113_d }
 		}
@@ -2589,7 +2589,7 @@ underdeep.1113 = {
 		name = underdeep.1113.b
 		flavor = underdeep.1113.b.flavor
 		skill = diplomacy
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = diplomacy
 			value = underdeep_check_value
@@ -2614,7 +2614,7 @@ underdeep.1113 = {
 					type = event_toast_effect_bad
 					title = underdeep.1113.b.failure
 					left_icon = root
-					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 					underdeep_chronicle_effect = { LINE = 1113_f }
 				}
 			}
@@ -2626,7 +2626,7 @@ underdeep.1113 = {
 		name = underdeep.1113.c
 		flavor = underdeep.1113.c.flavor
 		skill = prowess
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = prowess
 			value = underdeep_check_value
@@ -2673,7 +2673,7 @@ underdeep.1113 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1113.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_treasure_loot_effect = { AMOUNT = 30 PLUNDER = 60 }
 			underdeep_chronicle_effect = { LINE = 1113_d }
 		}
@@ -2693,7 +2693,7 @@ underdeep.1113 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1113.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1113_d }
 		}
@@ -2765,7 +2765,7 @@ underdeep.1114 = {
 			title = underdeep.1114.a
 			left_icon = root
 			underdeep_retreat_stress_effect = { AMOUNT = 15 BRAVE = 25 HALF = 7 }
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1114_d }
 		}
 		sub_minor_peril = yes
@@ -2776,7 +2776,7 @@ underdeep.1114 = {
 		name = underdeep.1114.b
 		flavor = underdeep.1114.b.flavor
 		skill = diplomacy
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = diplomacy
 			value = underdeep_check_value
@@ -2813,7 +2813,7 @@ underdeep.1114 = {
 		name = underdeep.1114.c
 		flavor = underdeep.1114.c.flavor
 		skill = prowess
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = prowess
 			value = underdeep_check_value
@@ -2859,7 +2859,7 @@ underdeep.1114 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1114.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			underdeep_chronicle_effect = { LINE = 1114_d }
 		}
@@ -2882,7 +2882,7 @@ underdeep.1114 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1114.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_trait_xp_effect = { TRAIT = lifestyle_mystic VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1114_d }
 		}
@@ -2903,7 +2903,7 @@ underdeep.1114 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1114.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1114_d }
 		}
@@ -2923,7 +2923,7 @@ underdeep.1114 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1114.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = 15
 			underdeep_company_opinion_effect = { MOD = good }
 			underdeep_chronicle_effect = { LINE = 1114_d }
@@ -2945,7 +2945,7 @@ underdeep.1114 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1114.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -3013,7 +3013,7 @@ underdeep.1115 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1115.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -10
 			underdeep_chronicle_effect = { LINE = 1115_d }
 		}
@@ -3031,7 +3031,7 @@ underdeep.1115 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1115.b
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = 70 }
+			underdeep_supplies_only_effect = { AMOUNT = 18 }
 			underdeep_chronicle_effect = { LINE = 1115_d }
 		}
 		add_minor_progress = yes
@@ -3042,7 +3042,7 @@ underdeep.1115 = {
 		name = underdeep.1115.c
 		flavor = underdeep.1115.c.flavor
 		skill = prowess
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = prowess
 			value = underdeep_check_value
@@ -3079,7 +3079,7 @@ underdeep.1115 = {
 		name = underdeep.1115.d
 		flavor = underdeep.1115.d.flavor
 		skill = diplomacy
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = diplomacy
 			value = underdeep_check_value
@@ -3124,7 +3124,7 @@ underdeep.1115 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1115.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -40
 			underdeep_chronicle_effect = { LINE = 1115_d }
 		}
@@ -3144,7 +3144,7 @@ underdeep.1115 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1115.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_heal_wound_effect = yes
 			underdeep_chronicle_effect = { LINE = 1115_d }
 		}
@@ -3210,7 +3210,7 @@ underdeep.1116 = {
 			title = underdeep.1116.a
 			left_icon = root
 			underdeep_retreat_stress_effect = { AMOUNT = 15 BRAVE = 25 HALF = 7 }
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1116_d }
 		}
 		sub_minor_peril = yes
@@ -3221,7 +3221,7 @@ underdeep.1116 = {
 		name = underdeep.1116.b
 		flavor = underdeep.1116.b.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_hard
@@ -3260,7 +3260,7 @@ underdeep.1116 = {
 		name = underdeep.1116.c
 		flavor = underdeep.1116.c.flavor
 		skill = stewardship
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = stewardship
 			value = underdeep_check_value
@@ -3305,7 +3305,7 @@ underdeep.1116 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1116.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 100
 			if = { limit = { has_trait = lifestyle_artifact_crafting } underdeep_trait_xp_track_effect = { TRAIT = lifestyle_artifact_crafting TRACK = weapon_smith VALUE = 30 } }
 			underdeep_chronicle_effect = { LINE = 1116_d }
@@ -3326,7 +3326,7 @@ underdeep.1116 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1116.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			underdeep_chronicle_effect = { LINE = 1116_d }
 		}
@@ -3346,7 +3346,7 @@ underdeep.1116 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1116.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			add_stress = 15
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
@@ -3368,7 +3368,7 @@ underdeep.1116 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1116.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -3436,7 +3436,7 @@ underdeep.1117 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1117.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -10
 			underdeep_chronicle_effect = { LINE = 1117_d }
 		}
@@ -3448,7 +3448,7 @@ underdeep.1117 = {
 		name = underdeep.1117.b
 		flavor = underdeep.1117.b.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_hard
@@ -3491,7 +3491,7 @@ underdeep.1117 = {
 		}
 		skill = stewardship
 		custom_tooltip = underdeep_tt_why_is_landless_adventurer
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = stewardship
 			value = underdeep_check_value
@@ -3503,7 +3503,7 @@ underdeep.1117 = {
 					type = event_toast_effect_good
 					title = underdeep.1117.c.success
 					left_icon = root
-					underdeep_supplies_only_effect = { AMOUNT = 150 }
+					underdeep_supplies_only_effect = { AMOUNT = 38 }
 					underdeep_chronicle_effect = { LINE = 1117_c_s }
 				}
 			}
@@ -3516,7 +3516,7 @@ underdeep.1117 = {
 					type = event_toast_effect_bad
 					title = underdeep.1117.c.failure
 					left_icon = root
-					underdeep_supplies_effect = { AMOUNT = -50 GOLD = 10 }
+					underdeep_supplies_effect = { AMOUNT = -13 GOLD = 10 }
 					underdeep_chronicle_effect = { LINE = 1117_c_f }
 				}
 			}
@@ -3535,7 +3535,7 @@ underdeep.1117 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1117.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -20
 			add_piety = 50
 			underdeep_chronicle_effect = { LINE = 1117_d }
@@ -3555,7 +3555,7 @@ underdeep.1117 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1117.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -20
 			add_prestige = 50
 			underdeep_chronicle_effect = { LINE = 1117_d }
@@ -3576,7 +3576,7 @@ underdeep.1117 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1117.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_heal_wound_effect = yes
 			underdeep_chronicle_effect = { LINE = 1117_d }
 		}
@@ -3595,7 +3595,7 @@ underdeep.1117 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1117.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_prestige = 50
 			underdeep_chronicle_effect = { LINE = 1117_g }
@@ -3617,7 +3617,7 @@ underdeep.1117 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1117.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1117_d }
@@ -3638,7 +3638,7 @@ underdeep.1117 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1117.i
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -3706,7 +3706,7 @@ underdeep.1118 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1118.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_treasure_loot_effect = { AMOUNT = 45 PLUNDER = 75 }
 			add_stress = 15
 			underdeep_chronicle_effect = { LINE = 1118_d }
@@ -3723,7 +3723,7 @@ underdeep.1118 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1118.b
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 50
 			underdeep_chronicle_effect = { LINE = 1118_b }
 		}
@@ -3734,7 +3734,7 @@ underdeep.1118 = {
 		name = underdeep.1118.c
 		flavor = underdeep.1118.c.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_hard
@@ -3772,7 +3772,7 @@ underdeep.1118 = {
 		name = underdeep.1118.d
 		flavor = underdeep.1118.d.flavor
 		skill = intrigue
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = intrigue
 			value = underdeep_check_value
@@ -3818,7 +3818,7 @@ underdeep.1118 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1118.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_treasure_loot_effect = { AMOUNT = 90 PLUNDER = 120 }
 			add_stress = 30
 			underdeep_chronicle_effect = { LINE = 1118_e }
@@ -3840,7 +3840,7 @@ underdeep.1118 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1118.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			add_stress = 15
 			underdeep_company_opinion_effect = { MOD = good }
@@ -3863,7 +3863,7 @@ underdeep.1118 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1118.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1118_h }
@@ -3884,7 +3884,7 @@ underdeep.1118 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1118.i
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -3949,7 +3949,7 @@ underdeep.1119 = {
 		name = underdeep.1119.a
 		flavor = underdeep.1119.a.flavor
 		skill = prowess
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = prowess
 			value = underdeep_check_value
@@ -3989,7 +3989,7 @@ underdeep.1119 = {
 		name = underdeep.1119.b
 		flavor = underdeep.1119.b.flavor
 		skill = intrigue
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = intrigue
 			value = underdeep_check_hard
@@ -4028,7 +4028,7 @@ underdeep.1119 = {
 		name = underdeep.1119.c
 		flavor = underdeep.1119.c.flavor
 		skill = martial
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = martial
 			value = underdeep_check_value
@@ -4066,7 +4066,7 @@ underdeep.1119 = {
 		name = underdeep.1119.d
 		flavor = underdeep.1119.d.flavor
 		skill = stewardship
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = stewardship
 			value = underdeep_check_value
@@ -4078,7 +4078,7 @@ underdeep.1119 = {
 					type = event_toast_effect_good
 					title = underdeep.1119.d.success
 					left_icon = root
-					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 					underdeep_chronicle_effect = { LINE = 1119_d_s }
 				}
 			}
@@ -4091,7 +4091,7 @@ underdeep.1119 = {
 					type = event_toast_effect_bad
 					title = underdeep.1119.d.failure
 					left_icon = root
-					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 					underdeep_wound_effect = yes
 					underdeep_crit_body_effect = yes
 					underdeep_chronicle_effect = { LINE = 1119_d_f }
@@ -4115,7 +4115,7 @@ underdeep.1119 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1119.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_hunter TRACK = hunter VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1119_e }
 		}
@@ -4134,7 +4134,7 @@ underdeep.1119 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1119.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			underdeep_chronicle_effect = { LINE = 1119_g }
 		}
@@ -4154,7 +4154,7 @@ underdeep.1119 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1119.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1119_h }
 		}
 		sub_minor_peril = yes
@@ -4173,7 +4173,7 @@ underdeep.1119 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1119.i
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 100
 			random_list = {
 				50 = {
@@ -4202,7 +4202,7 @@ underdeep.1119 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1119.j
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_company_opinion_effect = { MOD = good }
 			random_list = {
 				50 = {
@@ -4277,7 +4277,7 @@ underdeep.1120 = {
 			title = underdeep.1120.a
 			left_icon = root
 			underdeep_retreat_stress_effect = { AMOUNT = 15 BRAVE = 25 HALF = 7 }
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1120_d }
 		}
 		sub_minor_peril = yes
@@ -4288,7 +4288,7 @@ underdeep.1120 = {
 		name = underdeep.1120.b
 		flavor = underdeep.1120.b.flavor
 		skill = martial
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = martial
 			value = underdeep_check_value
@@ -4326,7 +4326,7 @@ underdeep.1120 = {
 		name = underdeep.1120.c
 		flavor = underdeep.1120.c.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_hard
@@ -4365,7 +4365,7 @@ underdeep.1120 = {
 		name = underdeep.1120.d
 		flavor = underdeep.1120.d.flavor
 		skill = prowess
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = prowess
 			value = underdeep_check_value
@@ -4414,7 +4414,7 @@ underdeep.1120 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1120.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_trait_xp_effect = { TRAIT = lifestyle_mystic VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1120_e }
@@ -4436,7 +4436,7 @@ underdeep.1120 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1120.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1120_d }
 		}
 		add_minor_progress = yes
@@ -4455,7 +4455,7 @@ underdeep.1120 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1120.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			add_stress = 15
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
@@ -4477,7 +4477,7 @@ underdeep.1120 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1120.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_stress = 30
 			underdeep_frozen_dead_effect = yes
@@ -4555,7 +4555,7 @@ underdeep.1121 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1121.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -10
 			underdeep_chronicle_effect = { LINE = 1121_d }
 		}
@@ -4570,7 +4570,7 @@ underdeep.1121 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1121.b
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -45 GOLD = 20 }
 			add_piety = 100
 			if = { limit = { has_trait = generous } custom_tooltip = underdeep_tt_more_relief_generous add_stress = -20 } else_if = { limit = { has_trait = greedy } custom_tooltip = underdeep_tt_resents_greedy add_stress = 15 } else_if = { limit = { has_trait = callous } custom_tooltip = underdeep_tt_resents_callous add_stress = 15 } else = { add_stress = -10 }
 			underdeep_chronicle_effect = { LINE = 1121_d }
@@ -4583,7 +4583,7 @@ underdeep.1121 = {
 		name = underdeep.1121.c
 		flavor = underdeep.1121.c.flavor
 		skill = diplomacy
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = diplomacy
 			value = underdeep_check_value
@@ -4621,7 +4621,7 @@ underdeep.1121 = {
 		name = underdeep.1121.d
 		flavor = underdeep.1121.d.flavor
 		skill = intrigue
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = intrigue
 			value = underdeep_check_value
@@ -4667,7 +4667,7 @@ underdeep.1121 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1121.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 50
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_artifact_crafting TRACK = weapon_smith VALUE = 30 }
 			underdeep_chronicle_effect = { LINE = 1121_e }
@@ -4688,7 +4688,7 @@ underdeep.1121 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1121.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -10
 			add_dread = 10
 			underdeep_chronicle_effect = { LINE = 1121_d }
@@ -4709,7 +4709,7 @@ underdeep.1121 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1121.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_company_opinion_effect = { MOD = good }
 			underdeep_chronicle_effect = { LINE = 1121_g }
 		}
@@ -4729,7 +4729,7 @@ underdeep.1121 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1121.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1121_d }
@@ -4750,7 +4750,7 @@ underdeep.1121 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1121.i
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -4818,7 +4818,7 @@ underdeep.1122 = {
 		name = underdeep.1122.a
 		flavor = underdeep.1122.a.flavor
 		skill = prowess
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = prowess
 			value = underdeep_check_value
@@ -4856,7 +4856,7 @@ underdeep.1122 = {
 		name = underdeep.1122.b
 		flavor = underdeep.1122.b.flavor
 		skill = stewardship
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = stewardship
 			value = underdeep_check_hard
@@ -4895,7 +4895,7 @@ underdeep.1122 = {
 		name = underdeep.1122.c
 		flavor = underdeep.1122.c.flavor
 		skill = martial
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = martial
 			value = underdeep_check_value
@@ -4938,7 +4938,7 @@ underdeep.1122 = {
 			title = underdeep.1122.d
 			left_icon = root
 			underdeep_retreat_free_effect = { BRAVE = 10 }
-			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -45 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 1122_d }
 		}
 		sub_minor_peril = yes
@@ -4960,7 +4960,7 @@ underdeep.1122 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1122.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_miner TRACK = hewer VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1122_d }
 		}
@@ -4980,7 +4980,7 @@ underdeep.1122 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1122.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 50
 			underdeep_chronicle_effect = { LINE = 1122_d }
 		}
@@ -4999,7 +4999,7 @@ underdeep.1122 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1122.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 50
 			underdeep_chronicle_effect = { LINE = 1122_d }
 		}
@@ -5019,7 +5019,7 @@ underdeep.1122 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1122.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 100
 			random_list = {
 				50 = {
@@ -5048,7 +5048,7 @@ underdeep.1122 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1122.i
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_company_opinion_effect = { MOD = good }
 			random_list = {
 				50 = {
@@ -5077,7 +5077,7 @@ underdeep.1122 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1122.j
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -5145,7 +5145,7 @@ underdeep.1123 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1123.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			random_list = {
 				75 = {
 					desc = underdeep.1123.a.success
@@ -5168,7 +5168,7 @@ underdeep.1123 = {
 		name = underdeep.1123.b
 		flavor = underdeep.1123.b.flavor
 		skill = stewardship
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = stewardship
 			value = underdeep_check_value
@@ -5206,7 +5206,7 @@ underdeep.1123 = {
 		name = underdeep.1123.c
 		flavor = underdeep.1123.c.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_hard
@@ -5252,7 +5252,7 @@ underdeep.1123 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1123.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_treasure_loot_effect = { AMOUNT = 90 PLUNDER = 120 }
 			random_list = {
 				50 = {
@@ -5283,7 +5283,7 @@ underdeep.1123 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1123.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_treasure_loot_effect = { AMOUNT = 60 PLUNDER = 90 }
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_artifact_crafting TRACK = weapon_smith VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1123_e }
@@ -5304,7 +5304,7 @@ underdeep.1123 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1123.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 50
 			underdeep_chronicle_effect = { LINE = 1123_d }
 		}
@@ -5324,7 +5324,7 @@ underdeep.1123 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1123.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1123_g }
@@ -5345,7 +5345,7 @@ underdeep.1123 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1123.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -5414,7 +5414,7 @@ underdeep.1124 = {
 			title = underdeep.1124.a
 			left_icon = root
 			underdeep_retreat_stress_effect = { AMOUNT = 15 BRAVE = 25 HALF = 7 }
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1124_d }
 		}
 		sub_minor_peril = yes
@@ -5425,7 +5425,7 @@ underdeep.1124 = {
 		name = underdeep.1124.b
 		flavor = underdeep.1124.b.flavor
 		skill = diplomacy
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = diplomacy
 			value = underdeep_check_value
@@ -5463,7 +5463,7 @@ underdeep.1124 = {
 		name = underdeep.1124.c
 		flavor = underdeep.1124.c.flavor
 		skill = intrigue
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = intrigue
 			value = underdeep_check_hard
@@ -5510,7 +5510,7 @@ underdeep.1124 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1124.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 50
 			underdeep_chronicle_effect = { LINE = 1124_d }
 		}
@@ -5530,7 +5530,7 @@ underdeep.1124 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1124.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			underdeep_chronicle_effect = { LINE = 1124_e }
 		}
@@ -5552,7 +5552,7 @@ underdeep.1124 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1124.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_trait_xp_effect = { TRAIT = lifestyle_mystic VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1124_d }
@@ -5573,7 +5573,7 @@ underdeep.1124 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1124.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 100
 			add_stress = 15
 			underdeep_chronicle_effect = { LINE = 1124_g }
@@ -5595,7 +5595,7 @@ underdeep.1124 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1124.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			add_stress = 15
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
@@ -5617,7 +5617,7 @@ underdeep.1124 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1124.i
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -5685,7 +5685,7 @@ underdeep.1125 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1125.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -10
 			underdeep_chronicle_effect = { LINE = 1125_d }
 		}
@@ -5697,7 +5697,7 @@ underdeep.1125 = {
 		name = underdeep.1125.b
 		flavor = underdeep.1125.b.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_value
@@ -5735,7 +5735,7 @@ underdeep.1125 = {
 		name = underdeep.1125.c
 		flavor = underdeep.1125.c.flavor
 		skill = martial
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = martial
 			value = underdeep_check_value
@@ -5778,7 +5778,7 @@ underdeep.1125 = {
 		}
 		skill = stewardship
 		custom_tooltip = underdeep_tt_why_is_landless_adventurer
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = stewardship
 			value = underdeep_check_value
@@ -5790,7 +5790,7 @@ underdeep.1125 = {
 					type = event_toast_effect_good
 					title = underdeep.1125.d.success
 					left_icon = root
-					underdeep_supplies_only_effect = { AMOUNT = 150 }
+					underdeep_supplies_only_effect = { AMOUNT = 38 }
 					underdeep_chronicle_effect = { LINE = 1125_d_s }
 				}
 			}
@@ -5803,7 +5803,7 @@ underdeep.1125 = {
 					type = event_toast_effect_bad
 					title = underdeep.1125.d.failure
 					left_icon = root
-					underdeep_supplies_effect = { AMOUNT = -50 GOLD = 10 }
+					underdeep_supplies_effect = { AMOUNT = -13 GOLD = 10 }
 					underdeep_chronicle_effect = { LINE = 1125_d_f }
 				}
 			}
@@ -5823,7 +5823,7 @@ underdeep.1125 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1125.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -10
 			underdeep_heal_wound_effect = yes
 			underdeep_chronicle_effect = { LINE = 1125_d }
@@ -5844,7 +5844,7 @@ underdeep.1125 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1125.f
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -45 GOLD = 20 }
 			add_stress = -20
 			underdeep_chronicle_effect = { LINE = 1125_d }
 		}
@@ -5864,7 +5864,7 @@ underdeep.1125 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1125.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_company_opinion_effect = { MOD = good }
 			underdeep_chronicle_effect = { LINE = 1125_d }
 		}
@@ -5884,7 +5884,7 @@ underdeep.1125 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1125.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1125_d }
@@ -5905,7 +5905,7 @@ underdeep.1125 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1125.i
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -5974,7 +5974,7 @@ underdeep.1126 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1126.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 50
 			underdeep_chronicle_effect = { LINE = 1126_a }
 		}
@@ -5986,7 +5986,7 @@ underdeep.1126 = {
 		name = underdeep.1126.b
 		flavor = underdeep.1126.b.flavor
 		skill = prowess
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = prowess
 			value = underdeep_check_value
@@ -6024,7 +6024,7 @@ underdeep.1126 = {
 		name = underdeep.1126.c
 		flavor = underdeep.1126.c.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_hard
@@ -6070,7 +6070,7 @@ underdeep.1126 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1126.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 100
 			add_stress = -20
 			underdeep_chronicle_effect = { LINE = 1126_d }
@@ -6090,7 +6090,7 @@ underdeep.1126 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1126.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			underdeep_chronicle_effect = { LINE = 1126_e }
 		}
@@ -6111,7 +6111,7 @@ underdeep.1126 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1126.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 100
 			underdeep_chronicle_effect = { LINE = 1126_d }
 		}
@@ -6131,7 +6131,7 @@ underdeep.1126 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1126.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1126_d }
@@ -6152,7 +6152,7 @@ underdeep.1126 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1126.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -6218,7 +6218,7 @@ underdeep.1127 = {
 		name = underdeep.1127.a
 		flavor = underdeep.1127.a.flavor
 		skill = prowess
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = prowess
 			value = underdeep_check_value
@@ -6256,7 +6256,7 @@ underdeep.1127 = {
 		name = underdeep.1127.b
 		flavor = underdeep.1127.b.flavor
 		skill = martial
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = martial
 			value = underdeep_check_value
@@ -6295,7 +6295,7 @@ underdeep.1127 = {
 		name = underdeep.1127.c
 		flavor = underdeep.1127.c.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_hard
@@ -6339,7 +6339,7 @@ underdeep.1127 = {
 			title = underdeep.1127.d
 			left_icon = root
 			underdeep_retreat_free_effect = { BRAVE = 10 }
-			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -45 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 1127_d }
 		}
 		sub_minor_peril = yes
@@ -6360,7 +6360,7 @@ underdeep.1127 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1127.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_loot_effect = { AMOUNT = 60 }
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_artifact_crafting TRACK = weapon_smith VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1127_d }
@@ -6381,7 +6381,7 @@ underdeep.1127 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1127.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 100
 			add_stress = 15
 			underdeep_chronicle_effect = { LINE = 1127_d }
@@ -6403,7 +6403,7 @@ underdeep.1127 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1127.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1127_d }
@@ -6424,7 +6424,7 @@ underdeep.1127 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1127.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -6503,7 +6503,7 @@ underdeep.1128 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1128.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -10
 			underdeep_chronicle_effect = { LINE = 1128_d }
 		}
@@ -6518,7 +6518,7 @@ underdeep.1128 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1128.b
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 50
 			underdeep_chronicle_effect = { LINE = 1128_b }
 		}
@@ -6530,7 +6530,7 @@ underdeep.1128 = {
 		name = underdeep.1128.c
 		flavor = underdeep.1128.c.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_hard
@@ -6568,7 +6568,7 @@ underdeep.1128 = {
 		name = underdeep.1128.d
 		flavor = underdeep.1128.d.flavor
 		skill = intrigue
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = intrigue
 			value = underdeep_check_value
@@ -6613,7 +6613,7 @@ underdeep.1128 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1128.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -15
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_hunter TRACK = hunter VALUE = 30 }
 			underdeep_chronicle_effect = { LINE = 1128_d }
@@ -6634,7 +6634,7 @@ underdeep.1128 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1128.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_loot_effect = { AMOUNT = 30 }
 			add_stress = 15
 			underdeep_chronicle_effect = { LINE = 1128_d }
@@ -6656,7 +6656,7 @@ underdeep.1128 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1128.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1128_d }
@@ -6677,7 +6677,7 @@ underdeep.1128 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1128.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -6746,7 +6746,7 @@ underdeep.1129 = {
 		name = underdeep.1129.a
 		flavor = underdeep.1129.a.flavor
 		skill = stewardship
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = stewardship
 			value = underdeep_check_value
@@ -6785,7 +6785,7 @@ underdeep.1129 = {
 		name = underdeep.1129.b
 		flavor = underdeep.1129.b.flavor
 		skill = intrigue
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = intrigue
 			value = underdeep_check_hard
@@ -6823,7 +6823,7 @@ underdeep.1129 = {
 		name = underdeep.1129.c
 		flavor = underdeep.1129.c.flavor
 		skill = prowess
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = prowess
 			value = underdeep_check_hard
@@ -6867,7 +6867,7 @@ underdeep.1129 = {
 			title = underdeep.1129.d
 			left_icon = root
 			underdeep_retreat_free_effect = { BRAVE = 10 }
-			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -45 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 1129_d }
 		}
 		sub_minor_peril = yes
@@ -6889,7 +6889,7 @@ underdeep.1129 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1129.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_hunter TRACK = hunter VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1129_d }
 		}
@@ -6910,7 +6910,7 @@ underdeep.1129 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1129.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1129_d }
 		}
 		sub_minor_progress = yes
@@ -6930,7 +6930,7 @@ underdeep.1129 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1129.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 100
 			random_list = {
 				50 = {
@@ -6959,7 +6959,7 @@ underdeep.1129 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1129.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -7028,7 +7028,7 @@ underdeep.1130 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1130.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 50
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			remove_short_term_gold = 50
@@ -7045,7 +7045,7 @@ underdeep.1130 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1130.b
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			random_list = {
 				75 = {
 					desc = underdeep.1130.b.success
@@ -7068,7 +7068,7 @@ underdeep.1130 = {
 		name = underdeep.1130.c
 		flavor = underdeep.1130.c.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_value
@@ -7106,7 +7106,7 @@ underdeep.1130 = {
 		name = underdeep.1130.d
 		flavor = underdeep.1130.d.flavor
 		skill = intrigue
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = intrigue
 			value = underdeep_check_value
@@ -7151,7 +7151,7 @@ underdeep.1130 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1130.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 100
 			if = { limit = { has_trait = lifestyle_miner } underdeep_trait_xp_track_effect = { TRAIT = lifestyle_miner TRACK = hewer VALUE = 30 } }
 			underdeep_chronicle_effect = { LINE = 1130_d }
@@ -7172,7 +7172,7 @@ underdeep.1130 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1130.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_treasure_loot_effect = { AMOUNT = 90 PLUNDER = 120 }
 			random_list = {
 				50 = {
@@ -7201,7 +7201,7 @@ underdeep.1130 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1130.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			underdeep_company_opinion_effect = { MOD = good }
 			remove_short_term_gold = 50
@@ -7223,7 +7223,7 @@ underdeep.1130 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1130.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -7292,7 +7292,7 @@ underdeep.1131 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1131.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -10
 			underdeep_chronicle_effect = { LINE = 1131_d }
 		}
@@ -7304,7 +7304,7 @@ underdeep.1131 = {
 		name = underdeep.1131.b
 		flavor = underdeep.1131.b.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_value
@@ -7342,7 +7342,7 @@ underdeep.1131 = {
 		name = underdeep.1131.c
 		flavor = underdeep.1131.c.flavor
 		skill = stewardship
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = stewardship
 			value = underdeep_check_value
@@ -7388,7 +7388,7 @@ underdeep.1131 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1131.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -15
 			underdeep_trait_xp_effect = { TRAIT = lifestyle_mystic VALUE = 30 }
 			underdeep_chronicle_effect = { LINE = 1131_d }
@@ -7409,7 +7409,7 @@ underdeep.1131 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1131.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -20
 			underdeep_chronicle_effect = { LINE = 1131_d }
 		}
@@ -7429,7 +7429,7 @@ underdeep.1131 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1131.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = 15
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1131_d }
@@ -7450,7 +7450,7 @@ underdeep.1131 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1131.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_company_opinion_effect = { MOD = good }
 			underdeep_chronicle_effect = { LINE = 1131_d }
 		}
@@ -7470,7 +7470,7 @@ underdeep.1131 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1131.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
 			underdeep_chronicle_effect = { LINE = 1131_d }
@@ -7491,7 +7491,7 @@ underdeep.1131 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1131.i
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -7560,7 +7560,7 @@ underdeep.1132 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1132.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_treasure_loot_effect = { AMOUNT = 30 PLUNDER = 60 }
 			add_stress = 15
 			underdeep_chronicle_effect = { LINE = 1132_a }
@@ -7577,7 +7577,7 @@ underdeep.1132 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1132.b
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 50
 			underdeep_chronicle_effect = { LINE = 1132_b }
 		}
@@ -7589,7 +7589,7 @@ underdeep.1132 = {
 		name = underdeep.1132.c
 		flavor = underdeep.1132.c.flavor
 		skill = intrigue
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = intrigue
 			value = underdeep_check_value
@@ -7627,7 +7627,7 @@ underdeep.1132 = {
 		name = underdeep.1132.d
 		flavor = underdeep.1132.d.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_hard
@@ -7673,7 +7673,7 @@ underdeep.1132 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1132.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 100
 			add_piety = 50
 			underdeep_chronicle_effect = { LINE = 1132_e }
@@ -7696,7 +7696,7 @@ underdeep.1132 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1132.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_treasure_loot_effect = { AMOUNT = 60 PLUNDER = 90 }
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_artifact_crafting TRACK = weapon_smith VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1132_d }
@@ -7717,7 +7717,7 @@ underdeep.1132 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1132.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_treasure_loot_effect = { AMOUNT = 90 PLUNDER = 120 }
 			random_list = {
 				50 = {
@@ -7746,7 +7746,7 @@ underdeep.1132 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1132.h
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -45 GOLD = 20 }
 			underdeep_company_opinion_effect = { MOD = good }
 			underdeep_chronicle_effect = { LINE = 1132_h }
 		}
@@ -7766,7 +7766,7 @@ underdeep.1132 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1132.i
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -7832,7 +7832,7 @@ underdeep.1133 = {
 		name = underdeep.1133.a
 		flavor = underdeep.1133.a.flavor
 		skill = intrigue
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = intrigue
 			value = underdeep_check_value
@@ -7870,7 +7870,7 @@ underdeep.1133 = {
 		name = underdeep.1133.b
 		flavor = underdeep.1133.b.flavor
 		skill = martial
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = martial
 			value = underdeep_check_value
@@ -7910,7 +7910,7 @@ underdeep.1133 = {
 		name = underdeep.1133.c
 		flavor = underdeep.1133.c.flavor
 		skill = prowess
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = prowess
 			value = underdeep_check_hard
@@ -7953,7 +7953,7 @@ underdeep.1133 = {
 			title = underdeep.1133.d
 			left_icon = root
 			underdeep_retreat_free_effect = { BRAVE = 10 }
-			underdeep_supplies_effect = { AMOUNT = -180 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -45 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 1133_d }
 		}
 		sub_minor_peril = yes
@@ -7975,7 +7975,7 @@ underdeep.1133 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1133.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_trait_xp_effect = { TRAIT = lifestyle_blademaster VALUE = 60 }
 			underdeep_chronicle_effect = { LINE = 1133_e }
 		}
@@ -7994,7 +7994,7 @@ underdeep.1133 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1133.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 50
 			underdeep_chronicle_effect = { LINE = 1133_d }
 		}
@@ -8014,7 +8014,7 @@ underdeep.1133 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1133.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 100
 			random_list = {
 				50 = {
@@ -8043,7 +8043,7 @@ underdeep.1133 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1133.h
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_company_opinion_effect = { MOD = good }
 			random_list = {
 				50 = {
@@ -8072,7 +8072,7 @@ underdeep.1133 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1133.i
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -8141,7 +8141,7 @@ underdeep.1134 = {
 			title = underdeep.1134.a
 			left_icon = root
 			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1134_d }
 		}
 		add_minor_progress = yes
@@ -8152,7 +8152,7 @@ underdeep.1134 = {
 		name = underdeep.1134.b
 		flavor = underdeep.1134.b.flavor
 		skill = diplomacy
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = diplomacy
 			value = underdeep_check_hard
@@ -8192,7 +8192,7 @@ underdeep.1134 = {
 		name = underdeep.1134.c
 		flavor = underdeep.1134.c.flavor
 		skill = martial
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = martial
 			value = underdeep_check_value
@@ -8233,7 +8233,7 @@ underdeep.1134 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1134.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1134_d }
 		}
@@ -8253,7 +8253,7 @@ underdeep.1134 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1134.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1134_d }
 		}
@@ -8318,7 +8318,7 @@ underdeep.1135 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1135.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -20
 			custom_tooltip = underdeep_tt_company_relief
 			hidden_effect = { involved_activity = { every_attending_character = { limit = { NOT = { this = root } } add_stress = -10 } } }
@@ -8332,7 +8332,7 @@ underdeep.1135 = {
 		name = underdeep.1135.b
 		flavor = underdeep.1135.b.flavor
 		skill = martial
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = martial
 			value = underdeep_check_value
@@ -8364,7 +8364,7 @@ underdeep.1135 = {
 		name = underdeep.1135.c
 		flavor = underdeep.1135.c.flavor
 		skill = diplomacy
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = diplomacy
 			value = underdeep_check_value
@@ -8423,7 +8423,7 @@ underdeep.1135 = {
 			left_icon = root
 			if = {
 				limit = { is_landless_adventurer = yes }
-				underdeep_supplies_only_effect = { AMOUNT = 100 }
+				underdeep_supplies_only_effect = { AMOUNT = 25 }
 			}
 			else = {
 				underdeep_loot_effect = { AMOUNT = 10 }
@@ -8493,7 +8493,7 @@ underdeep.1136 = {
 			title = underdeep.1136.a
 			left_icon = root
 			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1136_d }
 		}
 		add_minor_progress = yes
@@ -8504,7 +8504,7 @@ underdeep.1136 = {
 		name = underdeep.1136.b
 		flavor = underdeep.1136.b.flavor
 		skill = intrigue
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = intrigue
 			value = underdeep_check_value
@@ -8536,7 +8536,7 @@ underdeep.1136 = {
 		name = underdeep.1136.c
 		flavor = underdeep.1136.c.flavor
 		skill = martial
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = martial
 			value = underdeep_check_value
@@ -8581,7 +8581,7 @@ underdeep.1136 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1136.d
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			add_stress = -20
 			underdeep_chronicle_effect = { LINE = 1136_e }
 		}
@@ -8602,7 +8602,7 @@ underdeep.1136 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1136.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_trait_xp_track_effect = { TRAIT = lifestyle_hunter TRACK = hunter VALUE = 30 }
 			underdeep_chronicle_effect = { LINE = 1136_h }
 		}
@@ -8669,7 +8669,7 @@ underdeep.1137 = {
 			left_icon = root
 			underdeep_treasure_loot_effect = { AMOUNT = 40 PLUNDER = 70 }
 			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1137_d }
 		}
 		add_minor_progress = yes
@@ -8680,7 +8680,7 @@ underdeep.1137 = {
 		name = underdeep.1137.b
 		flavor = underdeep.1137.b.flavor
 		skill = stewardship
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = stewardship
 			value = underdeep_check_value
@@ -8711,7 +8711,7 @@ underdeep.1137 = {
 		name = underdeep.1137.c
 		flavor = underdeep.1137.c.flavor
 		skill = diplomacy
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = diplomacy
 			value = underdeep_check_value
@@ -8758,7 +8758,7 @@ underdeep.1137 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1137.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			add_stress = -20
 			underdeep_chronicle_effect = { LINE = 1137_j }
@@ -8778,7 +8778,7 @@ underdeep.1137 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1137.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_loot_effect = { AMOUNT = 50 }
 			add_prestige = 100
 			underdeep_chronicle_effect = { LINE = 1137_e }
@@ -8845,7 +8845,7 @@ underdeep.1138 = {
 			title = underdeep.1138.a
 			left_icon = root
 			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1138_d }
 		}
 		add_minor_progress = yes
@@ -8856,7 +8856,7 @@ underdeep.1138 = {
 		name = underdeep.1138.b
 		flavor = underdeep.1138.b.flavor
 		skill = intrigue
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = intrigue
 			value = underdeep_check_value
@@ -8894,7 +8894,7 @@ underdeep.1138 = {
 		name = underdeep.1138.c
 		flavor = underdeep.1138.c.flavor
 		skill = diplomacy
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = diplomacy
 			value = underdeep_check_value
@@ -8934,7 +8934,7 @@ underdeep.1138 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1138.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -20
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1138_e }
@@ -8952,7 +8952,7 @@ underdeep.1138 = {
 		trait = impatient
 		custom_tooltip = underdeep_tt_why_impatient
 		custom_tooltip = underdeep_tt_spared
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		underdeep_chronicle_effect = { LINE = 1138_i }
 		add_minor_progress = yes
 		add_minor_peril = yes
@@ -9018,7 +9018,7 @@ underdeep.1139 = {
 			left_icon = root
 			underdeep_treasure_loot_effect = { AMOUNT = 40 PLUNDER = 70 }
 			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1139_d }
 		}
 		add_minor_progress = yes
@@ -9029,7 +9029,7 @@ underdeep.1139 = {
 		name = underdeep.1139.b
 		flavor = underdeep.1139.b.flavor
 		skill = prowess
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = prowess
 			value = underdeep_check_value
@@ -9066,7 +9066,7 @@ underdeep.1139 = {
 		name = underdeep.1139.c
 		flavor = underdeep.1139.c.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_value
@@ -9114,7 +9114,7 @@ underdeep.1139 = {
 			left_icon = root
 			underdeep_treasure_loot_effect = { AMOUNT = 100 PLUNDER = 130 }
 			add_stress = -15
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1139_g }
 		}
 		add_minor_peril = yes
@@ -9130,7 +9130,7 @@ underdeep.1139 = {
 		trait = paranoid
 		custom_tooltip = underdeep_tt_why_paranoid
 		custom_tooltip = underdeep_tt_spared
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		underdeep_chronicle_effect = { LINE = 1139_p }
 		add_minor_progress = yes
 		sub_minor_peril = yes
@@ -9194,7 +9194,7 @@ underdeep.1140 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1140.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -20
 			custom_tooltip = underdeep_tt_company_relief
 			hidden_effect = { involved_activity = { every_attending_character = { limit = { NOT = { this = root } } add_stress = -10 } } }
@@ -9208,7 +9208,7 @@ underdeep.1140 = {
 		name = underdeep.1140.b
 		flavor = underdeep.1140.b.flavor
 		skill = stewardship
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = stewardship
 			value = underdeep_check_value
@@ -9234,7 +9234,7 @@ underdeep.1140 = {
 					type = event_toast_effect_bad
 					title = underdeep.1140.b.failure
 					left_icon = root
-					underdeep_supplies_only_effect = { AMOUNT = -150 }
+					underdeep_supplies_only_effect = { AMOUNT = -38 }
 					underdeep_company_stress_effect = { AMOUNT = 20 HALF = 10 }
 					underdeep_chronicle_effect = { LINE = 1140_f }
 				}
@@ -9247,7 +9247,7 @@ underdeep.1140 = {
 		name = underdeep.1140.c
 		flavor = underdeep.1140.c.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_value
@@ -9287,7 +9287,7 @@ underdeep.1140 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1140.d
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -160 }
+			underdeep_supplies_only_effect = { AMOUNT = -40 }
 			add_stress = -40
 			custom_tooltip = underdeep_tt_company_relief
 			hidden_effect = { involved_activity = { every_attending_character = { limit = { NOT = { this = root } } add_stress = -20 } } }
@@ -9375,7 +9375,7 @@ underdeep.1141 = {
 			title = underdeep.1141.a
 			left_icon = root
 			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1141_d }
 		}
 		add_minor_progress = yes
@@ -9386,7 +9386,7 @@ underdeep.1141 = {
 		name = underdeep.1141.b
 		flavor = underdeep.1141.b.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_value
@@ -9424,7 +9424,7 @@ underdeep.1141 = {
 		name = underdeep.1141.c
 		flavor = underdeep.1141.c.flavor
 		skill = martial
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = martial
 			value = underdeep_check_value
@@ -9461,7 +9461,7 @@ underdeep.1141 = {
 		trait = cynical
 		custom_tooltip = underdeep_tt_why_cynical
 		custom_tooltip = underdeep_tt_spared
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		underdeep_chronicle_effect = { LINE = 1141_y }
 		add_minor_progress = yes
 		underdeep_next_effect = { COUNT = 1 }
@@ -9481,7 +9481,7 @@ underdeep.1141 = {
 			left_icon = root
 			add_prestige = 50
 			add_stress = -10
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1141_b }
 		}
 		add_minor_peril = yes
@@ -9564,7 +9564,7 @@ underdeep.1142 = {
 			title = underdeep.1142.a
 			left_icon = root
 			underdeep_company_stress_effect = { AMOUNT = 20 HALF = 10 }
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1142_d }
 		}
 		add_minor_progress = yes
@@ -9575,7 +9575,7 @@ underdeep.1142 = {
 		name = underdeep.1142.b
 		flavor = underdeep.1142.b.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_value
@@ -9613,7 +9613,7 @@ underdeep.1142 = {
 		name = underdeep.1142.c
 		flavor = underdeep.1142.c.flavor
 		skill = diplomacy
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = diplomacy
 			value = underdeep_check_value
@@ -9668,7 +9668,7 @@ underdeep.1142 = {
 				scope:tfw_ud_turned = { add_character_flag = tfw_ud_turned_saved }
 			}
 			add_stress = -20
-			underdeep_supplies_only_effect = { AMOUNT = -160 }
+			underdeep_supplies_only_effect = { AMOUNT = -40 }
 			underdeep_chronicle_effect = { LINE = 1142_h }
 		}
 		add_minor_peril = yes
@@ -9756,7 +9756,7 @@ underdeep.1143 = {
 			title = underdeep.1143.a
 			left_icon = root
 			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1143_d }
 		}
 		add_minor_progress = yes
@@ -9767,7 +9767,7 @@ underdeep.1143 = {
 		name = underdeep.1143.b
 		flavor = underdeep.1143.b.flavor
 		skill = intrigue
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = intrigue
 			value = underdeep_check_value
@@ -9805,7 +9805,7 @@ underdeep.1143 = {
 		name = underdeep.1143.c
 		flavor = underdeep.1143.c.flavor
 		skill = martial
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = martial
 			value = underdeep_check_value
@@ -9845,7 +9845,7 @@ underdeep.1143 = {
 			title = underdeep.1143.d
 			left_icon = root
 			add_stress = -30
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			underdeep_chronicle_effect = { LINE = 1143_g }
 		}
 		add_minor_peril = yes
@@ -9935,7 +9935,7 @@ underdeep.1144 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1144.a
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = 10
 			underdeep_chronicle_effect = { LINE = 1144_a }
 		}
@@ -9946,7 +9946,7 @@ underdeep.1144 = {
 		name = underdeep.1144.b
 		flavor = underdeep.1144.b.flavor
 		skill = learning
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = learning
 			value = underdeep_check_value
@@ -9989,7 +9989,7 @@ underdeep.1144 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1144.c
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_prestige = 30
 			underdeep_chronicle_effect = { LINE = 1144_c }
 		}
@@ -10001,7 +10001,7 @@ underdeep.1144 = {
 		name = underdeep.1144.d
 		flavor = underdeep.1144.d.flavor
 		skill = stewardship
-		underdeep_supplies_only_effect = { AMOUNT = -80 }
+		underdeep_supplies_only_effect = { AMOUNT = -20 }
 		duel = {
 			skill = stewardship
 			value = underdeep_check_value
@@ -10045,7 +10045,7 @@ underdeep.1144 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1144.e
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_stress = -40
 			add_dread = 10
 			underdeep_company_opinion_effect = { MOD = bad }
@@ -10066,7 +10066,7 @@ underdeep.1144 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1144.f
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_piety = 100
 			add_stress = 15
 			underdeep_boss_odds_effect = { AMOUNT = 20 }
@@ -10088,7 +10088,7 @@ underdeep.1144 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1144.g
 			left_icon = root
-			underdeep_supplies_only_effect = { AMOUNT = -80 }
+			underdeep_supplies_only_effect = { AMOUNT = -20 }
 			add_dread = 10
 			add_piety = 100
 			add_stress = 30
@@ -10169,7 +10169,7 @@ underdeep.1201 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1201.b
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			underdeep_company_stress_effect = { AMOUNT = 15 HALF = 7 }
 			underdeep_chronicle_effect = { LINE = 1201_d }
 		}
@@ -10323,7 +10323,7 @@ underdeep.1203 = {
 			type = event_toast_effect_neutral
 			title = underdeep.1203.a
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -50 GOLD = 10 }
+			underdeep_supplies_effect = { AMOUNT = -13 GOLD = 10 }
 			underdeep_chronicle_effect = { LINE = 1203_d }
 		}
 		underdeep_next_effect = { COUNT = 0 }
@@ -12228,7 +12228,7 @@ underdeep.5005 = {
 			type = event_toast_effect_neutral
 			title = underdeep.5005.a
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 5005_d }
 		}
 		underdeep_next_effect = { COUNT = 0 }
@@ -12525,7 +12525,7 @@ underdeep.5007 = {
 			type = event_toast_effect_neutral
 			title = underdeep.5007.a
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 5007_d }
 		}
 		underdeep_next_effect = { COUNT = 0 }
@@ -12703,7 +12703,7 @@ underdeep.5008 = {
 			type = event_toast_effect_neutral
 			title = underdeep.5008.c
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			underdeep_lifestyle_xp_effect = { TREE = learning AMOUNT = 200 }
 			underdeep_chronicle_effect = { LINE = 5008_d }
 		}
@@ -12773,7 +12773,7 @@ underdeep.5009 = {
 			type = event_toast_effect_neutral
 			title = underdeep.5009.a
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			scope:delver = { add_opinion = { target = root modifier = underdeep_opinion_good } }
 			scope:delver_two = { add_opinion = { target = root modifier = underdeep_opinion_good } }
 			underdeep_chronicle_effect = { LINE = 5009_d }
@@ -12955,7 +12955,7 @@ underdeep.5010 = {
 			type = event_toast_effect_neutral
 			title = underdeep.5010.a
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			add_stress = 15
 			underdeep_chronicle_effect = { LINE = 5010_d }
 		}
@@ -13743,7 +13743,7 @@ underdeep.5014 = {
 			type = event_toast_effect_neutral
 			title = underdeep.5014.b
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -250 GOLD = 50 }
+			underdeep_supplies_effect = { AMOUNT = -63 GOLD = 50 }
 			underdeep_bond_effect = { A = scope:delver B = scope:delver_two MAJOR = no }
 			underdeep_chronicle_effect = { LINE = 5014_d }
 		}
@@ -14129,7 +14129,7 @@ underdeep.5016 = {
 			type = event_toast_effect_neutral
 			title = underdeep.5016.a
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			underdeep_chronicle_effect = { LINE = 5016_d }
 		}
 		underdeep_next_effect = { COUNT = 0 }
@@ -14299,7 +14299,7 @@ underdeep.6001 = {
 			title = underdeep.6001.a
 			left_icon = root
 			underdeep_retreat_free_effect = { BRAVE = 10 }
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 		}
 		hidden_effect = { scope:ud_boss ?= { if = { limit = { is_alive = yes } silent_disappearance_effect = yes } } }
 		underdeep_end_with = { ENDING = 7001 }
@@ -14727,7 +14727,7 @@ underdeep.6002 = {
 			title = underdeep.6002.a
 			left_icon = root
 			underdeep_retreat_free_effect = { BRAVE = 10 }
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			random = { chance = 50 underdeep_wound_effect = yes }
 		}
 		underdeep_end_with = { ENDING = 7001 }
@@ -14823,7 +14823,7 @@ underdeep.6002 = {
 					type = event_toast_effect_good
 					title = underdeep.6002.e.success
 					left_icon = root
-					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 					underdeep_loot_effect = { AMOUNT = 30 }
 					underdeep_boss_odds_effect = { AMOUNT = 25 }
 					underdeep_boss_trick_effect = { BOSS = 6002 WIN = 6102 FIGHT = 6302 }
@@ -15473,7 +15473,7 @@ underdeep.8002 = {
 			type = event_toast_effect_neutral
 			title = underdeep.8002.a
 			left_icon = root
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			add_piety = 100
 		}
 		underdeep_next_effect = { COUNT = 0 }
@@ -15661,7 +15661,7 @@ underdeep.8101 = {
 					type = event_toast_effect_good
 					title = underdeep.8101.c.success
 					left_icon = root
-					underdeep_supplies_only_effect = { AMOUNT = 100 }
+					underdeep_supplies_only_effect = { AMOUNT = 25 }
 				}
 			}
 			50 = {
@@ -16922,7 +16922,7 @@ underdeep.6003 = {
 			title = underdeep.6003.a
 			left_icon = root
 			underdeep_retreat_free_effect = { BRAVE = 10 }
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			random = { chance = 50 underdeep_wound_effect = yes }
 		}
 		underdeep_end_with = { ENDING = 7001 }
@@ -17018,7 +17018,7 @@ underdeep.6003 = {
 					type = event_toast_effect_good
 					title = underdeep.6003.e.success
 					left_icon = root
-					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 					underdeep_loot_effect = { AMOUNT = 30 }
 					underdeep_boss_odds_effect = { AMOUNT = 25 }
 					underdeep_boss_trick_effect = { BOSS = 6003 WIN = 6103 FIGHT = 6303 }
@@ -17319,7 +17319,7 @@ underdeep.6004 = {
 			title = underdeep.6004.a
 			left_icon = root
 			underdeep_retreat_free_effect = { BRAVE = 10 }
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			random = { chance = 50 underdeep_wound_effect = yes }
 		}
 		underdeep_end_with = { ENDING = 7001 }
@@ -17415,7 +17415,7 @@ underdeep.6004 = {
 					type = event_toast_effect_good
 					title = underdeep.6004.e.success
 					left_icon = root
-					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 					underdeep_loot_effect = { AMOUNT = 30 }
 					underdeep_boss_odds_effect = { AMOUNT = 25 }
 					underdeep_boss_trick_effect = { BOSS = 6004 WIN = 6104 FIGHT = 6304 }
@@ -17716,7 +17716,7 @@ underdeep.6005 = {
 			title = underdeep.6005.a
 			left_icon = root
 			underdeep_retreat_free_effect = { BRAVE = 10 }
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			random = { chance = 50 underdeep_wound_effect = yes }
 		}
 		underdeep_end_with = { ENDING = 7001 }
@@ -17812,7 +17812,7 @@ underdeep.6005 = {
 					type = event_toast_effect_good
 					title = underdeep.6005.e.success
 					left_icon = root
-					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 					underdeep_loot_effect = { AMOUNT = 30 }
 					underdeep_boss_odds_effect = { AMOUNT = 25 }
 					underdeep_boss_trick_effect = { BOSS = 6005 WIN = 6105 FIGHT = 6305 }
@@ -18117,7 +18117,7 @@ underdeep.6006 = {
 			title = underdeep.6006.a
 			left_icon = root
 			underdeep_retreat_free_effect = { BRAVE = 10 }
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			random = { chance = 50 underdeep_wound_effect = yes }
 		}
 		underdeep_end_with = { ENDING = 7001 }
@@ -18213,7 +18213,7 @@ underdeep.6006 = {
 					type = event_toast_effect_good
 					title = underdeep.6006.e.success
 					left_icon = root
-					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 					underdeep_loot_effect = { AMOUNT = 30 }
 					underdeep_boss_odds_effect = { AMOUNT = 25 }
 					tfw_ud_trick_effect = { KIND = watcher BOSS = 6006 START = 6406 WIN = 6106 }
@@ -18518,7 +18518,7 @@ underdeep.6007 = {
 			title = underdeep.6007.a
 			left_icon = root
 			underdeep_retreat_free_effect = { BRAVE = 10 }
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			random = { chance = 50 underdeep_wound_effect = yes }
 		}
 		underdeep_end_with = { ENDING = 7001 }
@@ -18614,7 +18614,7 @@ underdeep.6007 = {
 					type = event_toast_effect_good
 					title = underdeep.6007.e.success
 					left_icon = root
-					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 					underdeep_loot_effect = { AMOUNT = 30 }
 					underdeep_boss_odds_effect = { AMOUNT = 25 }
 					tfw_ud_trick_effect = { KIND = cold_drake BOSS = 6007 START = 6407 WIN = 6107 }
@@ -18919,7 +18919,7 @@ underdeep.6008 = {
 			title = underdeep.6008.a
 			left_icon = root
 			underdeep_retreat_free_effect = { BRAVE = 10 }
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			random = { chance = 50 underdeep_wound_effect = yes }
 		}
 		underdeep_end_with = { ENDING = 7001 }
@@ -19015,7 +19015,7 @@ underdeep.6008 = {
 					type = event_toast_effect_good
 					title = underdeep.6008.e.success
 					left_icon = root
-					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 					underdeep_loot_effect = { AMOUNT = 30 }
 					underdeep_boss_odds_effect = { AMOUNT = 25 }
 					tfw_ud_trick_effect = { KIND = fire_drake BOSS = 6008 START = 6408 WIN = 6108 }
@@ -19320,7 +19320,7 @@ underdeep.6009 = {
 			title = underdeep.6009.a
 			left_icon = root
 			underdeep_retreat_free_effect = { BRAVE = 10 }
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			random = { chance = 50 underdeep_wound_effect = yes }
 		}
 		underdeep_end_with = { ENDING = 7001 }
@@ -19416,7 +19416,7 @@ underdeep.6009 = {
 					type = event_toast_effect_good
 					title = underdeep.6009.e.success
 					left_icon = root
-					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 					underdeep_loot_effect = { AMOUNT = 30 }
 					underdeep_boss_odds_effect = { AMOUNT = 25 }
 					tfw_ud_escape_head_start_effect = { KIND = balrog BOSS = 6009 START = 6409 }
@@ -19721,7 +19721,7 @@ underdeep.6010 = {
 			title = underdeep.6010.a
 			left_icon = root
 			underdeep_retreat_free_effect = { BRAVE = 10 }
-			underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+			underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 			random = { chance = 50 underdeep_wound_effect = yes }
 		}
 		underdeep_end_with = { ENDING = 7001 }
@@ -19817,7 +19817,7 @@ underdeep.6010 = {
 					type = event_toast_effect_good
 					title = underdeep.6010.e.success
 					left_icon = root
-					underdeep_supplies_effect = { AMOUNT = -100 GOLD = 20 }
+					underdeep_supplies_effect = { AMOUNT = -25 GOLD = 20 }
 					underdeep_loot_effect = { AMOUNT = 30 }
 					underdeep_boss_odds_effect = { AMOUNT = 25 }
 					tfw_ud_escape_head_start_effect = { KIND = ungoliant BOSS = 6010 START = 6410 }

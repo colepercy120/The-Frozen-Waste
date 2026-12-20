@@ -207,7 +207,7 @@ underdeep_treasure_loot_effect = {
 	if = {
 		limit = { has_activity_intent = underdeep_plunder_intent }
 		underdeep_loot_effect = { AMOUNT = $PLUNDER$ }
-		underdeep_supplies_only_effect = { AMOUNT = -50 }
+		underdeep_supplies_only_effect = { AMOUNT = -13 }
 	}
 	else = {
 		underdeep_loot_effect = { AMOUNT = $AMOUNT$ }
