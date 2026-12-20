@@ -1,0 +1,10 @@
+tfw_racial_alignment_rule = {
+	default = tfw_racial_alignment_enabled
+
+	categories = {
+		realms tweaks
+	}
+
+	tfw_racial_alignment_enabled = { flag = lotr_game_rule }
+	tfw_racial_alignment_disabled = { flag = lotr_game_rule }
+}

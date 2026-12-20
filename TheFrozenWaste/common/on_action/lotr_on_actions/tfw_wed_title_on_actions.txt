@@ -570,7 +570,13 @@ lotr_on_title_gain = {
 			}
 			else_if = {
 				limit = { is_orc = yes }
-				root = { change_government = orcish_government }
+				if = {
+					limit = { faith_is_good = yes }
+					root = { change_government = feudal_government }
+				}
+				else = {
+					root = { change_government = orcish_government }
+				}
 			}
 			scope:title ?= {
 				set_county_culture = root.culture

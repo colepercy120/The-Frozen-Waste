@@ -1,0 +1,6 @@
+﻿l_english:
+ rule_tfw_racial_alignment_rule: "Racial Alignment Modifiers"
+ setting_tfw_racial_alignment_enabled: "Enabled"
+ setting_tfw_racial_alignment_enabled_desc: "Characters receive racial alignment opinion modifiers according to the normal rules."
+ setting_tfw_racial_alignment_disabled: "Disabled"
+ setting_tfw_racial_alignment_disabled_desc: "Characters do not receive racial alignment opinion modifiers. Other racial mechanics and faith rules remain unchanged."
