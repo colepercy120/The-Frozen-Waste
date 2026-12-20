@@ -16391,7 +16391,7 @@ underdeep.1251 = {
 					add_trait = burned
 					underdeep_wound_effect = yes
 					underdeep_chronicle_effect = { LINE = 1251_f }
-					hidden_effect = { random = { chance = 15 death = { death_reason = death_burned } } }
+					hidden_effect = { if = { limit = { root = { is_ai = no } } random = { chance = 15 death = { death_reason = death_burned } } } }
 				}
 			}
 		}

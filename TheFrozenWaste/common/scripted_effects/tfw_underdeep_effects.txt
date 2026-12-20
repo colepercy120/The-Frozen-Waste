@@ -78,6 +78,17 @@ underdeep_boss_odds_effect = {
 	}
 }
 
+# One wound. In a delve hosted by the AI the wound never kills: the AI chooses far worse than a player.
+underdeep_wound_one_effect = {
+	if = {
+		limit = { root = { is_ai = yes } }
+		increase_wounds_no_death_effect = { REASON = fight }
+	}
+	else = {
+		increase_wounds_effect = { REASON = fight }
+	}
+}
+
 underdeep_wound_effect = {
 	if = {
 		limit = {
@@ -99,19 +110,19 @@ underdeep_wound_effect = {
 							NOT = { this = root }
 							is_ai = yes
 						}
-						increase_wounds_effect = { REASON = fight }
+						underdeep_wound_one_effect = yes
 						complete_activity_intent = yes
 						add_opinion = { target = root modifier = underdeep_opinion_good }
 					}
 				}
 			}
 			50 = {
-				increase_wounds_effect = { REASON = fight }
+				underdeep_wound_one_effect = yes
 			}
 		}
 	}
 	else = {
-		increase_wounds_effect = { REASON = fight }
+		underdeep_wound_one_effect = yes
 	}
 }
 
