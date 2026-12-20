@@ -188,7 +188,7 @@ activity_underdeep_delve = {
 	}
 
 	is_single_location = yes
-	# Any marked entrance anywhere in the world (apply_underdeep_entrance_modifiers_effect).
+	# Any entrance anywhere in the world (underdeep_is_entrance).
 	# With the debug Quick Start decision the host's own domain and current province are allowed too.
 	province_filter = all
 	ai_province_filter = domicile_domain
@@ -200,7 +200,7 @@ activity_underdeep_delve = {
 		trigger_if = {
 			limit = { scope:host = { has_variable = underdeep_debug_quickstart } }
 			OR = {
-				has_province_modifier = underdeep_entrance_modifier
+				underdeep_is_entrance = yes
 				this = scope:host.location
 				county ?= { holder = scope:host }
 			}
@@ -208,7 +208,7 @@ activity_underdeep_delve = {
 		trigger_else = {
 			custom_tooltip = {
 				text = activity_underdeep_delve_existing_chasm
-				has_province_modifier = underdeep_entrance_modifier
+				underdeep_is_entrance = yes
 			}
 		}
 		custom_tooltip = {
@@ -366,7 +366,7 @@ activity_underdeep_delve = {
 		if = {
 			limit = {
 				scope:host = { has_variable = underdeep_debug_quickstart }
-				activity_location = { NOT = { has_province_modifier = underdeep_entrance_modifier } }
+				activity_location = { NOT = { underdeep_is_entrance = yes } }
 			}
 			set_variable = { name = underdeep_debug_on value = yes }
 		}
