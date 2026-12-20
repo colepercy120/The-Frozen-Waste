@@ -317,36 +317,12 @@ lotr_character_template_age_traits_effect = { # Adds/Fixes traits and lifespans
 	else_if = {
 		limit = { is_dwarf = yes }
 		replace_undwarven_traits = yes
-		if = {
-			limit = { has_game_rule = tfw_racial_alignment_enabled }
-			add_character_modifier = orcish_racial_hatred
-		}
 	}
 	else_if = {
 		limit = { is_elf = yes }
 		replace_unelven_traits = yes
-		if = {
-			limit = { has_game_rule = tfw_racial_alignment_enabled }
-			add_character_modifier = evil_racial_hatred
-		}
 	}
-	else_if = {
-		limit = { 
-			OR = {
-				is_orc = yes
-				is_maiar_fallen = yes
-				is_nazgul = yes
-				AND = {
-					culture = culture:mordorrim
-					faith_is_evil = yes
-				}
-			}
-		}
-		if = {
-			limit = { has_game_rule = tfw_racial_alignment_enabled }
-			add_character_modifier = good_racial_hatred
-		}
-	}
+	tfw_assign_racial_alignment_modifiers_effect = yes
 
 	if = {
 	 	limit = { #Everyone except normies

@@ -1057,30 +1057,10 @@ on_birth_child = {
 					id = dwarven.9500
 					years = { majority_age nubile_age }
 				}
-				if = {
-					limit = { has_game_rule = tfw_racial_alignment_enabled }
-					add_character_modifier = orcish_racial_hatred
-				}
 			}
 		}
-		else_if = {
-			limit = { 
-				scope:child = {
-					OR = {
-						is_orc = yes
-						AND = {
-							culture = culture:mordorrim
-							faith_is_evil = yes
-						}
-					}
-				}
-			}
-			scope:child = {
-				if = {
-					limit = { has_game_rule = tfw_racial_alignment_enabled }
-					add_character_modifier = good_racial_hatred
-				}
-			}
+		scope:child = {
+			tfw_assign_racial_alignment_modifiers_effect = yes
 		}
 		# hidden_effect = { # Track El Cid's Lineage (FP2) for achievement
 		# 	if = {

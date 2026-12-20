@@ -859,41 +859,8 @@ lotr_on_game_start_after_lobby = {
 						add_realm_law = dwarven_succession_law
 					}
 				}
-				if = {
-					limit = { has_game_rule = tfw_racial_alignment_enabled }
-					add_character_modifier = orcish_racial_hatred
-				}
 			}
-			# Setting up racial opinion modifiers
-			else_if = {
-				limit = {
-					OR = {
-						is_elf = yes
-						is_good_maiar = yes
-					}
-				}
-				if = {
-					limit = { has_game_rule = tfw_racial_alignment_enabled }
-					add_character_modifier = evil_racial_hatred
-				}
-			}
-			else_if = {
-				limit = {
-					OR = {
-						is_orc = yes
-						is_maiar_fallen = yes
-						is_nazgul = yes
-						AND = {
-							culture = culture:mordorrim
-							faith_is_evil = yes
-						}
-					}
-				}
-				if = {
-					limit = { has_game_rule = tfw_racial_alignment_enabled }
-					add_character_modifier = good_racial_hatred
-				}
-			}
+			tfw_assign_racial_alignment_modifiers_effect = yes
 
 			if = { # Noble Gondorians all know Sindarin
 				limit = {
