@@ -89,12 +89,43 @@ angband_durnost_upgrade = {
 			value = dwarven_capital_gold_cost
 			if = {
 				limit = {
+					exists = scope:province
 					scope:province = {
 						OR = {
 							has_building = wonder_angband_01
 							has_building = wonder_angband_02
 							has_building = wonder_angband_03
 							has_building = wonder_angband_04
+						}
+					}
+				}
+				multiply = 3
+			}
+			# The planning window shows the cost before a location is chosen.
+			# Show the Angband price there if Angband is the only fortress in the realm.
+			else_if = {
+				limit = {
+					NOT = { exists = scope:province }
+					any_sub_realm_county = {
+						any_county_province = {
+							OR = {
+								has_building = wonder_angband_01
+								has_building = wonder_angband_02
+								has_building = wonder_angband_03
+								has_building = wonder_angband_04
+							}
+						}
+					}
+					NOT = {
+						any_sub_realm_county = {
+							any_county_province = {
+								OR = {
+									has_building = wonder_durnost_01
+									has_building = wonder_durnost_02
+									has_building = wonder_durnost_03
+									has_building = wonder_durnost_04
+								}
+							}
 						}
 					}
 				}
