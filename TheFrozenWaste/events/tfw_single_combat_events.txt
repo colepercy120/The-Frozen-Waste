@@ -8305,6 +8305,13 @@ tfw_single_combat.0001 = {
 			}
 			# First, clean up assorted things around the duels.
 			hidden_effect = { tfw_remove_single_combat_info_effect = yes }
+			# The victory and defeat events will not fire, so take the duel armor off here.
+			hidden_effect = {
+				tfw_single_combat_clean_shirtlessness_effect = {
+					ATTACKER = scope:sc_attacker
+					DEFENDER = scope:sc_defender
+				}
+			}
 			# Then manually clear the duelling flag.
 			scope:sc_defender = {
 				if = {

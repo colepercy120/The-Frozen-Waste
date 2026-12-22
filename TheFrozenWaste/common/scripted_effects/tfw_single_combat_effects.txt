@@ -1653,6 +1653,11 @@ tfw_beast_finish_effect = {
 		}
 	}
 	tfw_remove_single_combat_info_effect = yes
+	# Monster duels skip the victory and defeat events (0031, 0041), which normally take the duel armor off.
+	tfw_single_combat_clean_shirtlessness_effect = {
+		ATTACKER = scope:sc_attacker
+		DEFENDER = scope:sc_defender
+	}
 	remove_variable = engaged_in_single_combat
 	scope:sc_defender = { remove_variable = engaged_in_single_combat }
 	scope:sc_initiator = { trigger_event = { saved_event_id = scope:follow_up_event } }

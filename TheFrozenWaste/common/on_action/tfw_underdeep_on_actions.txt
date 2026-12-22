@@ -253,3 +253,21 @@ underdeep_ai_consider_delve = {
 		}
 	}
 }
+
+# Repairs saves from before the fix, where a boss duel left the host in duel armor for good. Runs once per delver.
+# Only delvers: Realms in Exile leaves the same flag on some courtiers on purpose.
+quarterly_playable_pulse = {
+	on_actions = { underdeep_repair_duel_armor }
+}
+
+underdeep_repair_duel_armor = {
+	trigger = {
+		has_trait = delver
+		NOT = { has_character_flag = tfw_ud_duel_armor_repaired }
+		NOT = { exists = var:engaged_in_single_combat }
+	}
+	effect = {
+		add_character_flag = tfw_ud_duel_armor_repaired
+		remove_character_flag = single_combat_duel_armor
+	}
+}

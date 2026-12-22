@@ -15159,6 +15159,9 @@ underdeep.6402 = {
 	type = character_event
 	hidden = yes
 	immediate = {
+		# The base game duel does not take the duel armor off when it is called off.
+		remove_character_flag = single_combat_duel_armor
+		remove_character_flag = single_combat_stripped_to_waist
 		if = {
 			limit = { exists = scope:ud_boss }
 			scope:ud_boss = { silent_disappearance_effect = yes }
