@@ -1,5 +1,5 @@
 ﻿l_english:
- rule_tfw_racial_alignment_rule: "Racial Alignment Modifiers"
+ rule_tfw_racial_alignment_rule: "#color:{0.647,0.847,1.0} TFW:#! Racial Alignment Modifiers" 
  setting_tfw_racial_alignment_enabled: "Enabled"
  setting_tfw_racial_alignment_enabled_desc: "Characters receive racial alignment opinion modifiers according to the normal rules."
  setting_tfw_racial_alignment_disabled: "Disabled"
