@@ -142,7 +142,7 @@ tfw_intro.005 = { # Eitri - Exibition to the Southern Bleak Mountains
 		name = tfw_intro.005.a
 		add_character_modifier = {
 			modifier = tfw_eitri_build_modifier
-			years = 200
+			years = 30
 		}
 		spawn_army = {
 			levies = 1000
