@@ -161,6 +161,7 @@ tfw_restoration_angband_cleansed = {
 tfw_restoration_no_evil_orc_rulers = {
     NOT = {
         any_independent_ruler = {
+            is_landed = yes
             highest_held_title_tier >= tier_duchy
             is_orc = yes
             faith_is_evil = yes
