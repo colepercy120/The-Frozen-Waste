@@ -24,6 +24,9 @@ tfw_palantiri_salvage = {
 	is_shown = {
 		
 		is_independent_ruler = yes
+		any_sub_realm_county = {
+			title_province = { geographical_region = custom_forochel_coast }
+		}
 		NOT = {
 			AND = {
 				is_arnor = yes
