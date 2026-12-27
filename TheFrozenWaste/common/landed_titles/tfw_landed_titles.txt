@@ -528,6 +528,10 @@
 					province = 8572
 					color={ 133 174 37 }
 				}
+				b_everdalf_78 = {
+					province = 8622
+					color={ 182 148 61 }
+				}
 				b_everdalf_79 = {
 					province = 8623
 					color={ 76 168 114 }
@@ -557,10 +561,6 @@
 				b_everdalf_31 = {
 					province = 8576
 					color={ 64 169 88 }
-				}
-				b_everdalf_78 = {
-					province = 8622
-					color={ 182 148 61 }
 				}
 				b_everdalf_81 = {
 					province = 8625
