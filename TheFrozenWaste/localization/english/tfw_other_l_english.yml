@@ -196,6 +196,12 @@ l_english:
 
  ### Game Rules
 
+ rule_tfw_vorwen_marriage_rule: "#color:{0.647,0.847,1.0} TFW:#! Vorwen's Marriage"
+ setting_tfw_vorwen_marriage_patrilineal: "Patrilineal"
+ setting_tfw_vorwen_marriage_patrilineal_desc: "Vorwen's marriage remains patrilineal, as in the standard character history."
+ setting_tfw_vorwen_marriage_matrilineal: "Matrilineal"
+ setting_tfw_vorwen_marriage_matrilineal_desc: "Vorwen's starting marriage is matrilineal. Children born to the marriage will belong to her dynasty."
+
 
  ### Culture
 
