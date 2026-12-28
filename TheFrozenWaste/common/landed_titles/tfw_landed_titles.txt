@@ -1386,7 +1386,7 @@
 			}
 		}
 		d_ailindalf_4 = {
-			capital = c_ailindalf_15
+			capital = c_ailindalf_14
 			color={ 237 185 209 }
 			c_ailindalf_12 = {
 				color={ 237 185 209 }
@@ -1884,7 +1884,7 @@ e_bleak_mountains = {
 		capital = c_durnost_6
 		color={ 60 64 66 }
 		d_durnost_1 = {
-			capital = c_durnost_3
+			capital = c_durnost_2
 			color={ 60 64 66 }
 			c_durnost_1 = {
 				color={ 60 64 66 }
@@ -2062,7 +2062,7 @@ e_bleak_mountains = {
 		capital = c_bleak_mountains_5
 		color={ 204 204 204 }
 		d_bleak_mountains_1 = {
-			capital = c_bleak_mountains_3
+			capital = c_bleak_mountains_1
 			color={ 204 204 204 }
 			c_bleak_mountains_1 = {
 				color={ 204 204 204 }
@@ -2431,7 +2431,7 @@ e_tormequendi = {
 			}
 		}
 		d_aurora_isles_2 = {
-			capital = c_aurora_isles_5
+			capital = c_aurora_isles_3
 			color={ 143 255 223 }
 			c_aurora_isles_3 = {
 				color={ 143 255 223 }
@@ -2469,7 +2469,7 @@ e_tormequendi = {
 		capital = c_taurethon_2
 		color={ 0 138 37 }
 		d_taurethon_1 = {
-			capital = c_taurethon_3
+			capital = c_taurethon_2
 			color={ 0 138 37 }
 			c_taurethon_1 = {
 				color={ 0 138 37 }
@@ -2767,7 +2767,7 @@ e_tol_engrin = {
 			}
 		}
 		d_frost_isles_2 = {
-			capital = c_frost_isles_6
+			capital = c_frost_isles_8
 			color={ 176 235 255 }
 			c_frost_isles_5 = {
 				color={ 176 235 255 }
@@ -3768,7 +3768,7 @@ e_ered_rhivamar = {
 			}
 		}
 		d_ered_rhivamar_4 = {
-			capital = c_ered_rhivamar_17
+			capital = c_ered_rhivamar_27
 			color={ 251 255 0 }
 			c_ered_rhivamar_13 = {
 				color={ 251 255 0 }
@@ -4018,7 +4018,7 @@ e_ered_rhivamar = {
 			}
 		}
 		d_northern_iron_mountains_3 = {
-			capital = c_northern_iron_mountains_14
+			capital = c_northern_iron_mountains_13
 			color={ 255 242 232 }
 			c_northern_iron_mountains_12 = {
 				color={ 255 242 232 }
@@ -4208,7 +4208,7 @@ e_enevorodwaith = {
 		capital = c_mosha_23
 		color={ 238 224 255 }
 		d_mosha_1 = {
-			capital = c_mosha_3
+			capital = c_mosha_1
 			color={ 238 224 255 }
 			c_mosha_1 = {
 				color={ 238 224 255 }
@@ -4642,7 +4642,7 @@ e_enevorodwaith = {
 			}
 		}
 		d_mosha_7 = {
-			capital = c_mosha_29
+			capital = c_mosha_28
 			color={ 181 72 139 }
 			c_mosha_27 = {
 				color={ 181 72 139 }
@@ -5362,7 +5362,7 @@ e_enevorodwaith = {
 		capital = c_forovirian_16
 		color={ 0 247 255 }
 		d_forovirian_1 = {
-			capital = c_forovirian_2
+			capital = c_forovirian_1
 			color={ 0 247 255 }
 			c_forovirian_1 = {
 				color={ 0 247 255 }
@@ -5963,7 +5963,7 @@ e_enevorodwaith = {
 			}
 		}
 		d_talath_uichel_5 = {
-			capital = c_talath_uichel_19
+			capital = c_talath_uichel_17
 			color={ 71 241 255 }
 			c_talath_uichel_16 = {
 				color={ 71 241 255 }
@@ -6500,7 +6500,7 @@ e_frostwood = {
 			}
 		}
 		d_west_frostwood_2 = {
-			capital = c_frostwood_9
+			capital = c_frostwood_6
 			color={ 138 255 255 }
 			c_frostwood_4 = {
 				color={ 138 255 255 }
@@ -6672,7 +6672,7 @@ e_frostwood = {
 			}
 		}
 		d_west_frostwood_4 = {
-			capital = c_frostwood_18
+			capital = c_frostwood_14
 			color={ 0 209 209 }
 			c_frostwood_14 = {
 				color={ 0 209 209 }
