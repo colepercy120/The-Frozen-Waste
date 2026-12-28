@@ -1928,7 +1928,7 @@ c_rast_losnaeth_4 = {
 
 	6722.12.20 = {
 		holder = tfw_lineoffc_kivela_001
-		liege = d_rast_losnaeth_1
+		liege = d_rast_losnaeth_2
 		government = tribal_government
 		change_development_level = 5
 	}

@@ -57,7 +57,7 @@
 			}
 		}
 		d_everdalf_2 = {
-			capital = c_everdalf_7
+			capital = c_everdalf_6
 			color = { 64 161 156 }
 			c_everdalf_4 = {
 				color = { 51 128 124 }
@@ -1462,7 +1462,7 @@
 			}
 		}
 		d_rast_losnaeth_1 = {
-			capital = c_rast_losnaeth_3
+			capital = c_rast_losnaeth_2
 			color={ 252 40 58 }
 			c_rast_losnaeth_1 = {
 				color={ 255 232 241 }
@@ -1517,6 +1517,10 @@
 					color={ 66 186 82 }
 				}
 			}
+		}
+		d_rast_losnaeth_2 = {
+			capital = c_rast_losnaeth_4
+			color={ 128 18 27 }
 			c_rast_losnaeth_4 = {
 				color={ 181 118 123 }
 				b_rast_losnaeth_12 = {
@@ -1532,10 +1536,6 @@
 					color={ 101 117 68 }
 				}
 			}
-		}
-		d_rast_losnaeth_2 = {
-			capital = c_rast_losnaeth_5
-			color={ 128 18 27 }
 			c_rast_losnaeth_5 = {
 				color={ 128 18 27 }
 				b_rast_losnaeth_14 = {
@@ -2313,7 +2313,7 @@ e_bleak_mountains = {
 			}
 		}
 		d_nidavellir_3 = {
-			capital = c_nidavellir_18
+			capital = c_nidavellir_22
 			color={ 99 133 107 }
 			c_nidavellir_18 = {
 				color={ 99 133 107 }
