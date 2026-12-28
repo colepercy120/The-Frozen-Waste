@@ -53,7 +53,18 @@ tfw_palantiri_salvage = {
 	# IS VALID
 	is_valid = {
 		prestige_level >= high_prestige_level
-		completely_controls = title:k_forochel # Completely controls the old heartland of the Kingdom
+		calc_true_if = {
+			amount >= 2
+			completely_controls = title:d_jaranikko
+			completely_controls = title:d_kotiniemi
+			completely_controls = title:d_everdalf_1
+			completely_controls = title:d_everdalf_2
+			completely_controls = title:d_rast_losnaeth_1
+			completely_controls = title:d_minheldolath_5
+			completely_controls = title:d_thangorodrim
+			completely_controls = title:d_tol_faron
+			completely_controls = title:d_andunaloni
+		}
 	}
 
 	is_valid_showing_failures_only = {
