@@ -1,0 +1,1620 @@
+# Shared TFW/WED compatibility overrides for base Elven civic buildings.
+# Permit equivalent underground Elven Hall tiers while retaining the original surface
+# settlement requirements, cultural modifiers, and all other building properties.
+
+elven_library_01 = {
+	construction_time = very_slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_showing_failures_only = {
+		OR = {
+			has_building_or_higher = elven_settlement_03
+			has_building_or_higher = elven_hall_03
+		}
+	}
+	
+	cost_gold = expensive_building_tier_2_cost
+	
+	character_modifier = {
+		monthly_dynasty_prestige = 0.05
+		monthly_lifestyle_xp_gain_mult = 0.02
+		legitimacy_gain_mult = 0.05
+		owned_legend_spread_mult = 0.1
+	}
+
+	county_modifier = {
+		county_opinion_add = 5
+	}
+	
+	next_building = elven_library_02
+	
+	type_icon = "icon_building_university.dds"
+	
+	ai_value = {
+		base = 5
+		ai_general_building_modifier = yes
+		modifier = {
+			factor = 5
+			scope:holder = {
+				culture = { has_cultural_pillar = heritage_calaquendi } # High-Elves more likely to build libraries
+			}
+		}
+	}
+}
+
+elven_library_02 = {
+	construction_time = very_slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_04
+			has_building_or_higher = elven_hall_04
+		}
+	}
+	
+	cost_gold = expensive_building_tier_3_cost
+	
+	character_modifier = {
+		monthly_dynasty_prestige = 0.1
+		monthly_lifestyle_xp_gain_mult = 0.04
+		legitimacy_gain_mult = 0.1
+		owned_legend_spread_mult = 0.2
+	}
+
+	county_modifier = {
+		county_opinion_add = 10
+	}
+	
+	next_building = elven_library_03
+	
+	type_icon = "icon_building_university.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_library_03 = {
+	construction_time = very_slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_05
+			has_building_or_higher = elven_hall_05
+		}
+	}
+	
+	cost_gold = expensive_building_tier_5_cost
+	
+	character_modifier = {
+		monthly_dynasty_prestige = 0.15
+		monthly_lifestyle_xp_gain_mult = 0.06
+		legitimacy_gain_mult = 0.15
+		owned_legend_spread_mult = 0.3
+	}
+
+	county_modifier = {
+		county_opinion_add = 15
+	}
+	
+	next_building = elven_library_04
+	
+	type_icon = "icon_building_university.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_library_04 = {
+	construction_time = very_slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_06
+			has_building_or_higher = elven_hall_06
+		}
+	}
+	
+	cost_gold = expensive_building_tier_6_cost
+	
+	character_modifier = {
+		learning = 1
+		monthly_dynasty_prestige = 0.2
+		monthly_lifestyle_xp_gain_mult = 0.08
+		legitimacy_gain_mult = 0.20
+		owned_legend_spread_mult = 0.4
+	}
+
+	county_modifier = {
+		county_opinion_add = 25
+	}
+	
+	next_building = elven_library_05
+	
+	type_icon = "icon_building_university.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_library_05 = {
+	construction_time = very_slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_07
+			has_building_or_higher = elven_hall_07
+		}
+	}
+	
+	cost_gold = expensive_building_tier_8_cost
+	
+	character_modifier = {
+		learning = 2
+		monthly_dynasty_prestige = 0.25
+		monthly_lifestyle_xp_gain_mult = 0.1
+		legitimacy_gain_mult = 0.25
+		owned_legend_spread_mult = 0.5
+	}
+
+	county_modifier = {
+		county_opinion_add = 35
+	}
+	
+	type_icon = "icon_building_university.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_guild_01 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_showing_failures_only = {
+		OR = {
+			has_building_or_higher = elven_settlement_03
+			has_building_or_higher = elven_hall_03
+		}
+	}
+	
+	cost_gold = expensive_building_tier_2_cost
+	
+	province_modifier = {
+		build_speed = -0.05
+		build_gold_cost = -0.05
+		monthly_income = 0.6
+	}
+	
+	next_building = elven_guild_02
+	
+	type_icon = "icon_building_dormitory.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_guild_02 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+	
+	can_construct = {
+		trigger_if = {		
+			limit = {
+				NOT = {
+					culture = {
+						has_cultural_parameter = next_level_elf_guild
+				}
+			}
+		}
+			OR = {
+				has_building_or_higher = elven_settlement_04
+				has_building_or_higher = elven_hall_04
+			}
+		}
+		
+		trigger_else = { 
+			culture = {
+				has_cultural_parameter = next_level_elf_guild
+			}
+			OR = {
+				has_building_or_higher = elven_settlement_03
+				has_building_or_higher = elven_hall_03
+			}
+		}		
+	}
+	
+	cost_gold = expensive_building_tier_3_cost
+
+	province_modifier = {
+		build_speed = -0.1
+		build_gold_cost = -0.1
+		monthly_income = 1.2
+	}
+
+	county_modifier = {
+		development_growth = 0.05
+	}
+	
+	next_building = elven_guild_03
+	
+	type_icon = "icon_building_dormitory.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_guild_03 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+	
+	can_construct = {
+		trigger_if = {		
+			limit = {
+				NOT = {
+					culture = {
+						has_cultural_parameter = next_level_elf_guild
+				}
+			}
+		}
+			OR = {
+				has_building_or_higher = elven_settlement_05
+				has_building_or_higher = elven_hall_05
+			}
+		}
+		
+		trigger_else = { 
+			culture = {
+				has_cultural_parameter = next_level_elf_guild
+			}
+			OR = {
+				has_building_or_higher = elven_settlement_04
+				has_building_or_higher = elven_hall_04
+			}
+		}		
+	}
+
+	cost_gold = expensive_building_tier_5_cost
+
+	province_modifier = {
+		build_speed = -0.15
+		build_gold_cost = -0.15
+		monthly_income = 1.8
+	}
+
+	county_modifier = {
+		development_growth = 0.1
+	}
+	
+	next_building = elven_guild_04
+	
+	type_icon = "icon_building_dormitory.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_guild_04 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+	
+	can_construct = {
+		trigger_if = {		
+			limit = {
+				NOT = {
+					culture = {
+						has_cultural_parameter = next_level_elf_guild
+				}
+			}
+		}
+			OR = {
+				has_building_or_higher = elven_settlement_06
+				has_building_or_higher = elven_hall_06
+			}
+		}
+		
+		trigger_else = { 
+			culture = {
+				has_cultural_parameter = next_level_elf_guild
+			}
+			OR = {
+				has_building_or_higher = elven_settlement_05
+				has_building_or_higher = elven_hall_05
+			}
+		}		
+	}
+
+	cost_gold = expensive_building_tier_6_cost
+
+	province_modifier = {
+		build_speed = -0.2
+		build_gold_cost = -0.2
+		monthly_income = 2.4
+	}
+	
+	character_modifier = {
+		stewardship = 1
+	}
+
+	county_modifier = {
+		development_growth = 0.15
+	}
+	
+	next_building = elven_guild_05
+	
+	type_icon = "icon_building_dormitory.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_guild_05 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct = {
+		trigger_if = {		
+			limit = {
+				NOT = {
+					culture = {
+						has_cultural_parameter = next_level_elf_guild
+				}
+			}
+		}
+			OR = {
+				has_building_or_higher = elven_settlement_07
+				has_building_or_higher = elven_hall_07
+			}
+		}
+		
+		trigger_else = { 
+			culture = {
+				has_cultural_parameter = next_level_elf_guild
+			}
+			OR = {
+				has_building_or_higher = elven_settlement_06
+				has_building_or_higher = elven_hall_06
+			}
+		}		
+	}	
+	
+	cost_gold = expensive_building_tier_8_cost
+	
+	province_modifier = {
+		build_speed = -0.25
+		build_gold_cost = -0.25
+		monthly_income = 3
+	}
+
+	character_modifier = {
+		stewardship = 1
+	}
+
+	county_modifier = {
+		development_growth = 0.2
+	}
+	
+	type_icon = "icon_building_dormitory.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_embassy_01 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_showing_failures_only = {
+		OR = {
+			has_building_or_higher = elven_settlement_03
+			has_building_or_higher = elven_hall_03
+		}
+	}
+	
+	cost_gold = expensive_building_tier_2_cost
+	
+	character_modifier = {
+		diplomatic_range_mult = 0.1
+		general_opinion = 2
+		personal_scheme_phase_duration_add = -3
+		court_grandeur_baseline_add = 2
+		cultural_head_acceptance_gain_mult = 0.05
+	}
+	
+	next_building = elven_embassy_02
+	
+	type_icon = "icon_building_observatory.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_embassy_02 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_04
+			has_building_or_higher = elven_hall_04
+		}
+	}
+	
+	cost_gold = expensive_building_tier_3_cost
+	
+	character_modifier = {
+		diplomatic_range_mult = 0.2
+		general_opinion = 5
+		personal_scheme_phase_duration_add = -6
+		court_grandeur_baseline_add = 4
+		cultural_head_acceptance_gain_mult = 0.1
+	}
+	
+	next_building = elven_embassy_03
+	
+	type_icon = "icon_building_observatory.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_embassy_03 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_05
+			has_building_or_higher = elven_hall_05
+		}
+	}
+	
+	cost_gold = expensive_building_tier_5_cost
+	
+	character_modifier = {
+		diplomatic_range_mult = 0.3
+		general_opinion = 10
+		personal_scheme_phase_duration_add = -9
+		court_grandeur_baseline_add = 6
+		cultural_head_acceptance_gain_mult = 0.15
+	}
+	
+	next_building = elven_embassy_04
+	
+	type_icon = "icon_building_observatory.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_embassy_04 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_06
+			has_building_or_higher = elven_hall_06
+		}
+	}
+	
+	cost_gold = expensive_building_tier_6_cost
+	
+	character_modifier = {
+		diplomatic_range_mult = 0.4
+		general_opinion = 15
+		diplomacy = 1
+		max_personal_schemes_add = 1
+		personal_scheme_phase_duration_add = -12
+		court_grandeur_baseline_add = 8
+		cultural_head_acceptance_gain_mult = 0.20
+	}
+	
+	next_building = elven_embassy_05
+	
+	type_icon = "icon_building_observatory.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_embassy_05 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_07
+			has_building_or_higher = elven_hall_07
+		}
+	}
+	
+	cost_gold = expensive_building_tier_8_cost
+	
+	character_modifier = {
+		diplomatic_range_mult = 0.5
+		general_opinion = 20
+		diplomacy = 2
+		max_personal_schemes_add = 1
+		personal_scheme_phase_duration_add = -15
+		court_grandeur_baseline_add = 10
+		cultural_head_acceptance_gain_mult = 0.25
+	}
+	
+	type_icon = "icon_building_observatory.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_mustering_grounds_01 = {
+	construction_time = very_slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_showing_failures_only = {
+		OR = {
+			has_building_or_higher = elven_settlement_03
+			has_building_or_higher = elven_hall_03
+		}
+	}
+	
+	cost_gold = expensive_building_tier_2_cost
+	
+	character_modifier = {
+		men_at_arms_maintenance = -0.02
+		knight_limit = 1
+	}
+
+	province_modifier = {
+		stationed_maa_damage_mult = 0.1
+		stationed_maa_toughness_mult = 0.1
+	}
+	
+	next_building = elven_mustering_grounds_02
+	
+	type_icon = "icon_building_regimental_grounds.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_mustering_grounds_02 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_04
+			has_building_or_higher = elven_hall_04
+		}
+	}
+	
+	cost_gold = expensive_building_tier_3_cost
+	
+	character_modifier = {
+		men_at_arms_maintenance = -0.04
+		knight_limit = 1
+	}
+
+	province_modifier = {
+		stationed_maa_damage_mult = 0.2
+		stationed_maa_toughness_mult = 0.2
+	}
+	
+	next_building = elven_mustering_grounds_03
+	
+	type_icon = "icon_building_regimental_grounds.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_mustering_grounds_03 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_05
+			has_building_or_higher = elven_hall_05
+		}
+	}
+	
+	cost_gold = expensive_building_tier_5_cost
+	
+	character_modifier = {
+		men_at_arms_maintenance = -0.06
+		knight_limit = 1
+	}
+
+	province_modifier = {
+		stationed_maa_damage_mult = 0.3
+		stationed_maa_toughness_mult = 0.3
+	}
+	
+	next_building = elven_mustering_grounds_04
+	
+	type_icon = "icon_building_regimental_grounds.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_mustering_grounds_04 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_06
+			has_building_or_higher = elven_hall_06
+		}
+	}
+	
+	cost_gold = expensive_building_tier_6_cost
+	
+	character_modifier = {
+		men_at_arms_maintenance = -0.08
+		knight_limit = 2
+		martial = 1
+	}
+
+	province_modifier = {
+		stationed_maa_damage_mult = 0.4
+		stationed_maa_toughness_mult = 0.4
+	}
+	
+	next_building = elven_mustering_grounds_05
+	
+	type_icon = "icon_building_regimental_grounds.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_mustering_grounds_05 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_07
+			has_building_or_higher = elven_hall_07
+		}
+	}
+	
+	cost_gold = expensive_building_tier_8_cost
+	
+	character_modifier = {
+		men_at_arms_maintenance = -0.1
+		knight_limit = 3
+		martial = 2
+	}
+
+	province_modifier = {
+		stationed_maa_damage_mult = 0.5
+		stationed_maa_toughness_mult = 0.5
+	}
+	
+	type_icon = "icon_building_regimental_grounds.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_sanctuary_01 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_showing_failures_only = {
+		OR = {
+			has_building_or_higher = elven_settlement_03
+			has_building_or_higher = elven_hall_03
+		}
+	}
+	
+	cost_gold = expensive_building_tier_2_cost
+	
+	character_modifier = {
+		stress_gain_mult = -0.03
+		monthly_piety = 0.2
+		piety_level_impact_mult = 0.1
+	}
+
+	province_modifier = {
+		stationed_monster_damage_mult = 0.1
+		stationed_monster_toughness_mult = 0.1
+		stationed_elephant_cavalry_damage_mult = 0.1
+		stationed_elephant_cavalry_toughness_mult = 0.1
+	}
+	
+	character_culture_modifier = {
+		parameter = monastery_prowess_martial_bonus
+		prowess = 1
+		martial = 1
+	}
+
+	next_building = elven_sanctuary_02
+	
+	type_icon = "icon_structure_cathedral_zoroastric.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_sanctuary_02 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_04
+			has_building_or_higher = elven_hall_04
+		}
+	}
+	
+	cost_gold = expensive_building_tier_3_cost
+	
+	character_modifier = {
+		stress_gain_mult = -0.06
+		monthly_piety = 0.4
+		piety_level_impact_mult = 0.2
+	}
+
+	province_modifier = {
+		stationed_monster_damage_mult = 0.2
+		stationed_monster_toughness_mult = 0.2
+		stationed_elephant_cavalry_damage_mult = 0.2
+		stationed_elephant_cavalry_toughness_mult = 0.2
+	}
+	
+	character_culture_modifier = {
+		parameter = monastery_prowess_martial_bonus
+		prowess = 2
+		martial = 2
+	}
+
+	next_building = elven_sanctuary_03
+	
+	type_icon = "icon_structure_cathedral_zoroastric.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_sanctuary_03 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_05
+			has_building_or_higher = elven_hall_05
+		}
+	}
+	
+	cost_gold = expensive_building_tier_5_cost
+	
+	character_modifier = {
+		stress_gain_mult = -0.09
+		monthly_piety = 0.6
+		piety_level_impact_mult = 0.3
+	}
+
+	province_modifier = {
+		stationed_monster_damage_mult = 0.3
+		stationed_monster_toughness_mult = 0.3
+		stationed_elephant_cavalry_damage_mult = 0.3
+		stationed_elephant_cavalry_toughness_mult = 0.3
+	}
+
+	character_culture_modifier = {
+		parameter = monastery_prowess_martial_bonus
+		prowess = 3
+		martial = 3
+	}	
+	
+	next_building = elven_sanctuary_04
+	
+	type_icon = "icon_structure_cathedral_zoroastric.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_sanctuary_04 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_06
+			has_building_or_higher = elven_hall_06
+		}
+	}
+	
+	cost_gold = expensive_building_tier_6_cost
+	
+	character_modifier = {
+		stress_gain_mult = -0.12
+		monthly_piety = 0.8
+		piety_level_impact_mult = 0.4
+	}
+
+	province_modifier = {
+		stationed_monster_damage_mult = 0.4
+		stationed_monster_toughness_mult = 0.4
+		stationed_elephant_cavalry_damage_mult = 0.4
+		stationed_elephant_cavalry_toughness_mult = 0.4
+	}
+
+	character_culture_modifier = {
+		parameter = monastery_prowess_martial_bonus
+		prowess = 4
+		martial = 4
+	}
+
+	next_building = elven_sanctuary_05
+	
+	type_icon = "icon_structure_cathedral_zoroastric.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_sanctuary_05 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_07
+			has_building_or_higher = elven_hall_07
+		}
+	}
+	
+	cost_gold = expensive_building_tier_8_cost
+	
+	character_modifier = {
+		stress_gain_mult = -0.15
+		monthly_piety = 1
+		piety_level_impact_mult = 0.5
+	}
+
+	province_modifier = {
+		stationed_monster_damage_mult = 0.5
+		stationed_monster_toughness_mult = 0.5
+		stationed_elephant_cavalry_damage_mult = 0.5
+		stationed_elephant_cavalry_toughness_mult = 0.5
+	}
+	
+	character_culture_modifier = {
+		parameter = monastery_prowess_martial_bonus
+		prowess = 4
+		martial = 4
+	}	
+
+	type_icon = "icon_structure_cathedral_zoroastric.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_citadel_01 = {
+	construction_time = very_slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_showing_failures_only = {
+		OR = {
+			has_building_or_higher = elven_settlement_03
+			has_building_or_higher = elven_hall_03
+		}
+	}
+	
+	cost_gold = expensive_building_tier_2_cost
+
+	province_modifier = {
+		fort_level = 3
+		defender_holding_advantage = 4
+		garrison_size = 0.25
+	}
+
+	county_modifier = {
+		hostile_raid_time = 1.5
+	}
+	
+	next_building = elven_citadel_02
+	
+	type_icon = "icon_structure_aurelian_walls.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_citadel_02 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_04
+			has_building_or_higher = elven_hall_04
+		}
+	}
+	
+	cost_gold = expensive_building_tier_3_cost
+	
+	province_modifier = {
+		fort_level = 6
+		defender_holding_advantage = 8
+		garrison_size = 0.50
+	}
+
+	county_modifier = {
+		hostile_raid_time = 3
+	}
+
+	next_building = elven_citadel_03
+	
+	type_icon = "icon_structure_aurelian_walls.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_citadel_03 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_05
+			has_building_or_higher = elven_hall_05
+		}
+	}
+	
+	cost_gold = expensive_building_tier_5_cost
+	
+	province_modifier = {
+		fort_level = 9
+		defender_holding_advantage = 12
+		garrison_size = 0.75
+	}
+
+	county_modifier = {
+		hostile_raid_time = 4.5
+	}
+
+	next_building = elven_citadel_04
+	
+	type_icon = "icon_structure_aurelian_walls.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_citadel_04 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_06
+			has_building_or_higher = elven_hall_06
+		}
+	}
+	
+	cost_gold = expensive_building_tier_6_cost
+	
+	province_modifier = {
+		fort_level = 12
+		defender_holding_advantage = 12
+		garrison_size = 1.25
+	}
+
+	county_modifier = {
+		hostile_raid_time = 6
+		fort_level = 2
+		defender_holding_advantage = 6
+	}
+
+	next_building = elven_citadel_05
+	
+	type_icon = "icon_structure_aurelian_walls.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_citadel_05 = {
+	construction_time = slow_construction_time
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_07
+			has_building_or_higher = elven_hall_07
+		}
+	}
+	
+	cost_gold = expensive_building_tier_8_cost
+	
+	province_modifier = {
+		fort_level = 15
+		defender_holding_advantage = 12
+		garrison_size = 2
+	}
+
+	county_modifier = {
+		hostile_raid_time = 7.5
+		fort_level = 4
+		defender_holding_advantage = 12
+	}
+	
+	type_icon = "icon_structure_aurelian_walls.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+hall_of_lords_01 = {
+	construction_time = very_slow_construction_time
+	effect_desc = explore_history_cost_discount_min_desc
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_showing_failures_only = {
+		OR = {
+			has_building_or_higher = elven_settlement_06
+			has_building_or_higher = elven_hall_06
+		}
+	}
+	
+	cost_gold = expensive_building_tier_6_cost
+	
+	character_modifier = {
+		prowess_per_prestige_level = 1
+		knight_limit = 2
+		knight_effectiveness_mult = 0.25
+		court_grandeur_baseline_add = 10
+		vassal_opinion = 10
+	}
+
+	next_building = hall_of_lords_02
+	
+	type_icon = "icon_building_hall_of_heroes.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+hall_of_lords_02 = {
+	construction_time = very_slow_construction_time
+	effect_desc = explore_history_cost_discount_min_desc
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_07
+			has_building_or_higher = elven_hall_07
+		}
+	}
+	
+	cost_gold = expensive_building_tier_7_cost
+	
+	character_modifier = {
+		prowess_per_prestige_level = 2
+		knight_limit = 4
+		knight_effectiveness_mult = 0.50
+		court_grandeur_baseline_add = 20
+		vassal_opinion = 20
+		domain_limit_max = 1
+		
+	}
+	
+	type_icon = "icon_building_hall_of_heroes.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_armament_01 = {
+	construction_time = very_slow_construction_time
+	effect_desc = armament_mounts_option_effect_desc
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_showing_failures_only = {
+		OR = {
+			has_building_or_higher = elven_settlement_06
+			has_building_or_higher = elven_hall_06
+		}
+	}
+	
+	cost_gold = expensive_building_tier_6_cost
+	
+	character_modifier = {
+		men_at_arms_limit = 1
+		movement_speed = 0.05
+		levy_attack = 5
+		levy_toughness = 10
+	}
+
+	county_modifier = {
+		supply_limit_mult = 0.4
+	}
+
+	next_building = elven_armament_02
+	
+ 	type_icon = "icon_building_banner.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
+
+elven_armament_02 = {
+	construction_time = very_slow_construction_time
+	effect_desc = armament_mounts_option_effect_desc
+
+	is_enabled = {
+		scope:holder = {
+			OR = {
+				is_elf = yes
+				is_valinor_maiar_character = yes
+			} 
+		}
+	}
+
+	can_construct_potential = {
+		scope:holder = { is_elf = yes }
+		OR = {
+			has_building_or_higher = elven_settlement_07
+			has_building_or_higher = elven_hall_07
+		}
+	}
+	
+	cost_gold = expensive_building_tier_7_cost
+	
+	character_modifier = {
+		men_at_arms_limit = 2
+		movement_speed = 0.1
+		levy_attack = 10
+		levy_toughness = 20
+	}
+
+	county_modifier = {
+		supply_limit_mult = 0.8
+	}
+	
+ 	type_icon = "icon_building_banner.dds"
+	
+	ai_value = {
+		base = 1
+	}
+}
