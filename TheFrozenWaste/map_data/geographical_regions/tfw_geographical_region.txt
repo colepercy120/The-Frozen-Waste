@@ -662,9 +662,96 @@ special_long_winter_very_heavy_region = {
 	}
 }
 
+tfw_coastal_counties = {
+	counties = {
+		# k_everdalf
+		c_everdalf_1 c_everdalf_4 c_everdalf_5 c_everdalf_6
+		c_everdalf_7 c_everdalf_8 c_everdalf_9
+
+		# k_calendalf
+		c_calendalf_15 c_calendalf_17
+
+		# k_lindalf
+		c_lindalf_1 c_lindalf_3 c_lindalf_6 c_lindalf_10
+		c_lindalf_7 c_lindalf_8 c_lindalf_11
+
+		# k_ailindalf
+		c_ailindalf_1 c_ailindalf_2 c_ailindalf_3 c_ailindalf_5
+		c_ailindalf_8 c_ailindalf_10 c_ailindalf_9 c_ailindalf_12
+		c_ailindalf_13 c_ailindalf_14 c_ailindalf_15 c_rast_losnaeth_1
+		c_rast_losnaeth_2 c_rast_losnaeth_3 c_rast_losnaeth_4 c_rast_losnaeth_5
+		c_rast_losnaeth_6
+
+		# k_ruinfalas
+		c_ruinfalas_2 c_ruinfalas_3 c_ruinfalas_4 c_ruinfalas_5
+		c_ruinfalas_6 c_ruinfalas_7 c_ruinfalas_10 c_ruinfalas_11
+		c_ruinfalas_8 c_ruinfalas_9 c_muilfalas_1 c_muilfalas_2
+		c_muilfalas_3 c_muilfalas_4 c_muilfalas_5
+
+		# k_angband
+		c_thangorodrim_1 c_thangorodrim_2
+
+		# k_aurora_isles
+		c_aurora_isles_1 c_aurora_isles_2 c_aurora_isles_3 c_aurora_isles_5
+
+		# k_taurethon
+		c_taurethon_1 c_taurethon_2 c_taurethon_4 c_taurethon_5
+		c_taurethon_6
+
+		# k_evermist
+		c_evermist_4 c_evermist_5
+
+		# k_tol_faron
+		c_tol_faron_1 c_tol_faron_2 c_tol_faron_3
+
+		# k_frost_isles
+		c_frost_isles_1 c_frost_isles_2 c_frost_isles_3 c_frost_isles_4
+		c_frost_isles_5 c_frost_isles_6 c_frost_isles_7 c_frost_isles_8
+		c_frost_isles_9
+
+		# k_gondalf
+		c_gondalf_1 c_gondalf_2 c_gondalf_3 c_gondalf_4
+		c_gondalf_5 c_gondalf_6 c_gondalf_7 c_gondalf_8
+
+		# k_minheldolath
+		c_minheldolath_1 c_minheldolath_2 c_minheldolath_3 c_minheldolath_4
+		c_minheldolath_5 c_minheldolath_6 c_minheldolath_8 c_minheldolath_10
+		c_minheldolath_11 c_minheldolath_9 c_minheldolath_12 c_minheldolath_15
+		c_minheldolath_16 c_minheldolath_17 c_minheldolath_18 c_minheldolath_19
+		c_minheldolath_20 c_minheldolath_21 c_minheldolath_24 c_minheldolath_25
+		c_minheldolath_26
+
+		# k_narthalf
+		c_narthalf_1 c_narthalf_2 c_narthalf_3 c_narthalf_4
+		c_narthalf_5 c_narthalf_6 c_narthalf_7 c_morgoths_well_1
+
+		# k_helfalas
+		c_helfalas_1 c_helfalas_2 c_helfalas_3 c_helfalas_4
+		c_helfalas_5 c_helfalas_6
+
+		# k_mosha
+		c_mosha_1 c_mosha_2 c_mosha_3 c_mosha_4
+		c_mosha_10 c_mosha_11 c_mosha_12 c_mosha_13
+		c_mosha_14 c_mosha_15 c_mosha_16 c_mosha_18
+		c_mosha_19 c_mosha_20 c_mosha_21 c_mosha_23
+		c_mosha_24 c_mosha_27 c_mosha_28
+
+		# k_lhugdalf
+		c_lhugdalf_5 c_lhugdalf_6 c_lhugdalf_8 c_lhugdalf_11
+
+		# k_sula
+		c_sula_1 c_sula_3 c_sula_4 c_sula_5
+		c_sula_10 c_sula_6 c_sula_8 c_sula_9
+
+		# k_komi
+		c_komi_3 c_komi_5 c_komi_6 c_komi_8
+	}
+}
+
 middleearth_sailing = {
 	regions = {
 		middleearth_coastal_counties
+		tfw_coastal_counties
 		middleearth_rivers
 		numenor_sailing
 	}
