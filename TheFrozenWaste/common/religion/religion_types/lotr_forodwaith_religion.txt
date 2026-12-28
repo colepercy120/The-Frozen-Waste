@@ -824,7 +824,7 @@ forodwaith_religion = {
 		}
 		faith_winter_queen = { # Cult of the Winter Queen
 			# color = { 22 17 59 }
-			color = { 165 216 255 }
+			color = { 0 142 250 }
 			icon = winter_queen_icon
 			religious_head = k_winter_queen_faith
 
