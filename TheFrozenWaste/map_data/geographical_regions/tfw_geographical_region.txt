@@ -748,11 +748,20 @@ tfw_coastal_counties = {
 	}
 }
 
+tfw_river_counties = {
+	counties = {
+		# river_forodwaith1 (province 1203)
+		c_calendalf_11 c_calendalf_15 c_calendalf_4 c_calendalf_5
+		c_everdalf_13 c_everdalf_14 c_everdalf_15 c_everdalf_9
+	}
+}
+
 middleearth_sailing = {
 	regions = {
 		middleearth_coastal_counties
 		tfw_coastal_counties
 		middleearth_rivers
+		tfw_river_counties
 		numenor_sailing
 	}
 }
