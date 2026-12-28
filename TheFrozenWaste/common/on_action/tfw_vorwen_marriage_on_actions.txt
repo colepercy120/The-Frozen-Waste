@@ -1,0 +1,27 @@
+on_game_start_after_lobby = {
+	on_actions = {
+		tfw_vorwen_marriage_game_start
+	}
+}
+
+tfw_vorwen_marriage_game_start = {
+	effect = {
+		if = {
+			limit = {
+				has_game_rule = tfw_vorwen_marriage_matrilineal
+				NOT = { has_global_variable = tfw_vorwen_marriage_initialized }
+				character:tfw_lineoffeanor_002 ?= { is_alive = yes }
+				character:tfw_lineoffeanor_001 ?= {
+					is_alive = yes
+					is_spouse_of = character:tfw_lineoffeanor_002
+				}
+			}
+			set_global_variable = { name = tfw_vorwen_marriage_initialized value = yes }
+			character:tfw_lineoffeanor_001 = {
+				divorce = character:tfw_lineoffeanor_002
+				marry_matrilineal = character:tfw_lineoffeanor_002
+				set_relation_soulmate = character:tfw_lineoffeanor_002
+			}
+		}
+	}
+}

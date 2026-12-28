@@ -1,0 +1,10 @@
+tfw_vorwen_marriage_rule = {
+	default = tfw_vorwen_marriage_patrilineal
+
+	categories = {
+		realms tweaks
+	}
+
+	tfw_vorwen_marriage_patrilineal = { flag = lotr_game_rule }
+	tfw_vorwen_marriage_matrilineal = { flag = lotr_game_rule }
+}
