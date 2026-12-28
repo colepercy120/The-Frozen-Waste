@@ -1,5 +1,5 @@
 tfw_racial_alignment_rule = {
-	default = tfw_racial_alignment_enabled
+	default = tfw_racial_alignment_disabled
 
 	categories = {
 		realms tweaks
