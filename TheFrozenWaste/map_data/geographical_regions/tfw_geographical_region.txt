@@ -661,3 +661,11 @@ special_long_winter_very_heavy_region = {
 		d_gabilgir d_fuhmdusha d_high_pass
 	}
 }
+
+middleearth_sailing = {
+	regions = {
+		middleearth_coastal_counties
+		middleearth_rivers
+		numenor_sailing
+	}
+}
